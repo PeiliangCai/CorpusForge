@@ -1,0 +1,874 @@
+{
+  "schema_version": "t3-candidate-handoff-1",
+  "purpose": "batch_round",
+  "rule_purpose": "preflight",
+  "engineering_only": true,
+  "task_id": "794f777c-bb54-4087-bddc-fd352099f2c9",
+  "binding": {
+    "task_id": "794f777c-bb54-4087-bddc-fd352099f2c9",
+    "config_id": "c25c7c86-c6df-45d5-8046-bd2380f58ecf",
+    "config_revision": 6,
+    "config_digest": "ed78bb15af83ea29798b8a56b9dcc2e534e044b08939826bcac666cfe2b2a6f4",
+    "run_id": "90cddc02-7d93-4df4-a45a-6e7392f44297",
+    "evidence_version": "58a5d4b171d74ace389004d2c003ffa680a710a7e05f173110712ca83165f8af",
+    "model_version": "2b40950290f5bd5fd757a1152af818a03ab787f7931b43eab918c428c04ba1be",
+    "rules_version": "c78b261490a2e70939f54781c4d3c54bb5fb09c432c4fb53a06fd573549dcd35",
+    "bundle_digest": "25be1e76d2b35801948fb4e423a5ed278f374b73aa769a5718aefff3018b08fa"
+  },
+  "batch_id": "t3-findings-strengthen",
+  "round_id": "initial",
+  "materials_digest": "2ada6c56f7b127c8906f8217b1f429ac97f671ca09560350358f077bd3a410d5",
+  "tendencies": [
+    {
+      "tendency_id": "tendency-bc2921f5268f57e8c58eb77a42f186eb406627351cf788c4332c41477ab38877",
+      "candidate_count": 0,
+      "reasons": [],
+      "zero_result_reasons": [
+        "not_requested_or_no_candidate_quota"
+      ]
+    },
+    {
+      "tendency_id": "tendency-767476826a7b7f73460dd329d3c4fb9d0d338c1c71f15009212108bda9b17b34",
+      "candidate_count": 0,
+      "reasons": [],
+      "zero_result_reasons": [
+        "not_requested_or_no_candidate_quota"
+      ]
+    },
+    {
+      "tendency_id": "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c",
+      "candidate_count": 1,
+      "reasons": [],
+      "zero_result_reasons": []
+    },
+    {
+      "tendency_id": "tendency-d8190506d3df1523aecf5552ddb0aaef9a0b711d7c1253fec8354d00df3e6af3",
+      "candidate_count": 0,
+      "reasons": [],
+      "zero_result_reasons": [
+        "not_requested_or_no_candidate_quota"
+      ]
+    }
+  ],
+  "target_count": 3,
+  "cumulative_batch_candidate_limit": 6,
+  "candidate_count": 1,
+  "changed_candidate_count": 1,
+  "objective": {
+    "by_tendency": {
+      "tendency-bc2921f5268f57e8c58eb77a42f186eb406627351cf788c4332c41477ab38877": {
+        "maximize": "changed_target_mask_pixels",
+        "violation": "unchanged_image_indicator",
+        "hard_constraints": [
+          "valid_local_warp",
+          "unchanged_outside_allowed_region",
+          "preserved_other_lesions",
+          "changed_candidate_image"
+        ]
+      },
+      "tendency-767476826a7b7f73460dd329d3c4fb9d0d338c1c71f15009212108bda9b17b34": {
+        "maximize": "negative_absolute_distance_from_interval_midpoint_mm",
+        "violation": "long_diameter_distance_outside_closed_interval_mm",
+        "hard_constraints": [
+          "valid_local_warp",
+          "unchanged_outside_allowed_region",
+          "preserved_other_lesions"
+        ]
+      },
+      "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c": {
+        "maximize": "same_lesion_long_diameter_increase_mm",
+        "violation": "long_diameter_increase_shortfall_mm",
+        "hard_constraints": [
+          "valid_local_warp",
+          "unchanged_outside_allowed_region",
+          "preserved_other_lesions",
+          "changed_candidate_image"
+        ]
+      },
+      "tendency-d8190506d3df1523aecf5552ddb0aaef9a0b711d7c1253fec8354d00df3e6af3": null
+    }
+  },
+  "runs": [
+    {
+      "run_id": "0bdfbf19f9264bc51e3ef00061efd417827889fb8c1dc44285a8bd34e0a6949a",
+      "batch_id": "t3-findings-strengthen",
+      "round_id": "initial",
+      "method": "mscea",
+      "seed": 11,
+      "material_id": "strengthen",
+      "tendency_id": "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c",
+      "lesion_id": "fixture-lesion-1",
+      "parameters": {
+        "budget": 60,
+        "population_size": 10,
+        "alpha": null,
+        "top_k": 1,
+        "n_controls": 8,
+        "max_displacement_px": 3,
+        "margin_px": 6
+      },
+      "interval_mm": null,
+      "evaluations": 60,
+      "candidate_count": 1,
+      "changed_candidate_count": 1,
+      "objective": {
+        "maximize": "same_lesion_long_diameter_increase_mm",
+        "violation": "long_diameter_increase_shortfall_mm",
+        "hard_constraints": [
+          "valid_local_warp",
+          "unchanged_outside_allowed_region",
+          "preserved_other_lesions",
+          "changed_candidate_image"
+        ]
+      },
+      "baseline": {
+        "diameter_mm": 16.5,
+        "area_mm2": 183.32999999999998,
+        "measurement_satisfies_interval": null,
+        "identity_comparison": true,
+        "changed_image_pixels": 0,
+        "changed_target_mask_pixels": 0,
+        "source_finding_status": "present",
+        "slice": {
+          "path": "assets/source-77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4.npz",
+          "sha256": "77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4"
+        },
+        "overlay": {
+          "path": "assets/source-3ce1e70ff57f629d473cb5c4b7d9d537a3e791b0d02636e3a8756fa4c4948f1d.png",
+          "sha256": "b2069da8f5e26eef807a2ef534419f7fbcb8bc1aa6ca5c5df9461f5336cc61e9"
+        },
+        "region_masks": {
+          "path": "assets/region-3ce1e70ff57f629d473cb5c4b7d9d537a3e791b0d02636e3a8756fa4c4948f1d-d75c4a97269535f9a1861aafb22ddb0092f23e9ce856eb9c21f147f4806f0de5.npz",
+          "sha256": "42957db6a453a479314ba7101c4068754c9c977320037a9b1236299fdb9c9294"
+        },
+        "display_window": [
+          -125,
+          125
+        ]
+      },
+      "effective_alpha": 0.0125,
+      "initial_microscale_radius_rc": [
+        1,
+        1
+      ],
+      "search_seconds": 0.07878281899866124,
+      "controls_rc": [
+        [
+          36,
+          28
+        ],
+        [
+          36,
+          50
+        ],
+        [
+          28,
+          39
+        ],
+        [
+          44,
+          39
+        ],
+        [
+          30,
+          32
+        ],
+        [
+          30,
+          46
+        ],
+        [
+          42,
+          32
+        ],
+        [
+          42,
+          46
+        ]
+      ],
+      "control_min_rc": [
+        [
+          33,
+          25
+        ],
+        [
+          33,
+          47
+        ],
+        [
+          25,
+          36
+        ],
+        [
+          41,
+          36
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          27,
+          43
+        ],
+        [
+          39,
+          29
+        ],
+        [
+          39,
+          43
+        ]
+      ],
+      "control_max_rc": [
+        [
+          39,
+          31
+        ],
+        [
+          39,
+          53
+        ],
+        [
+          31,
+          42
+        ],
+        [
+          47,
+          42
+        ],
+        [
+          33,
+          35
+        ],
+        [
+          33,
+          49
+        ],
+        [
+          45,
+          35
+        ],
+        [
+          45,
+          49
+        ]
+      ],
+      "proposal_counts": {
+        "proposals": 60,
+        "invalid_warp": 4,
+        "non_target_abnormal": 0,
+        "measured": 56,
+        "unchanged_image": 1,
+        "numeric_feasible": 36,
+        "target_interval_failed": 0,
+        "strengthening_failed": 20
+      },
+      "invalid_warp_reasons": {
+        "a moved control enters the fixed boundary or protected region": 4
+      },
+      "prior_round_duplicates_excluded": 0,
+      "elapsed_seconds": 0.09227855000062846
+    }
+  ],
+  "skipped": [],
+  "candidates": [
+    {
+      "candidate_id": "8180741775cd75474ecc2bba75904338f80b9bd5df8be9eea40cc2a9cea59bb4",
+      "tendency_id": "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c",
+      "material_id": "strengthen",
+      "tendency": {
+        "id": "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c",
+        "version": "8f29830f6146d63aaf7e7e4deb98787240287dc92ab98f680ac53605f67b3b65",
+        "source": {
+          "id": "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c",
+          "sourceType": "user",
+          "sourceRef": {
+            "locator": "T3 受控征象测试 strengthen",
+            "uri": null
+          },
+          "originalText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+          "context": {
+            "status": "not_provided",
+            "fragments": [],
+            "diseaseOrLesion": {
+              "value": "合成结节",
+              "status": "provided",
+              "evidence": []
+            },
+            "modality": {
+              "value": "CT",
+              "status": "provided",
+              "evidence": []
+            },
+            "sequenceOrPhase": {
+              "value": "单张轴位切片",
+              "status": "provided",
+              "evidence": []
+            },
+            "applicability": {
+              "status": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "assertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            }
+          },
+          "tags": [
+            "形态",
+            "边界"
+          ],
+          "role": "primary_candidate",
+          "provenance": {
+            "origin": "manual_entry",
+            "fixture": true,
+            "controlledFixture": false,
+            "engineeringOnly": true,
+            "coverageStatus": null
+          },
+          "approval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "figures": {
+            "status": "not_checked",
+            "declaredStatus": "not_checked",
+            "paired": [],
+            "proposedFigureIds": []
+          },
+          "locationSuggestion": null
+        },
+        "original_text": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+        "adopted_text": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+        "rules": [
+          {
+            "id": "preserve_finding-1e2e58540fa734188552",
+            "schemaVersion": "t2-verification-rule-1",
+            "kind": "preserve_finding",
+            "tendencyId": "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c",
+            "tendencyVersion": "8f29830f6146d63aaf7e7e4deb98787240287dc92ab98f680ac53605f67b3b65",
+            "sourceType": "user",
+            "sourceRef": {
+              "locator": "T3 受控征象测试 strengthen",
+              "uri": null
+            },
+            "originalText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+            "adoptedText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+            "valueAuthority": "confirmed_tendency",
+            "tags": [
+              "形态",
+              "边界"
+            ],
+            "sourceContext": {
+              "status": "not_provided",
+              "fragments": [],
+              "diseaseOrLesion": {
+                "value": "合成结节",
+                "status": "provided",
+                "evidence": []
+              },
+              "modality": {
+                "value": "CT",
+                "status": "provided",
+                "evidence": []
+              },
+              "sequenceOrPhase": {
+                "value": "单张轴位切片",
+                "status": "provided",
+                "evidence": []
+              },
+              "applicability": {
+                "status": "unknown",
+                "original_wording": "",
+                "evidence": []
+              },
+              "assertion": {
+                "value": "unknown",
+                "original_wording": "",
+                "evidence": []
+              }
+            },
+            "sourceApproval": {
+              "medicalQualityApproved": false,
+              "text": "unconfirmed",
+              "image": "unconfirmed",
+              "historicalReviews": []
+            },
+            "rewriteApplied": false,
+            "originalAssertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "applicability": {
+              "sameLesion": true,
+              "sourceModality": "CT",
+              "sourceDiseaseOrLesion": "合成结节",
+              "sourceSequenceOrPhase": "单张轴位切片",
+              "sourceConditions": {
+                "status": "unknown",
+                "original_wording": "",
+                "evidence": []
+              },
+              "referenceIds": [
+                "strengthen"
+              ]
+            },
+            "outcomes": [
+              "pass",
+              "fail",
+              "needs_review"
+            ],
+            "status": "ready_for_independent_review",
+            "baseline": "recognizable_variant_of_source_finding",
+            "review": {
+              "method": "compare_annotated_same_lesion_on_source_and_candidate_under_matched_conditions",
+              "criterion": null,
+              "criterionBasis": "deterministic_observable_finding_subset",
+              "observableChecks": [
+                {
+                  "concept": "oval_shape",
+                  "criterion": "在同一切片的目标病灶轮廓上判读整体形状及长、短轴，记录是否可辨认椭圆形轮廓。"
+                },
+                {
+                  "concept": "clear_margin",
+                  "criterion": "沿同一病灶轮廓核对与邻近组织的可辨界面，在原图和候选图上以相同窗设和范围判读边界可见性。"
+                }
+              ],
+              "originalAssertion": {
+                "value": "unknown",
+                "original_wording": "",
+                "evidence": []
+              },
+              "sourceLanguage": {
+                "negationPresent": false,
+                "uncertaintyPresent": false,
+                "conditionPresent": false,
+                "alternativePresent": false
+              },
+              "wholeStatement": true,
+              "preserveConjunctionAndAlternatives": true,
+              "preserveNegationAndUncertainty": true,
+              "useOriginalApplicability": true,
+              "qualification": "在同一候选的同一病灶一次核对完整原句及确认表述；按原文核对并列、选择、否定、可能性和适用条件。联合表达全部满足才通过，明确不符排除，无法判读待复核。",
+              "requiredInputs": [
+                "sourceSlice",
+                "sourceLesionAnnotation",
+                "candidateSlice",
+                "candidateLesionAnnotation",
+                "lesionCorrespondence"
+              ]
+            },
+            "diagnostics": []
+          },
+          {
+            "id": "strengthen_finding-fdd647080aec940b41cf",
+            "schemaVersion": "t2-verification-rule-1",
+            "kind": "strengthen_finding",
+            "tendencyId": "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c",
+            "tendencyVersion": "8f29830f6146d63aaf7e7e4deb98787240287dc92ab98f680ac53605f67b3b65",
+            "requirementId": "strengthen-diameter-delta",
+            "confirmedRequirement": {
+              "id": "strengthen-diameter-delta",
+              "kind": "strengthen_finding",
+              "label": "已确认的同灶长径强化量",
+              "tendencyId": "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c",
+              "criterion": "候选同一病灶的最大轴位长径比原图至少增加 0.5 mm"
+            },
+            "sourceType": "user",
+            "sourceRef": {
+              "locator": "T3 受控征象测试 strengthen",
+              "uri": null
+            },
+            "originalText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+            "adoptedText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+            "valueAuthority": "confirmed_requirement",
+            "tags": [
+              "形态",
+              "边界"
+            ],
+            "sourceContext": {
+              "status": "not_provided",
+              "fragments": [],
+              "diseaseOrLesion": {
+                "value": "合成结节",
+                "status": "provided",
+                "evidence": []
+              },
+              "modality": {
+                "value": "CT",
+                "status": "provided",
+                "evidence": []
+              },
+              "sequenceOrPhase": {
+                "value": "单张轴位切片",
+                "status": "provided",
+                "evidence": []
+              },
+              "applicability": {
+                "status": "unknown",
+                "original_wording": "",
+                "evidence": []
+              },
+              "assertion": {
+                "value": "unknown",
+                "original_wording": "",
+                "evidence": []
+              }
+            },
+            "sourceApproval": {
+              "medicalQualityApproved": false,
+              "text": "unconfirmed",
+              "image": "unconfirmed",
+              "historicalReviews": []
+            },
+            "rewriteApplied": false,
+            "originalAssertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "applicability": {
+              "sameLesion": true,
+              "sourceModality": "CT",
+              "sourceDiseaseOrLesion": "合成结节",
+              "sourceSequenceOrPhase": "单张轴位切片",
+              "sourceConditions": {
+                "status": "unknown",
+                "original_wording": "",
+                "evidence": []
+              },
+              "referenceIds": [
+                "strengthen"
+              ]
+            },
+            "outcomes": [
+              "pass",
+              "fail",
+              "needs_review"
+            ],
+            "status": "ready_for_independent_review",
+            "baseline": "compare_source_and_candidate_under_same_review_conditions",
+            "review": {
+              "method": "compare_annotated_same_lesion_on_source_and_candidate_under_matched_conditions",
+              "criterion": "候选同一病灶的最大轴位长径比原图至少增加 0.5 mm",
+              "criterionBasis": "confirmed_criterion",
+              "observableChecks": [
+                {
+                  "concept": "oval_shape",
+                  "criterion": "在同一切片的目标病灶轮廓上判读整体形状及长、短轴，记录是否可辨认椭圆形轮廓。"
+                },
+                {
+                  "concept": "clear_margin",
+                  "criterion": "沿同一病灶轮廓核对与邻近组织的可辨界面，在原图和候选图上以相同窗设和范围判读边界可见性。"
+                }
+              ],
+              "originalAssertion": {
+                "value": "unknown",
+                "original_wording": "",
+                "evidence": []
+              },
+              "sourceLanguage": {
+                "negationPresent": false,
+                "uncertaintyPresent": false,
+                "conditionPresent": false,
+                "alternativePresent": false
+              },
+              "wholeStatement": true,
+              "preserveConjunctionAndAlternatives": true,
+              "preserveNegationAndUncertainty": true,
+              "useOriginalApplicability": true,
+              "qualification": "在同一候选的同一病灶一次核对完整原句及确认表述；按原文核对并列、选择、否定、可能性和适用条件。联合表达全部满足才通过，明确不符排除，无法判读待复核。",
+              "requiredInputs": [
+                "sourceSlice",
+                "sourceLesionAnnotation",
+                "candidateSlice",
+                "candidateLesionAnnotation",
+                "lesionCorrespondence"
+              ]
+            },
+            "diagnostics": []
+          }
+        ],
+        "t4_review_rule_ids": [
+          "preserve_finding-1e2e58540fa734188552",
+          "strengthen_finding-fdd647080aec940b41cf"
+        ]
+      },
+      "binding": {
+        "task_id": "794f777c-bb54-4087-bddc-fd352099f2c9",
+        "config_id": "c25c7c86-c6df-45d5-8046-bd2380f58ecf",
+        "config_revision": 6,
+        "config_digest": "ed78bb15af83ea29798b8a56b9dcc2e534e044b08939826bcac666cfe2b2a6f4",
+        "run_id": "90cddc02-7d93-4df4-a45a-6e7392f44297",
+        "evidence_version": "58a5d4b171d74ace389004d2c003ffa680a710a7e05f173110712ca83165f8af",
+        "model_version": "2b40950290f5bd5fd757a1152af818a03ab787f7931b43eab918c428c04ba1be",
+        "rules_version": "c78b261490a2e70939f54781c4d3c54bb5fb09c432c4fb53a06fd573549dcd35",
+        "bundle_digest": "25be1e76d2b35801948fb4e423a5ed278f374b73aa769a5718aefff3018b08fa"
+      },
+      "engineering_only": true,
+      "batch_id": "t3-findings-strengthen",
+      "round_id": "initial",
+      "run_id": "0bdfbf19f9264bc51e3ef00061efd417827889fb8c1dc44285a8bd34e0a6949a",
+      "original": {
+        "slice": {
+          "path": "assets/source-77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4.npz",
+          "sha256": "77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4"
+        },
+        "overlay": {
+          "path": "assets/source-3ce1e70ff57f629d473cb5c4b7d9d537a3e791b0d02636e3a8756fa4c4948f1d.png",
+          "sha256": "b2069da8f5e26eef807a2ef534419f7fbcb8bc1aa6ca5c5df9461f5336cc61e9"
+        },
+        "description": "左、右半区各有一个轮廓标签的合成工程切片。",
+        "material_kind": "synthetic",
+        "provenance": {
+          "kind": "synthetic_fixture",
+          "generator": "examples.make_engineering_inputs:engine-01"
+        },
+        "t2_reference": {
+          "image_ref": "fixture://slice/strengthen",
+          "annotation_ref": "fixture://mask/strengthen",
+          "cancer_type": "合成结节"
+        },
+        "sha256": "77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4"
+      },
+      "candidate": {
+        "slice": {
+          "path": "assets/8180741775cd75474ecc2bba75904338f80b9bd5df8be9eea40cc2a9cea59bb4.npz",
+          "sha256": "ea5151711f57ef65fb12b82da55152e7385110cf7c4f148e48a8ac5cb1112da1"
+        },
+        "overlay": {
+          "path": "assets/8180741775cd75474ecc2bba75904338f80b9bd5df8be9eea40cc2a9cea59bb4.png",
+          "sha256": "955bdc8b03344bfdcbf8e0a73e9bd6d9c1c3bab06294a943a4df6184033aef2b"
+        },
+        "content_sha256": "01115658e3697adeaceb3c69844e2098cf117817d97987b103039ee5ae1dc75b"
+      },
+      "allowed_region": {
+        "path": "assets/region-3ce1e70ff57f629d473cb5c4b7d9d537a3e791b0d02636e3a8756fa4c4948f1d-d75c4a97269535f9a1861aafb22ddb0092f23e9ce856eb9c21f147f4806f0de5.npz",
+        "sha256": "42957db6a453a479314ba7101c4068754c9c977320037a9b1236299fdb9c9294"
+      },
+      "display_window": [
+        -125,
+        125
+      ],
+      "lesion": {
+        "id": "fixture-lesion-1",
+        "source_label": 1,
+        "candidate_label": 1,
+        "localization_source": "合成影像构造时的二维轮廓标签",
+        "source_finding": {
+          "status": "present",
+          "basis": "合成切片左半区的标注 1 是轮廓清楚的椭圆体，构造时未放置放射毛刺。原始描述保留分叶的可能性。观察只用于工程样例。"
+        },
+        "spacing_mm": [
+          0.84,
+          0.75
+        ],
+        "source_diameter_mm": 16.5,
+        "candidate_diameter_mm": 19.04867711942223,
+        "source_area_mm2": 183.32999999999998,
+        "candidate_area_mm2": 228.69
+      },
+      "method": {
+        "name": "mscea",
+        "parameters": {
+          "budget": 60,
+          "population_size": 10,
+          "alpha": null,
+          "top_k": 1,
+          "n_controls": 8,
+          "max_displacement_px": 3,
+          "margin_px": 6
+        },
+        "seed": 11,
+        "effective_alpha": 0.0125,
+        "initial_microscale_radius_rc": [
+          1,
+          1
+        ],
+        "controls_rc": [
+          [
+            36,
+            28
+          ],
+          [
+            36,
+            50
+          ],
+          [
+            28,
+            39
+          ],
+          [
+            44,
+            39
+          ],
+          [
+            30,
+            32
+          ],
+          [
+            30,
+            46
+          ],
+          [
+            42,
+            32
+          ],
+          [
+            42,
+            46
+          ]
+        ],
+        "candidate_controls_rc": [
+          [
+            33,
+            25
+          ],
+          [
+            36,
+            48
+          ],
+          [
+            25,
+            39
+          ],
+          [
+            46,
+            40
+          ],
+          [
+            30,
+            31
+          ],
+          [
+            28,
+            49
+          ],
+          [
+            40,
+            32
+          ],
+          [
+            42,
+            46
+          ]
+        ],
+        "control_min_rc": [
+          [
+            33,
+            25
+          ],
+          [
+            33,
+            47
+          ],
+          [
+            25,
+            36
+          ],
+          [
+            41,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            27,
+            43
+          ],
+          [
+            39,
+            29
+          ],
+          [
+            39,
+            43
+          ]
+        ],
+        "control_max_rc": [
+          [
+            39,
+            31
+          ],
+          [
+            39,
+            53
+          ],
+          [
+            31,
+            42
+          ],
+          [
+            47,
+            42
+          ],
+          [
+            33,
+            35
+          ],
+          [
+            33,
+            49
+          ],
+          [
+            45,
+            35
+          ],
+          [
+            45,
+            49
+          ]
+        ],
+        "objective": 2.54867711942223,
+        "violation": 0.0,
+        "evaluations": 60,
+        "objective_definition": {
+          "maximize": "same_lesion_long_diameter_increase_mm",
+          "violation": "long_diameter_increase_shortfall_mm",
+          "hard_constraints": [
+            "valid_local_warp",
+            "unchanged_outside_allowed_region",
+            "preserved_other_lesions",
+            "changed_candidate_image"
+          ]
+        }
+      },
+      "changes": {
+        "changed_image_pixels": 769,
+        "changed_target_mask_pixels": 108,
+        "outside_allowed_image_pixels": 0,
+        "outside_allowed_mask_pixels": 0,
+        "protected_image_pixels": 0,
+        "target_overlap_protected_pixels": 0,
+        "long_diameter_delta_mm": 2.54867711942223
+      },
+      "counts": {
+        "candidates": 1,
+        "changed_candidates": 1
+      },
+      "unchanged": false,
+      "qualification": {
+        "quantitative": "pass",
+        "independent_review": "pending",
+        "unverified_qualitative_or_batch_rules": [
+          "preserve_finding-1e2e58540fa734188552",
+          "strengthen_finding-fdd647080aec940b41cf"
+        ]
+      }
+    }
+  ],
+  "rule_source": {
+    "path": "rules/preflight-ef47bc598dc89b721118447619ec7efebd6d0ceecef59dbfe01ce008e362ece7.json",
+    "sha256": "ef47bc598dc89b721118447619ec7efebd6d0ceecef59dbfe01ce008e362ece7"
+  },
+  "requested_candidate_count": 1,
+  "allocated_candidate_count": 1
+}

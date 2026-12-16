@@ -1,0 +1,62 @@
+{
+  "schema_version": "t3-t4-feedback-1",
+  "batch_id": "t3-feedback-successful",
+  "round_id": "initial",
+  "binding": {
+    "task_id": "t3-feedback-replenishment-open",
+    "config_id": "t3-feedback-replenishment-open",
+    "config_revision": 1,
+    "config_digest": "2e89c6a26ade3ef198a0d21e0dfddcc8b12b0c7de8d3615a8c8c5c8d1cfda570",
+    "evidence_version": "3872cdce2caddaf1ce1e2d2994cd37be32c68aaa14e16f0be3759b08202d8d10",
+    "model_version": "t3-example-rules-1",
+    "rules_version": "4949ffe5d2aacd2bee2dc812096458f9d457a613290d21cc4fcd72f50907d8a7"
+  },
+  "simulated_t4": true,
+  "selected": [
+    {
+      "candidate_id": "32b034dca5ebd957dc9b386ca24ed67aee89e5fb7107a21295268cbb606dd006",
+      "pair_id": "8d44caf48fd816050e9da94900f56f7752ef020b3e0e01e642e117aaafdfde60"
+    }
+  ],
+  "source": {
+    "producer": "T4 simulation",
+    "review_record_ref": "initial-readback.json"
+  },
+  "simulation_note": "工程复验按独立数值与空间读回模拟选择。",
+  "replenishment": {
+    "round_id": "supplement",
+    "round_number": 2,
+    "missing_count": 3,
+    "requested_candidate_count": 4,
+    "groups": [
+      {
+        "tendency_id": "example-secondary-size",
+        "tendency_version": "a771129644501d79e49272f4fb7875681e5540fed69e89d125aa118fe2a6c373",
+        "reference_ids": [
+          "colon_215-axial-43"
+        ],
+        "missing_count": 2,
+        "requested_candidate_count": 1
+      },
+      {
+        "tendency_id": "example-no-labeled-source",
+        "tendency_version": "7698a7ca812af8fca298e791a13b846911e3275386700c6705bb924ae17d8161",
+        "reference_ids": [
+          "colon_207-no-annotation-axial-43"
+        ],
+        "missing_count": 2,
+        "requested_candidate_count": 1
+      },
+      {
+        "tendency_id": "example-size",
+        "tendency_version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+        "reference_ids": [
+          "colon_207-axial-36"
+        ],
+        "missing_count": 1,
+        "requested_candidate_count": 1
+      }
+    ],
+    "parent_manifest_sha256": "d3961428e886a60198ef68de9a50e17d91cdece5f83cebfde6a37c0b50ffad27"
+  }
+}

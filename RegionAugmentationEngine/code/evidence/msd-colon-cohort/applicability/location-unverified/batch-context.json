@@ -1,0 +1,19 @@
+{
+  "batch_id": "msd-colon-applicability-location-unverified",
+  "binding": {
+    "task_id": "msd-colon-applicability-location-unverified",
+    "config_id": "msd-colon-applicability-location-unverified",
+    "config_revision": 1,
+    "config_digest": "9cd0c7a39c10633ecfba6722e04f16e20ca423ca909db5de978858a604935fdd",
+    "evidence_version": "bf14622b005449cc12911b07fba9bd4ccf181cfa91e7ea622634da62e12c1f1c",
+    "model_version": "t3-example-rules-1",
+    "rules_version": "4e73677b8da86ff53112c16644f05404759876f2b13aa1fa859f6f6f9eeb790d"
+  },
+  "target_count": 1,
+  "candidate_limit": 1,
+  "materials_digest": "fcd2b0fbc99086a60600f89f7744da6a4d5b0c024fa238a9267b6db5e20ffc5c",
+  "engineering_only": true,
+  "tendency_ids": [
+    "example-ascending-colon"
+  ]
+}

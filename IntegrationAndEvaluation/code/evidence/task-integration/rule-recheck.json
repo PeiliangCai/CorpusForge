@@ -1,0 +1,181 @@
+{
+  "schema_version": "t5-confirmed-task-recheck-evidence-1",
+  "development_scope": "本机 HTTP 工作台，离线确定性建模，公开带标注 CT。测试操作者明确确认两个建模版本，T4 未提供独立医学生成观察。",
+  "reproduce": "python3 -B -m unittest IntegrationAndEvaluation.code.tests.test_run_task.RunTaskLiveTest -v",
+  "source": {
+    "provenance_file": "RegionAugmentationEngine/code/evidence/msd-colon-219/input/source.json",
+    "provenance_sha256": "1b6ab989d1ab0c46e61f9581213c78ce1521aae3a38969daab9089a9016d2fab",
+    "case_id": "colon_219",
+    "axial_index_zero_based": 42,
+    "lesion_label": 1,
+    "spacing_mm_rc": [
+      0.703125,
+      0.703125
+    ],
+    "slice_sha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+    "source_diameter_mm": 79.31611527664555,
+    "original_text": "同一病灶最大轴位长径为 79.0 至 81.0 毫米。",
+    "tendency_id": "tendency-f07886a4fd8542ee484bf7cf63476cad5b41ff865e43e5fda1a52f77ce5e9c1b"
+  },
+  "original_run": {
+    "binding": {
+      "task_id": "42ca862f-4ac3-465d-9ea6-807787970f3b",
+      "config_id": "94e566d8-4596-41ce-b41a-265f61400fd4",
+      "config_revision": 3,
+      "config_digest": "ddd07d120fede6b99751ff2a20a6023437333265bd24f08b4f8dc402a87913bb",
+      "run_id": "0446c604-efc4-4428-8661-2c637030d6ec",
+      "evidence_version": "2fac5ad7ae8b81d826a2db6d1012ab6d766663a41699e495199dd306a77eebc1",
+      "model_version": "7886a3c497f2b8691705ccb24a3be6140a90255684937bf84e29bd108d67705d",
+      "rules_version": "7f20658fe9acc22349645101b4a5be6c5b94ae779208985cd51b4f7a700b8314"
+    },
+    "confirmation": {
+      "id": "f91fbb22-d173-428d-8357-145b02c9d11d",
+      "type": "confirmed",
+      "task_id": "42ca862f-4ac3-465d-9ea6-807787970f3b",
+      "config_id": "94e566d8-4596-41ce-b41a-265f61400fd4",
+      "config_revision": 3,
+      "config_digest": "ddd07d120fede6b99751ff2a20a6023437333265bd24f08b4f8dc402a87913bb",
+      "mode": "real",
+      "actor": "T5 工程回归",
+      "actor_source": "operator_supplied",
+      "confirmed_at": "2026-11-24T05:58:15.863Z"
+    },
+    "review_sha256": "ca549a578a3bd1b53cbfcf805de863664e87f447fd215ae62add89078fca0bf9",
+    "capability_report_sha256": "8eaf7f2ac54dda9b234c587e099c7c0afbafc203bccce79033a9f3761c80be7b",
+    "dispatch_sha256": "eb8f5935afecd6adabb95f5684e74106fa3208e63f531c1ff098d3d9618f7c89",
+    "dispatch_bundle_digest": "9d61efb2bd90102946d6c3096662c701ca31232c162d1e8acb5fe0ac4f8d148e",
+    "candidate_manifest_sha256": "cffdf7365548ce1ed0fff52842ec106a5fbeff69a9c212d7f3d8e45ef453ffbe",
+    "candidate_id": "7954f6806cf4171278fa3a8086ae0f8d87d58adcd4c5dac816c8c4d52c873bbb",
+    "candidate_npz_sha256": "5224f9323ecf444e45bfa76c0bca5dc6fc25d6602066d478f428275358e0f883",
+    "t4_screening_sha256": "d2bba34bf09cc86ad7d234c0757555e140e6850f7447bbfc7059b1be38854d1e",
+    "status": "rule_gap",
+    "rule_checks": [
+      {
+        "rule_id": "measurement_range-5a7afe4c866b65b6d09b",
+        "kind": "measurement_range",
+        "status": "pass",
+        "observed_mm": 80.59297147258718,
+        "interval": {
+          "lower": 79.8,
+          "upper": 81.3,
+          "unit": "mm",
+          "closed": true
+        }
+      }
+    ],
+    "rule_differences": [
+      {
+        "code": "original_diameter_interval_omitted",
+        "difference": "规则没有保留完整倾向中 79.0 至 81.0 毫米 的轴位长径要求。",
+        "rule_id": null
+      }
+    ]
+  },
+  "feedback": {
+    "report_ref": "t4-rule-feedback:443e8b0890a8d9d88f55fa99ef436b912398e3194d2cd57b7b41ca4d4bbfede8",
+    "request_digest": "940dc08783e4fc872186177c7d42f3b0d2e176fcc38c2baac8674f3dc70bc340",
+    "intake_status": "hold_requested",
+    "draft_revision": 4,
+    "initial_receipt_id": "8980bb0c-43b0-4196-9133-6a9d7a319ab4",
+    "replayed_receipt_id": "8980bb0c-43b0-4196-9133-6a9d7a319ab4",
+    "t5_status": "waiting_confirmation"
+  },
+  "revised_run": {
+    "binding": {
+      "task_id": "42ca862f-4ac3-465d-9ea6-807787970f3b",
+      "config_id": "94e566d8-4596-41ce-b41a-265f61400fd4",
+      "config_revision": 5,
+      "config_digest": "608f4c33604bb3ab114b5c0d5930ebfee923dffc17a28ab21683622ed6a7da05",
+      "run_id": "ea5fac53-c5e6-470c-bf15-3cf8a28c8906",
+      "evidence_version": "2fac5ad7ae8b81d826a2db6d1012ab6d766663a41699e495199dd306a77eebc1",
+      "model_version": "fb0ae99327ec136e20ee803c14374972cd1daf198567ef02b0f09a85646c9f1f",
+      "rules_version": "08870a7a5c153d699c4af17da8a8e917702c2d2b6fd9f1b9eaec337fa689e43c",
+      "bundle_digest": "76f6a50d7b77463db1af276c5134b2f01b03de4e58c9802ae5eeef4955a8e1ba"
+    },
+    "confirmation": {
+      "id": "a10d04f3-e663-49a1-b44e-b4dd2d07a28c",
+      "type": "confirmed",
+      "task_id": "42ca862f-4ac3-465d-9ea6-807787970f3b",
+      "config_id": "94e566d8-4596-41ce-b41a-265f61400fd4",
+      "config_revision": 5,
+      "config_digest": "608f4c33604bb3ab114b5c0d5930ebfee923dffc17a28ab21683622ed6a7da05",
+      "mode": "real",
+      "actor": "本机开发复核操作者",
+      "actor_source": "operator_supplied",
+      "confirmed_at": "2026-11-24T05:58:21.030Z"
+    },
+    "review_sha256": "ba30fb92dc9381ef66b24347833fde67312759fc90ae1ecf45b131446d462901",
+    "t4_recheck_sha256": "18e90935ce9d413aeb1319a1728905d4df76c032d60993e649f6a857192f86be",
+    "candidate_id": "7954f6806cf4171278fa3a8086ae0f8d87d58adcd4c5dac816c8c4d52c873bbb",
+    "candidate_npz_sha256": "5224f9323ecf444e45bfa76c0bca5dc6fc25d6602066d478f428275358e0f883",
+    "status": "pending_review",
+    "rule_checks": [
+      {
+        "rule_id": "measurement_range-5a7afe4c866b65b6d09b",
+        "kind": "measurement_range",
+        "status": "pass",
+        "observed_mm": 80.59297147258718,
+        "interval": {
+          "lower": 79.8,
+          "upper": 81.3,
+          "unit": "mm",
+          "closed": true
+        }
+      },
+      {
+        "rule_id": "measurement_range-f39983008130d3551e82",
+        "kind": "measurement_range",
+        "status": "pass",
+        "observed_mm": 80.59297147258718,
+        "interval": {
+          "lower": 79,
+          "upper": 81,
+          "unit": "mm",
+          "closed": true
+        }
+      }
+    ],
+    "rule_differences": [],
+    "reasons": [
+      "unannotated_neighboring_structures_unverified"
+    ],
+    "independent_observations": [],
+    "changed_permitted_neighbor_pixels": 2335,
+    "t2_recheck_binding_id": "85709a87-200a-4e8c-9961-e13eb759c1cb",
+    "initial_receipt_id": "532d6d0e-1821-4a34-9e2d-348e9ec86d4f",
+    "replayed_receipt_id": "532d6d0e-1821-4a34-9e2d-348e9ec86d4f",
+    "t2_outcome": "needs_review",
+    "t5_status": "rule_recheck_completed",
+    "qualified_pairs": 0,
+    "new_batch_registered": false
+  },
+  "independent_quota_check": {
+    "brief_probe_status": "capability_incomplete",
+    "delivered": {
+      "counts": {
+        "target_count": 2,
+        "candidate_limit": 6,
+        "generated_candidate_count": 3,
+        "selected_count": 2,
+        "missing_count": 0,
+        "remaining_candidate_limit": 3
+      },
+      "rounds": 3,
+      "path": "batch/t4/round-3/delivery.zip",
+      "metrics": {
+        "scope": "accepted_confirmed_t2_run_to_verified_delivery",
+        "accepted_at": "2026-11-24T05:58:04.353+00:00",
+        "verified_at": "2026-11-24T05:58:14.965+00:00",
+        "elapsed_seconds": 10.612,
+        "unique_qualified_pairs": 2,
+        "qualified_pairs_per_second": 0.18846588767433095,
+        "delivery_sha256": "2e6eefc2f4aa55f6ac9d2d24b9460c537903ec5121182e35de6d6ddb054af132"
+      }
+    },
+    "same_input_replay_reused_zip_and_metrics": true,
+    "conflict_run_id": "7a0fe7ce-001b-4988-9e41-23db36bb387a",
+    "conflict_batch_id": "t5-7a0fe7ce-001b-4988-9e41-23db36bb387a",
+    "other_output_or_batch_status": "t5_batch_already_bound",
+    "duplicate_model_same_confirmed_revision_status": "t5_batch_already_bound"
+  }
+}

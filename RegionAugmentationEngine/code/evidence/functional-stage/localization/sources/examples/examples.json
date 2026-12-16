@@ -1,0 +1,59 @@
+{
+  "schema_version": "t3-msd-colon-locator-examples-1",
+  "selection": "Midpoint at floor(acquisition_slices/2) among ascending canonical RAS axial indices, fixed using CT volume shapes only. These examples are a subset of the full 255-layer study.",
+  "prediction_freeze_sha256": "497d863288dff88196c1d31e4421723edf3caff7806754700e0f7e8f7e5f6128",
+  "reference_manifest_sha256": "6009ff8f7ac12a996ab4ac2a99d15a4fb7ce8d7cef2b37df1052e43b26775fac",
+  "cases": [
+    {
+      "id": "colon_051-axial-0025",
+      "source_id": "colon_051",
+      "axial_index": 25,
+      "ct-only": {
+        "path": "ct-only/colon_051-axial-0025.npz",
+        "sha256": "7a741e990a11ea535929e7b28932912b0218abbca71cd51e1d29a7e937c519d6"
+      },
+      "predictions": {
+        "path": "predictions/colon_051-axial-0025.npz",
+        "sha256": "f2321e00ad88556fdc40733da7e4c03bcafe2202b5c44b30b28d9d0f625fde8b"
+      },
+      "references": {
+        "path": "references/colon_051-axial-0025.npz",
+        "sha256": "a83496dfdb5dcd1bc130617b2cd9fa58ffb191fb5b5c1e2601a4ca30ea626020"
+      }
+    },
+    {
+      "id": "colon_032-axial-0051",
+      "source_id": "colon_032",
+      "axial_index": 51,
+      "ct-only": {
+        "path": "ct-only/colon_032-axial-0051.npz",
+        "sha256": "37fa7b48b2bedca915435512f12048b653cf8516978b5d4c91e3c6a03822b45c"
+      },
+      "predictions": {
+        "path": "predictions/colon_032-axial-0051.npz",
+        "sha256": "385538fefce7ee993d968735661ecc58af0322a296eaefbd4f8b99491d167018"
+      },
+      "references": {
+        "path": "references/colon_032-axial-0051.npz",
+        "sha256": "385538fefce7ee993d968735661ecc58af0322a296eaefbd4f8b99491d167018"
+      }
+    },
+    {
+      "id": "colon_143-axial-0051",
+      "source_id": "colon_143",
+      "axial_index": 51,
+      "ct-only": {
+        "path": "ct-only/colon_143-axial-0051.npz",
+        "sha256": "cdf4be66391383a2812a2ec74d4798179a4d3c54d61fa5e20846720b11018f62"
+      },
+      "predictions": {
+        "path": "predictions/colon_143-axial-0051.npz",
+        "sha256": "7b9bd8241aa0d74e62f8e7cea1e60aa26c831519aea1c0215bcadb1935a82479"
+      },
+      "references": {
+        "path": "references/colon_143-axial-0051.npz",
+        "sha256": "385538fefce7ee993d968735661ecc58af0322a296eaefbd4f8b99491d167018"
+      }
+    }
+  ]
+}

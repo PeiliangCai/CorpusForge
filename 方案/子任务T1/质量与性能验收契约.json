@@ -827,11 +827,13 @@
   "original_approved_revision": "approved-plan-three-strategy-2026-11-04",
   "revision_basis": "2026-11-13用户要求批量提交并精简说明/准确刷新；仅按本轮实际限定工程实证收口，不新增付费许可，不提高原医学、独立质量/性能或完整真实门槛。",
   "current_document_fingerprints": {
-    "plan_sha256": "3bbe7c602a059d6bce2f61f40f431f208381255b168281ed25e5ae72cc11bd86",
-    "execution_guide_sha256": "d859654528fae4576d641a02a2d1e40aaf6a038e7ab718502afdccd972c9047d",
-    "validation": "code/docs/acceptance/storage-management-2026-11-15/documentation/validation.json",
-    "history": "原五项交付/审查/指纹按原时点保留；F02仅增量修改现行存储条目与时点歧义，文档基线见本次documentation/before-manifest.json。",
-    "validation_status": "targeted_F02_document_structure_and_content_preservation_checked"
+    "plan_sha256": "7dac5ee2fafbaddd9c3bf5816314cb71d5ecccd82025bdbaac9b0db3997e93ae",
+    "execution_guide_sha256": "c442855f61630bffbbd515e931543ce1eba0e852527aed228f024af1a0571241",
+    "validation": "方案/历史归档.zip",
+    "validation_member": "2026-11-18_方案目录整理/索引.csv",
+    "validation_status": "本次目录整理已核对文件结构、导航和内容指纹。",
+    "history": "此前工程校验对应整理前的Word。其原件与原始SHA随本次目录索引保存。",
+    "previous_engineering_validation": "FeatureExtractorAgent/code/docs/acceptance/storage-management-2026-11-15/documentation/validation.json"
   },
   "historical_experiment_authorization_before_current_recheck": {
     "time_scope": "historical_reference_only_not_current_state_or_authorization",

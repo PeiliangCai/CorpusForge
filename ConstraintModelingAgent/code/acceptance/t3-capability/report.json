@@ -1,0 +1,271 @@
+{
+  "scope": "合成工程切片和公开 MSD Task10_Colon 标注 CT 的本机开发接口验收。无临床授权或外部 Pi 调用。",
+  "architectureReview": {
+    "roundsUsed": 2,
+    "roundLimit": 3,
+    "decision": "继续",
+    "risks": [
+      "同名原片或病灶错绑",
+      "旧回传恢复已撤销派发",
+      "数值达标误作医学通过"
+    ]
+  },
+  "observedAtUtc": "2026-11-24T05:25:10.149Z",
+  "node": "v26.13.1",
+  "workbench": "loopback HTTP / temporary SQLite / deterministic modeling",
+  "engineering": {
+    "binding": {
+      "task_id": "b0f42d20-bc8a-455e-a098-ca255d443215",
+      "config_id": "e2286dbd-40ec-4136-9a83-ea88d1247182",
+      "config_revision": 4,
+      "config_digest": "61178660b1e8bd47a59bc32e0a728721df107fe007dd5040e2d9617e15e8f28d",
+      "run_id": "a0b6b097-79f6-4a07-945a-4162156e7a0f",
+      "evidence_version": "5885cc570e66f7617781376a2828d049b450fda82d1dae3130170e8872dcad38",
+      "model_version": "61aa4ff3280939a77cd9c8499561b97986d7c5552b07f8419839c01ca1bc03b4",
+      "rules_version": "8ecf13762967a60cf6dd42e9cda7fd897ee8eee01cbc7b42c6bb56e0a45206b5",
+      "bundle_digest": "282402bfd2549f1e649347bf7a35dc95a2fe4c60f81ce73b908be02e9bec11c7"
+    },
+    "sha256": "1862b65e67e3ab1f72cd9c56b474d1332977c0a5f9f754eda6335c1b408de578",
+    "sourceSha256": "eea76fb81e39f2a456678ac1493a51706909d083a3dca0cf5be4221d1d7c5eab",
+    "outcomes": {
+      "candidate_pending_independent_review": 1
+    },
+    "disposition": "engineering_only",
+    "pendingT4": true,
+    "dispatchHttp": 422,
+    "formalCandidateReleased": false,
+    "originalBytesReadBack": true
+  },
+  "publicAttempts": {
+    "insufficient": {
+      "sha256": "9d2e8149957a4a0e5c00a31322f6a947e0169308c0b464f6760197948774c6bf",
+      "outcomes": {
+        "no_feasible_candidate_within_budget": 1
+      },
+      "missing": [
+        {
+          "tendencyId": "tendency-c46f9650f9001baa15f19fe75d838a43391a77234d8ae4a908f91d6b82572fa4",
+          "referenceId": "colon_219-axial-42"
+        }
+      ],
+      "dispatchHttp": 422
+    },
+    "wrongRunHttp": 422
+  },
+  "dispatch": {
+    "binding": {
+      "task_id": "757ee257-d96f-4662-b49b-ecf6ca73247f",
+      "config_id": "b97a08d6-2166-448b-8e4d-2d881219d30d",
+      "config_revision": 5,
+      "config_digest": "277d81459241aa0252270cd6fc647658fa3de5a6a24f80874581209ec050c7af",
+      "run_id": "3139b026-b698-41cc-85b9-f8750baeb6b9",
+      "evidence_version": "0f9008a7cbfcf492c21147735eae5ff20a940610053884b9800943b9647b39d3",
+      "model_version": "78cc6810e9f27153104a6465880b78d085e83338ff3c2f757a4a1c0acc25047a",
+      "rules_version": "319273604b6344d3a8b27dbd0c59f0c1f7a2a736a8e498fda8131d9f528ec5e2"
+    },
+    "reportSha256": "2ca44920b50663b0d75ec36b9bdc9de9e0f47a5202617ff2d0ca73cee8e2799d",
+    "reviewSha256": "7c93da209bc9d743cec1e59fa6f79b52ebb1934a907e28bf02ce0e27f48a3c61",
+    "dispatchSha256": "9d088148f22f1c560f6c5f35fe6f38fe41973f0f906d31c5139fa1c056d0b450",
+    "sourceSliceSha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+    "sourceWasConfirmedWithoutSliceSha256": true,
+    "sameRevision": true,
+    "sameRules": true,
+    "sameDispatchScope": true,
+    "originalReportAndReviewBytesReadBack": true,
+    "replayPreservesReceipt": true,
+    "originalModelStatus": "pending",
+    "effectiveStatus": "pass",
+    "t4Readback": "dispatch",
+    "batch": {
+      "inheritedSearchMethod": "mscea",
+      "changedPixelInReplacement": true,
+      "replacementSha256": "a07a72ba9ccc709940ee6df65b1f49e38c43e316ae28f7f2a2059f4d9f52c7e0",
+      "sameNameReplacedSourceRejected": true,
+      "differentMethodRejected": true,
+      "rejectionBeforeLedgerAndAfterNoMutation": true,
+      "candidateCount": 1,
+      "ledgerRounds": 1,
+      "t4Screening": {
+        "originalText": "同一病灶最大轴位长径以毫米为单位测量。",
+        "counts": {
+          "passed": 0,
+          "excluded": 0,
+          "pending_review": 0,
+          "rule_gap": 1
+        },
+        "measurement": {
+          "rule_id": "measurement_range-f183c731385290013f74",
+          "kind": "measurement_range",
+          "status": "pass",
+          "observed_mm": 80.59297147258718,
+          "interval": {
+            "lower": 79.8,
+            "upper": 81.3,
+            "unit": "mm",
+            "closed": true
+          }
+        },
+        "reasons": [
+          "whole_tendency_not_covered",
+          "unannotated_neighboring_structures_unverified",
+          "source_whole_statement_unverified",
+          "candidate_whole_statement_unverified"
+        ],
+        "ruleDifferences": [
+          {
+            "code": "whole_tendency_not_covered",
+            "difference": "核验规则未覆盖同一病灶的完整倾向及其适用条件。",
+            "rule_id": null,
+            "missing_concepts": []
+          }
+        ],
+        "feedbackRequest": {
+          "revision": 5,
+          "generationRunId": "3139b026-b698-41cc-85b9-f8750baeb6b9",
+          "reviewedRunId": "3139b026-b698-41cc-85b9-f8750baeb6b9",
+          "candidateRef": "87ced0505e9d5d4c4a54a60fd283923f6cc9fba7e1dae7f50c3d342489fec11a",
+          "reportRef": "t4-rule-feedback:49093ec1c0899ba8b0eeab37619eed61fed22742016f7d3476a84cc89d496b8d",
+          "tendencyId": "tendency-c46f9650f9001baa15f19fe75d838a43391a77234d8ae4a908f91d6b82572fa4",
+          "originalText": "同一病灶最大轴位长径以毫米为单位测量。",
+          "rulesVersion": "319273604b6344d3a8b27dbd0c59f0c1f7a2a736a8e498fda8131d9f528ec5e2",
+          "difference": "核验规则未覆盖同一病灶的完整倾向及其适用条件。"
+        }
+      }
+    }
+  },
+  "revocation": {
+    "reportSha256": "90cca53d3bcbc82fe7cd77008777ceaad98e4cf19bdc37e2858694983f266621",
+    "outcomes": {
+      "unavailable": 1
+    },
+    "dispatchHttp": 422,
+    "sameReportRetryDidNotRestoreDispatch": true,
+    "existingFileReadableByT4": true
+  },
+  "ruleFeedback": {
+    "http": 200,
+    "outcome": "hold_requested",
+    "draftRevision": 6,
+    "originalText": "同一病灶最大轴位长径以毫米为单位测量。"
+  },
+  "separateNumericConfirmation": {
+    "binding": {
+      "task_id": "380b083d-5156-4dcb-aa28-c47f5ebc16d5",
+      "config_id": "efd60eec-8888-4262-befc-897f604e32ab",
+      "config_revision": 5,
+      "config_digest": "a0c898ca2ea71d630e0a98a91e661b184a82de70e87a0d9bf22d1fb3c70f5dfd",
+      "run_id": "b6e8eaa4-6b62-4114-a838-fe45650f0d61",
+      "evidence_version": "f5d95d8184bbb3deafe2c62afc78fa2343e7a099181dd1523f044407d2a61f87",
+      "model_version": "eb60ddcc539ced540cf76a1138b90e42db746f9fc514bb17cd8264d8ce73308b",
+      "rules_version": "31605762018fd654af9e1572df54266b55bb3ef5457a12a9251541e10a3e05ff"
+    },
+    "reportSha256": "abc51fc1ab074f64d3278723453380b725ef1f87be7c49fecd3bb4cfedaa2dca",
+    "t4Screening": {
+      "originalText": "同一病灶最大轴位长径，毫米。",
+      "counts": {
+        "passed": 0,
+        "excluded": 0,
+        "pending_review": 1,
+        "rule_gap": 0
+      },
+      "measurement": {
+        "rule_id": "measurement_range-61bd23a0bb745b6dd90d",
+        "kind": "measurement_range",
+        "status": "pass",
+        "observed_mm": 80.59297147258718,
+        "interval": {
+          "lower": 79.8,
+          "upper": 81.3,
+          "unit": "mm",
+          "closed": true
+        }
+      },
+      "reasons": [
+        "unannotated_neighboring_structures_unverified"
+      ],
+      "ruleDifferences": []
+    }
+  },
+  "history": {
+    "revision": 5,
+    "readOnly": true,
+    "oldDispatchHttp": 409,
+    "newReportToOldRevisionHttp": 409,
+    "archiveUnchanged": true,
+    "persistedAfterRestart": true
+  },
+  "browser": {
+    "chromium": "149.0.7827.0",
+    "playwrightCore": "1.65.1",
+    "engineeringPendingT4": true,
+    "insufficientCoverageVisible": true,
+    "wrongRunRejected": true,
+    "selectedFileClearedAcrossRunsTasksAndTabs": true,
+    "originalReportBytesPreserved": true,
+    "draftBlocksImportAndDispatch": true,
+    "optionalNpzDigestChecked": true,
+    "locales": [
+      "zh-CN",
+      "en",
+      "zh-TW"
+    ],
+    "desktopDetails": {
+      "width": 640,
+      "height": 560,
+      "internalKeyboardScroll": true,
+      "focusReturned": true
+    },
+    "mobileDetails": {
+      "width": 362,
+      "height": 560,
+      "internalKeyboardScroll": true,
+      "focusReturned": true
+    },
+    "history": {
+      "reviewAndReportDownloadUnchanged": true,
+      "importAndDispatchAbsent": true,
+      "npzDigestNormalizedOnNewRevision": true
+    }
+  },
+  "inputs": {
+    "publicData": "Medical Segmentation Decathlon Task10_Colon, colon_219, axial index 42",
+    "publicProvenance": "RegionAugmentationEngine/code/evidence/msd-colon-219/input/source.json",
+    "syntheticData": "RegionAugmentationEngine/code/evidence/functional-stage/capability/review/inputs/fixture-slice.npz"
+  },
+  "regressions": {
+    "npmTest": {
+      "tests": 50,
+      "passed": 50,
+      "failed": 0,
+      "staticBuildSucceeded": true
+    },
+    "a02": {
+      "passed": 11,
+      "failed": 0,
+      "optionalChecksNotRun": []
+    },
+    "t3": {
+      "scope": "T3 独立模块套件",
+      "tests": 92,
+      "passed": 92,
+      "failed": 0,
+      "cwd": "RegionAugmentationEngine/code",
+      "command": "python3 -m unittest discover -s tests -v",
+      "dispatchRegression": "RegionAugmentationEngine/code/tests/test_dispatch.py",
+      "dispatchChecks": [
+        "同一切片含多个病灶时核对病灶标识及实际标签，拒绝同片错绑。",
+        "首轮和补轮继承实测方法与范围。超出范围的请求在候选额度或补轮反馈写入前被拒绝。"
+      ]
+    }
+  },
+  "rerun": {
+    "cwd": "ConstraintModelingAgent/code",
+    "commands": [
+      "npm run build",
+      "node acceptance/t3-capability/verify.mjs"
+    ],
+    "browserOption": "Append --browser-prefix <directory containing playwright-core and @sparticuz/chromium> after the build.",
+    "pythonOption": "Use the installed T3 and T4 Python dependencies. Append --python <interpreter> to select it.",
+    "isolation": "Use a separate build checkout if out/ serves a running process. The verification uses an ephemeral port and temporary SQLite."
+  }
+}

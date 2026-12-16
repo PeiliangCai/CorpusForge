@@ -1,0 +1,21 @@
+{
+  "schema_version": "t3-localization-augmentation-replay-1",
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pillow": "13.0.0",
+  "numeric_threads": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "protocol_sha256": "0c554fb63735ba4e94e9d97bce59b02aa69df3ab11b38444d96a3386d6b1c4d8",
+  "input_manifest_sha256": "ddfccf8a7b5577d67d16fae5462259c39e2b1d897059a40f05c11edc32f0e857",
+  "prediction_freeze_sha256": "497d863288dff88196c1d31e4421723edf3caff7806754700e0f7e8f7e5f6128",
+  "reference_manifest_sha256": "6009ff8f7ac12a996ab4ac2a99d15a4fb7ce8d7cef2b37df1052e43b26775fac",
+  "original_evaluation_sha256": "29632230c47fe2d16a06e2cd0accfdee833a7b26d2fd9c6f255299c4c6e527da",
+  "replayed_evaluation_sha256": "29632230c47fe2d16a06e2cd0accfdee833a7b26d2fd9c6f255299c4c6e527da",
+  "byte_identical_output_artifacts": {
+    "numerator": 416,
+    "denominator": 416
+  }
+}

@@ -475,7 +475,7 @@ def main():
             command.add_argument("--merge", action="store_true", help="explicitly merge into the default/existing Codex home")
             command.add_argument("--project-root", help="remap metadata cwd only to an existing checkout")
         if name == "merge-home":
-            command.add_argument("--source-home", required=True, help="existing local home containing the latest five project sessions")
+            command.add_argument("--source-home", required=True, help="existing Codex home containing local sessions selected by the bundle")
         if name == "transcript":
             command.add_argument("--session", help="one session UUID; default: all")
     args = parser.parse_args()

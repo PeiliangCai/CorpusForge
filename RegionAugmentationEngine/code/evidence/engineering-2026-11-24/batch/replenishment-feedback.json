@@ -1,0 +1,30 @@
+{
+  "schema_version": "t3-t4-feedback-1",
+  "batch_id": "two-round-engineering",
+  "round_id": "replenishment",
+  "binding": {
+    "task_id": "t3-engineering-2026-11-24",
+    "config_id": "t3-engineering-2026-11-24",
+    "config_revision": 1,
+    "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+    "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+    "model_version": "t3-example-rules-1",
+    "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b"
+  },
+  "simulated_t4": true,
+  "selected": [
+    {
+      "candidate_id": "b5c7d2adfb4266ea01b0426fc73438da16f7810f51620c3d4da570bb61fc07da",
+      "pair_id": "40d98cc51cb331ba1d027ce5f7335559cdee29cc7bd53e3ece40d2b18cf32c89"
+    },
+    {
+      "candidate_id": "6d575dd9d31558c4b00b6b82bece59e916ee909f802112c9aa53e1e1ed1095ea",
+      "pair_id": "97af56d8fd34e6a400f510634443e9c74a22ad147a2784556f396457c6e0458e"
+    }
+  ],
+  "source": {
+    "producer": "T4 simulation",
+    "review_record_ref": "replenishment-readback.json"
+  },
+  "simulation_note": "工程模拟 T4 从独立数值与空间读回符合的候选中最多选择两条。"
+}

@@ -1,0 +1,130 @@
+{
+  "schema_version": "t3-msd-colon-archive-members-1",
+  "url": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task10_Colon.tar",
+  "etag": "\"6b639adce21b4e4fffc3b61ee5682559-745\"",
+  "version_id": "ex4QMP5cErA.m.bE_IPN8xacTja3qjd3",
+  "size_bytes": 6242760704,
+  "members": {
+    "Task10_Colon/dataset.json": {
+      "local_name": "dataset.json",
+      "member_name": "Task10_Colon/dataset.json",
+      "inclusive_byte_range": [
+        7680,
+        19804
+      ],
+      "size_bytes": 12125,
+      "sha256": "bd77b3c4c07e149b194f9ea969c7ba07a13cbaecd483b2bbb72b185799e3ff54",
+      "tar_header_byte_offset": 7168
+    },
+    "Task10_Colon/imagesTr/colon_207.nii.gz": {
+      "local_name": "image-colon_207.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_207.nii.gz",
+      "inclusive_byte_range": [
+        2074280448,
+        2101747739
+      ],
+      "size_bytes": 27467292,
+      "sha256": "5118581f34a0ef784ffd4a7ef14ef167c4e0dd24c219c8ccd9602a6e31677fd5",
+      "tar_header_byte_offset": 2074279936
+    },
+    "Task10_Colon/imagesTr/colon_215.nii.gz": {
+      "local_name": "image-colon_215.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_215.nii.gz",
+      "inclusive_byte_range": [
+        2101749760,
+        2128326303
+      ],
+      "size_bytes": 26576544,
+      "sha256": "e7a4da06ad8525992134063aceeb0c67185d170e2658953597644719aba40222",
+      "tar_header_byte_offset": 2101749248
+    },
+    "Task10_Colon/imagesTr/colon_194.nii.gz": {
+      "local_name": "image-colon_194.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_194.nii.gz",
+      "inclusive_byte_range": [
+        2128328192,
+        2158971723
+      ],
+      "size_bytes": 30643532,
+      "sha256": "cafd754438f2c6fd47516ceac034c4bb851d511e1abb26887a8ef2247de346e5",
+      "tar_header_byte_offset": 2128327680
+    },
+    "Task10_Colon/imagesTr/colon_098.nii.gz": {
+      "local_name": "image-colon_098.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_098.nii.gz",
+      "inclusive_byte_range": [
+        2158973440,
+        2191441141
+      ],
+      "size_bytes": 32467702,
+      "sha256": "52fbd6be4e376e4f0cd34baed1bd1ce6c3770a41e92e980b185fe6f4dd70e8ec",
+      "tar_header_byte_offset": 2158972928
+    },
+    "Task10_Colon/imagesTr/colon_086.nii.gz": {
+      "local_name": "image-colon_086.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_086.nii.gz",
+      "inclusive_byte_range": [
+        2191442944,
+        2221093248
+      ],
+      "size_bytes": 29650305,
+      "sha256": "322c18f71f4238a98817a57ab1bf5c623d9327e3abe7a31b5cbe907d36b74cd9",
+      "tar_header_byte_offset": 2191442432
+    },
+    "Task10_Colon/labelsTr/colon_207.nii.gz": {
+      "local_name": "label-colon_207.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_207.nii.gz",
+      "inclusive_byte_range": [
+        6228659200,
+        6228748082
+      ],
+      "size_bytes": 88883,
+      "sha256": "551a4c5283ffe2d2f1373f5030c64ce730ac52cd14d0c9ff45f1e6943950f336",
+      "tar_header_byte_offset": 6228658688
+    },
+    "Task10_Colon/labelsTr/colon_215.nii.gz": {
+      "local_name": "label-colon_215.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_215.nii.gz",
+      "inclusive_byte_range": [
+        6228749824,
+        6228844169
+      ],
+      "size_bytes": 94346,
+      "sha256": "bbe996f0130fdc12e35ba9dcfd3f990934da283ede0b9e01fc64dfb41524c58d",
+      "tar_header_byte_offset": 6228749312
+    },
+    "Task10_Colon/labelsTr/colon_194.nii.gz": {
+      "local_name": "label-colon_194.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_194.nii.gz",
+      "inclusive_byte_range": [
+        6228846080,
+        6228954311
+      ],
+      "size_bytes": 108232,
+      "sha256": "25a68dc9cbfbbc185b4ab1b633bef25d3a63dbace5cadc0d3287a5d529fb03d1",
+      "tar_header_byte_offset": 6228845568
+    },
+    "Task10_Colon/labelsTr/colon_098.nii.gz": {
+      "local_name": "label-colon_098.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_098.nii.gz",
+      "inclusive_byte_range": [
+        6228956160,
+        6229070338
+      ],
+      "size_bytes": 114179,
+      "sha256": "848d8a2dd6ebf9e55a380101fe8491c026e6a6e197e4cec3faf3d21a55cefc2a",
+      "tar_header_byte_offset": 6228955648
+    },
+    "Task10_Colon/labelsTr/colon_086.nii.gz": {
+      "local_name": "label-colon_086.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_086.nii.gz",
+      "inclusive_byte_range": [
+        6229072384,
+        6229177635
+      ],
+      "size_bytes": 105252,
+      "sha256": "fcbdf09c5070a5418c8ad187f366d56e326f1e70239a2b053047d60e64e60d85",
+      "tar_header_byte_offset": 6229071872
+    }
+  }
+}

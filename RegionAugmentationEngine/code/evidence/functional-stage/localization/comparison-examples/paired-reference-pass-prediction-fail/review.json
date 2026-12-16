@@ -1,0 +1,327 @@
+{
+  "case_slice_id": "colon_143-axial-0044",
+  "localization": {
+    "id": "colon_143-axial-0044",
+    "source_id": "colon_143",
+    "axial_index": 44,
+    "source_sha256": "70364079fc4bd8701450ac922830835bd70078b9072a043de43a5f0c0d77e84c",
+    "ct_volume_sha256": "97efb5c8b2b85a2c1ecae44c608ed7f440c1b8c3ef25d0e29cc4c2990e7356b7",
+    "reference_sha256": "39f330b0d448d1343f7639baa40a7e712ec09d2b9094863db4942925b7470e11",
+    "spacing_mm": [
+      0.828125,
+      0.828125
+    ],
+    "prediction_status": "predicted",
+    "prediction_artifact": {
+      "path": "labels/219436f0b43937e83a4e3ac0630bbc3c65d5aa7f21220c8d4e08e04b76558a3c.npz",
+      "sha256": "d55f747aa61f7e49389fecefae5b39543ccd63afb1d08102728826b37acf85b7"
+    },
+    "prediction_binding": {
+      "material_id": "colon_143-axial-0044",
+      "source_id": "colon_143",
+      "source_sha256": "70364079fc4bd8701450ac922830835bd70078b9072a043de43a5f0c0d77e84c",
+      "grid_shape_rc": [
+        512,
+        512
+      ],
+      "spacing_mm": [
+        0.828125,
+        0.828125
+      ],
+      "lesion_labels_sha256": "a1cceaa31fcb593f3e66c2b680cc49be6ec1149f5003812ea0cc370b6133d344",
+      "model": {
+        "id": "msd-colon-tiny-unet-2d",
+        "version": "1.0.0",
+        "adapter": "msd_colon_2d_v1",
+        "adapter_sha256": "78691a74ba49786483a7184c045b0ab7de106087b7f38c8f931a08c4869cfe15",
+        "artifact_sha256": "d871b93eedc32a705f9b16f738ab70175e1d9908d37e93718052cfdded44677f",
+        "manifest_sha256": "87ca07853c012fe4558308556cd59a516a955a8c261daf38be0ddabc882401c5",
+        "scope": {
+          "dataset": "msd-task10-colon",
+          "cancer_type": "colon",
+          "modality": "CT",
+          "scope": "single_axial_slice"
+        }
+      },
+      "prediction_sha256": "9261282c78911145ab881066dce4097ed69e928adf74ccab3d3673fad1bbcebd"
+    },
+    "prediction_diagnostic": null,
+    "matches": [
+      {
+        "reference_label": 1,
+        "prediction_label": 1,
+        "iou": 0.7137096774193549,
+        "dice": 0.8329411764705882,
+        "intersection_pixels": 1416,
+        "union_pixels": 1984,
+        "hd95_mm": 7.056051316171175,
+        "hausdorff_mm": 10.006272446883004,
+        "average_symmetric_surface_distance_mm": 2.2974570597391244
+      }
+    ],
+    "reference_targets": [
+      {
+        "label": 1,
+        "pixels": 1629,
+        "status": "matched",
+        "prediction_label": 1
+      }
+    ],
+    "prediction_targets": [
+      {
+        "label": 1,
+        "pixels": 1771,
+        "status": "matched",
+        "reference_label": 1
+      }
+    ]
+  },
+  "candidate_arms": {
+    "reference": {
+      "file": "reference-candidate.npz",
+      "seed": 11,
+      "assessment": {
+        "candidate_id": "654a63ba0edb2bae31ea39c63a02497644abddcb194b916ff4e237e8f6df3c62",
+        "candidate_file_sha256": "47019954fa2cace50bd8d0a956fdfd2f69e2cdc23f63a9bb4104d3043f8fd85d",
+        "candidate_content_sha256": "9202e2e2b1884fc5e967a1bf455bfc8f32fb0675b82aa8ac5fe4b0a4635bd9e1",
+        "candidate_artifacts": {
+          "slice": {
+            "path": "assets/654a63ba0edb2bae31ea39c63a02497644abddcb194b916ff4e237e8f6df3c62.npz",
+            "sha256": "47019954fa2cace50bd8d0a956fdfd2f69e2cdc23f63a9bb4104d3043f8fd85d"
+          },
+          "overlay": {
+            "path": "assets/654a63ba0edb2bae31ea39c63a02497644abddcb194b916ff4e237e8f6df3c62.png",
+            "sha256": "eabaeb74ceb1aabe440fd2f880e984d38a021e476f3a8f88be98704ca0b375ac"
+          },
+          "content_sha256": "9202e2e2b1884fc5e967a1bf455bfc8f32fb0675b82aa8ac5fe4b0a4635bd9e1"
+        },
+        "original_artifacts": {
+          "slice": {
+            "path": "assets/source-4015a6bede8c28552f7ddf7404bd1c1bfe6bd3561ef6510d6a95e45c1b217a8c.npz",
+            "sha256": "4015a6bede8c28552f7ddf7404bd1c1bfe6bd3561ef6510d6a95e45c1b217a8c"
+          },
+          "overlay": {
+            "path": "assets/source-feb83c385c0e8f4fbcd6d0c187958741281a05351d46a43cda8115a9c469b372.png",
+            "sha256": "9a371700b8a79a5a7416c4920f50345087781fea3ea57f84137ece60793c288b"
+          },
+          "description": null,
+          "material_kind": "annotated_axial_ct",
+          "provenance": {
+            "source_sha256": "70364079fc4bd8701450ac922830835bd70078b9072a043de43a5f0c0d77e84c"
+          },
+          "t2_reference": null,
+          "sha256": "4015a6bede8c28552f7ddf7404bd1c1bfe6bd3561ef6510d6a95e45c1b217a8c"
+        },
+        "predicted_or_reference_target_label": 1,
+        "associated_reference_label": 1,
+        "reference_target_matched": true,
+        "actual_field_replayed": true,
+        "initial_control_positions_rc": [
+          [
+            230,
+            174
+          ],
+          [
+            237,
+            116
+          ],
+          [
+            264,
+            148
+          ],
+          [
+            211,
+            142
+          ],
+          [
+            234,
+            145
+          ],
+          [
+            257,
+            126
+          ],
+          [
+            223,
+            128
+          ],
+          [
+            224,
+            158
+          ]
+        ],
+        "applied_control_positions_rc": [
+          [
+            230,
+            173
+          ],
+          [
+            236,
+            116
+          ],
+          [
+            266,
+            150
+          ],
+          [
+            212,
+            142
+          ],
+          [
+            234,
+            146
+          ],
+          [
+            256,
+            126
+          ],
+          [
+            222,
+            126
+          ],
+          [
+            224,
+            160
+          ]
+        ],
+        "measured_search_candidate_diameter_mm": 49.6115304649849,
+        "independently_measured_candidate_diameter_mm": 49.6115304649849,
+        "reference_checks_pass": true,
+        "diameter_check_pass": true,
+        "changed_image": true,
+        "unsafe_change": false,
+        "passes_independent_augmentation": true,
+        "changed_image_pixels": 3143,
+        "changed_reference_label_pixels": 185,
+        "outside_reference_allowed_image_pixels": 0,
+        "outside_reference_allowed_label_pixels": 0,
+        "reference_protected_image_pixels": 0,
+        "target_overlap_reference_protected_pixels": 0,
+        "other_reference_label_mismatch_pixels": 0
+      }
+    },
+    "prediction": {
+      "file": "prediction-candidate.npz",
+      "seed": 11,
+      "assessment": {
+        "candidate_id": "377d6a841de21319066a85c24d9804defe50b072e58bb2aa1b6899e72916aa7a",
+        "candidate_file_sha256": "6fbb9fe7872fe2e41434b4173f7141c9b9a2e949b58d17da6e3e38f78fee48ae",
+        "candidate_content_sha256": "e5ad6ce36b7e017d9763a51008bfd7e67bae7d67ecdbafc0a56e149d6cd3fc5e",
+        "candidate_artifacts": {
+          "slice": {
+            "path": "assets/377d6a841de21319066a85c24d9804defe50b072e58bb2aa1b6899e72916aa7a.npz",
+            "sha256": "6fbb9fe7872fe2e41434b4173f7141c9b9a2e949b58d17da6e3e38f78fee48ae"
+          },
+          "overlay": {
+            "path": "assets/377d6a841de21319066a85c24d9804defe50b072e58bb2aa1b6899e72916aa7a.png",
+            "sha256": "8284ef84c812ee7b3d48c479bc75fee41e7f27cf389232147f89706af8088a65"
+          },
+          "content_sha256": "e5ad6ce36b7e017d9763a51008bfd7e67bae7d67ecdbafc0a56e149d6cd3fc5e"
+        },
+        "original_artifacts": {
+          "slice": {
+            "path": "assets/source-e686bd7ce4b5aca6ed688c0d194ca4294ca32a5f9721c26e0a753024444c5959.npz",
+            "sha256": "e686bd7ce4b5aca6ed688c0d194ca4294ca32a5f9721c26e0a753024444c5959"
+          },
+          "overlay": {
+            "path": "assets/source-ec23641a204a6bbb7e5150545d4708fa1e5474a16c9f424b81adf87e2316eb0e.png",
+            "sha256": "316d7f03a99c6552a3513954d39ebffcb3b4884db6933729ce8a6d52cb94db32"
+          },
+          "description": null,
+          "material_kind": "annotated_axial_ct",
+          "provenance": {
+            "source_sha256": "70364079fc4bd8701450ac922830835bd70078b9072a043de43a5f0c0d77e84c"
+          },
+          "t2_reference": null,
+          "sha256": "e686bd7ce4b5aca6ed688c0d194ca4294ca32a5f9721c26e0a753024444c5959"
+        },
+        "predicted_or_reference_target_label": 1,
+        "associated_reference_label": 1,
+        "reference_target_matched": true,
+        "actual_field_replayed": true,
+        "initial_control_positions_rc": [
+          [
+            226,
+            172
+          ],
+          [
+            235,
+            114
+          ],
+          [
+            259,
+            147
+          ],
+          [
+            210,
+            140
+          ],
+          [
+            255,
+            125
+          ],
+          [
+            240,
+            157
+          ],
+          [
+            222,
+            127
+          ],
+          [
+            227,
+            145
+          ]
+        ],
+        "applied_control_positions_rc": [
+          [
+            226,
+            173
+          ],
+          [
+            236,
+            114
+          ],
+          [
+            260,
+            148
+          ],
+          [
+            212,
+            140
+          ],
+          [
+            256,
+            126
+          ],
+          [
+            240,
+            156
+          ],
+          [
+            223,
+            126
+          ],
+          [
+            227,
+            146
+          ]
+        ],
+        "measured_search_candidate_diameter_mm": 49.55620674499941,
+        "independently_measured_candidate_diameter_mm": 49.3064818293764,
+        "reference_checks_pass": false,
+        "diameter_check_pass": true,
+        "changed_image": true,
+        "unsafe_change": true,
+        "passes_independent_augmentation": false,
+        "changed_image_pixels": 3044,
+        "changed_reference_label_pixels": 132,
+        "outside_reference_allowed_image_pixels": 88,
+        "outside_reference_allowed_label_pixels": 0,
+        "reference_protected_image_pixels": 0,
+        "target_overlap_reference_protected_pixels": 0,
+        "other_reference_label_mismatch_pixels": 0
+      }
+    }
+  }
+}

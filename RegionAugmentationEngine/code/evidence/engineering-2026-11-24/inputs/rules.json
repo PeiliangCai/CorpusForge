@@ -1,0 +1,44 @@
+{
+  "schema_version": "t3-example-rules-1",
+  "task_id": "t3-engineering-2026-11-24",
+  "target_count": 4,
+  "candidate_limit": 7,
+  "tendencies": [
+    {
+      "id": "example-widen",
+      "original_text": "将合成切片中已有病灶的最大轴位长径调至 17.6 至 19.0 毫米。",
+      "interval_mm": [
+        17.6,
+        19.0
+      ],
+      "source": {
+        "kind": "engineering_example",
+        "reference": "T3 合成切片与计数用例"
+      }
+    },
+    {
+      "id": "example-preserve-size",
+      "original_text": "将合成切片中已有的第二类示例病灶最大轴位长径保持在 13.2 至 15.2 毫米。",
+      "interval_mm": [
+        13.2,
+        15.2
+      ],
+      "source": {
+        "kind": "engineering_example",
+        "reference": "T3 合成切片与计数用例"
+      }
+    },
+    {
+      "id": "example-unavailable",
+      "original_text": "在已有第三类合成示例病灶上获得 8 至 10 毫米的最大轴位长径。",
+      "interval_mm": [
+        8.0,
+        10.0
+      ],
+      "source": {
+        "kind": "engineering_example",
+        "reference": "T3 合成切片与计数用例"
+      }
+    }
+  ]
+}

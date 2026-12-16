@@ -1,0 +1,103 @@
+{
+  "schema_version": "t3-materials-1",
+  "materials": [
+    {
+      "id": "engine-01",
+      "slice": "engine-01.npz",
+      "material_kind": "synthetic",
+      "scope": "single_axial_slice",
+      "modality": "CT",
+      "lesions": [
+        {
+          "id": "engine-01-lesion-1",
+          "label": 1,
+          "findings": {
+            "example-widen": {
+              "status": "present",
+              "basis": "合成切片构造时已逐灶指定。"
+            },
+            "example-preserve-size": {
+              "status": "absent",
+              "basis": "合成切片构造时已逐灶指定。"
+            },
+            "example-unavailable": {
+              "status": "absent",
+              "basis": "合成切片构造时已逐灶指定。"
+            }
+          }
+        },
+        {
+          "id": "engine-01-lesion-2",
+          "label": 2,
+          "findings": {
+            "example-widen": {
+              "status": "absent",
+              "basis": "合成切片构造时已逐灶指定。"
+            },
+            "example-preserve-size": {
+              "status": "absent",
+              "basis": "合成切片构造时已逐灶指定。"
+            },
+            "example-unavailable": {
+              "status": "absent",
+              "basis": "合成切片构造时已逐灶指定。"
+            }
+          }
+        }
+      ],
+      "annotation_source": "合成影像构造时的二维轮廓标签",
+      "original_description": "合成轴位 CT 工程输入。",
+      "display_window": [
+        -125,
+        125
+      ]
+    },
+    {
+      "id": "engine-02",
+      "slice": "engine-02.npz",
+      "material_kind": "synthetic",
+      "scope": "single_axial_slice",
+      "modality": "CT",
+      "lesions": [
+        {
+          "id": "engine-02-lesion-1",
+          "label": 1,
+          "findings": {
+            "example-widen": {
+              "status": "absent",
+              "basis": "合成切片构造时已逐灶指定。"
+            },
+            "example-preserve-size": {
+              "status": "present",
+              "basis": "合成切片构造时已逐灶指定。"
+            },
+            "example-unavailable": {
+              "status": "absent",
+              "basis": "合成切片构造时已逐灶指定。"
+            }
+          }
+        }
+      ],
+      "annotation_source": "合成影像构造时的二维轮廓标签",
+      "original_description": "合成轴位 CT 工程输入。",
+      "display_window": [
+        -125,
+        125
+      ]
+    },
+    {
+      "id": "engine-03",
+      "slice": "engine-03.npz",
+      "material_kind": "synthetic",
+      "scope": "single_axial_slice",
+      "modality": "CT",
+      "lesions": [],
+      "annotation_source": "合成影像构造时的二维轮廓标签",
+      "original_description": "合成轴位 CT 工程输入。",
+      "display_window": [
+        -125,
+        125
+      ]
+    }
+  ]
+}

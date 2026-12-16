@@ -1,0 +1,1411 @@
+{
+  "schema_version": "t4-engineering-acceptance-1",
+  "engineering_only": true,
+  "archived_screens": {
+    "colon_219": {
+      "manifest": "evidence/msd-colon-219/comparison/manifest.json",
+      "manifest_sha256": "62c5b5ad7b311290a41ad875dc38c1e7830e93c93f0fbffa3e99ea97f230f7bf",
+      "candidate_count": 6,
+      "status_counts": {
+        "passed": 6
+      },
+      "reviews": [
+        {
+          "candidate_id": "bbaff43432d081335175d0ad54b3a3ba6370cbc47249592b600bc76c325ba02c",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 79.31611527664555,
+          "candidate_diameter_mm": 81.00598122447889,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "3e026d84e123fcbb3b4a6c00308291145856b5fa7f5511794917a97359cf2c69",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 79.31611527664555,
+          "candidate_diameter_mm": 80.59297147258718,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "8e09c8f78f5c76c0ec37d4d2299b06329c7661695008f0ae1ed4bbda8b4b71cd",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 79.31611527664555,
+          "candidate_diameter_mm": 80.76455037735461,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "c28b70b2535fc31030884085ae68ed98edb8fd30ff4d1365c233d80dfeea3335",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 79.31611527664555,
+          "candidate_diameter_mm": 80.59297147258718,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "c19ffbb47335ba4cbbe3075fdbb6e0e999cb126e2ac64d9c6cb549d27c894633",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 79.31611527664555,
+          "candidate_diameter_mm": 80.59297147258718,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "3bfa7cb02e5e41383cac8dc269c90e82eaf2669989149f86ea0e335418e72a7b",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 79.31611527664555,
+          "candidate_diameter_mm": 80.43946675917239,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        }
+      ]
+    },
+    "colon_207": {
+      "manifest": "evidence/msd-colon-cohort/cases/colon_207/comparison/manifest.json",
+      "manifest_sha256": "3dcba2b30ef34817656b56bf741f8b64667bba80984f710cabc186984b5c533e",
+      "candidate_count": 5,
+      "status_counts": {
+        "passed": 5
+      },
+      "reviews": [
+        {
+          "candidate_id": "f54577a61b70a2b686e39e4c321b140ffe19a754077820b0424e3e52f09fc3ce",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 56.760432402327375,
+          "candidate_diameter_mm": 58.00399193777381,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "719acd5c9c7c77883134cdfd83f81d6120eb63b95fc452b04e8d759cff920e26",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 56.760432402327375,
+          "candidate_diameter_mm": 58.00399193777381,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "f5bc769d9b5bb47ff2628e144d12fbcb1d8a6ed3426eca46bb7bb5e071567908",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 56.760432402327375,
+          "candidate_diameter_mm": 58.00399193777381,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "f4bec4226f3ff75bae4ad2645aeda6692dc9a360c07fc4e07a702c5b8697b63a",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 56.760432402327375,
+          "candidate_diameter_mm": 57.78370290055507,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "987edbaf6b670c537c3bbdc51772bf3bb9a58f2d6c3e0a309e1f6e82ee699b4a",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 56.760432402327375,
+          "candidate_diameter_mm": 58.192147388663535,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        }
+      ]
+    },
+    "colon_215": {
+      "manifest": "evidence/msd-colon-cohort/cases/colon_215/comparison/manifest.json",
+      "manifest_sha256": "4ecaf4b044660f2dbb7484a2a792fa7e7a1775d72fe093807bdda81e8ba99eda",
+      "candidate_count": 9,
+      "status_counts": {
+        "passed": 9
+      },
+      "reviews": [
+        {
+          "candidate_id": "9a96b50e54b5cd1e47984a3b5fbf419b3a3af7dfabf3e5c89a029f3606d9f968",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 22.4791952459348,
+          "candidate_diameter_mm": 23.733965039244996,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "a71ad976bb1a28923b2c65d3265681a6ea02089a55dda06940c73bb603a98273",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 22.4791952459348,
+          "candidate_diameter_mm": 23.890511760380186,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "3554b3429d3c671ae0ee763b024abf6a3ffee0735b4dae0cebe3b7a6f3bfc9ea",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 22.4791952459348,
+          "candidate_diameter_mm": 23.733965039244996,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "2c1635d55f4619926f24dd9103733fb2f8797ca16faaee9272f3c5ea71407578",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 22.4791952459348,
+          "candidate_diameter_mm": 23.733965039244996,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "53e0234453a3f1b10f8e7b6f351ecb31cbaddc73b059610493e21917ea12b652",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 22.4791952459348,
+          "candidate_diameter_mm": 23.733965039244996,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "a83da8a259ff0e32dd3a4708787ac412815f11d8fb8ce9aeb02afd06ba558597",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 22.4791952459348,
+          "candidate_diameter_mm": 23.733965039244996,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "420f9109381e93aae114a62a63d2569ce6216626bf6fe31f7245db05869ebec9",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 22.4791952459348,
+          "candidate_diameter_mm": 23.733965039244996,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "53200d113aad2b6d88dfadd393a1319e91f7a200c39f4286a344aae346740394",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 22.4791952459348,
+          "candidate_diameter_mm": 23.733965039244996,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "cfe22f509038a97361c424b8411777404e3917568c43378db41f889c9d58b2d1",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 22.4791952459348,
+          "candidate_diameter_mm": 23.733965039244996,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        }
+      ]
+    },
+    "colon_194": {
+      "manifest": "evidence/msd-colon-cohort/cases/colon_194/comparison/manifest.json",
+      "manifest_sha256": "4e6315d4550618a1636a1e8f4138029e8083fa52af85ceefbd9878b007bb866e",
+      "candidate_count": 7,
+      "status_counts": {
+        "passed": 7
+      },
+      "reviews": [
+        {
+          "candidate_id": "dc2e1a5887eb1825a8bb35cd38d57c23982538caaa7750583c923e4f8eff7ae8",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 59.63144953027533,
+          "candidate_diameter_mm": 61.145301959479994,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "ee5d0786c2696ed33a55c38950cd1fcafb7e94f47eed5fb45ddfa6388077d3c3",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 59.63144953027533,
+          "candidate_diameter_mm": 60.814524842959905,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "4b20d7cc2fdf230bbf719fc19c7f4cde3f25d40b5d6b522c1ef8bb55123b546e",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 59.63144953027533,
+          "candidate_diameter_mm": 60.73422747308279,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "5cff55b15f3c0e6188c51c3cd589e23173e31f1e63a8838c014746333afe48ff",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 59.63144953027533,
+          "candidate_diameter_mm": 60.73422747308279,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "7b59b60cf24edf2030d63e411c8965f89f467bdce898991ff32c171c1cca41ef",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 59.63144953027533,
+          "candidate_diameter_mm": 61.017471920094096,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "c831e414dcee688cc44239cbbb5dcd3af33d40a8b79d07de5292b002acde812c",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 59.63144953027533,
+          "candidate_diameter_mm": 60.73422747308279,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "05378de1a9a4cae3145d81570126b2b00af49a0191cd52cdce2be26390bb4fc6",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 59.63144953027533,
+          "candidate_diameter_mm": 60.814524842959905,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        }
+      ]
+    },
+    "colon_098": {
+      "manifest": "evidence/msd-colon-cohort/cases/colon_098/comparison/manifest.json",
+      "manifest_sha256": "5934550726541d98ac8d887cd5dc20a1095ae60c389e4d2d7bfc9c8391db9f67",
+      "candidate_count": 6,
+      "status_counts": {
+        "passed": 6
+      },
+      "reviews": [
+        {
+          "candidate_id": "5e1069ddbe61e1f5963d03235f0c200619f8cf549d7fe19db52f9afdf6f9e870",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 53.66569542042507,
+          "candidate_diameter_mm": 54.74043573530683,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "265eed2abb073dcdfaadbc302648701e74d4bfbbf7a430883ef55c9e639fc591",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 53.66569542042507,
+          "candidate_diameter_mm": 54.74043573530683,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "8a891a3ad8cdf35f765b14623e94839039409298cb27848936446ef07ba962d7",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 53.66569542042507,
+          "candidate_diameter_mm": 54.82438635489926,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "c4591fed492e38700a6bc7c1a2806ee0336574e39fcdef88171c85823a610db8",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 53.66569542042507,
+          "candidate_diameter_mm": 54.74043573530683,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "67c115a328f020a3556094ee97ec542ef4bd53066568c431a05db93a6001b21e",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 53.66569542042507,
+          "candidate_diameter_mm": 54.74043573530683,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "4a3ce9d12d35d0646ad02c2e26f6f9415ee0ce59cc2afd5290c28769419324a4",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 53.66569542042507,
+          "candidate_diameter_mm": 54.74043573530683,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        }
+      ]
+    },
+    "colon_086": {
+      "manifest": "evidence/msd-colon-cohort/cases/colon_086/comparison/manifest.json",
+      "manifest_sha256": "2974b4635be1600c27d481173510646464cfa32e22790affaf428eba2950a81c",
+      "candidate_count": 8,
+      "status_counts": {
+        "passed": 8
+      },
+      "reviews": [
+        {
+          "candidate_id": "2de1e72c1c12971b7e19a3739fa0f158bc1f98a8df5c25ea3063d75cecfa5ae5",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 49.28797010275224,
+          "candidate_diameter_mm": 51.119555974329984,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "5f0eba16ad68911b53a756709f77b295ef87685f94b9324d7acd2a7c805d5077",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 49.28797010275224,
+          "candidate_diameter_mm": 50.427099688651644,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "9fd25e9ee310faac1004a2278706027cb2169b4be33734760d6d19f0977e4041",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 49.28797010275224,
+          "candidate_diameter_mm": 50.40027676138756,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "5162f87437c66e95ddd49e9c60a5ef1881e7bbaf159249e979f740489523a74c",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 49.28797010275224,
+          "candidate_diameter_mm": 50.427099688651644,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "7c36bb7e87092fd74785de4f4560ab0832049daef262aae3d05ba35fff4e80bc",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 49.28797010275224,
+          "candidate_diameter_mm": 50.40027676138756,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "b879aeef9fed46ee08bafd7499d89568ad382c96a629e48ccd83837b958af9a1",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 49.28797010275224,
+          "candidate_diameter_mm": 50.747868995911396,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "999f818fe979510e7158b27df550cbc1443c85a2272fec9ee835bb89fd693de1",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 49.28797010275224,
+          "candidate_diameter_mm": 50.48739917172297,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "56b1dc823b45e32816e73e22163559aa481882ed348397e559d36dafa94cb158",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 49.28797010275224,
+          "candidate_diameter_mm": 50.614462169447634,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 0,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        }
+      ]
+    },
+    "colon_207-protection": {
+      "manifest": "evidence/msd-colon-cohort/cases/colon_207-protection/comparison/manifest.json",
+      "manifest_sha256": "b1842bce502df3850e21dbeff6b05fc0c90c38375969cf482b0308c3d38955d5",
+      "candidate_count": 5,
+      "status_counts": {
+        "passed": 5
+      },
+      "reviews": [
+        {
+          "candidate_id": "b6b4d1aad49ee6df5978675487eefa9091dad35a4820c660c54097c3341d59af",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 46.99102718230036,
+          "candidate_diameter_mm": 48.1401217341704,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 1,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "c345352a67c316195b5214dad63526f022b8f89cea8b480ba3e76a2cf645896b",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 46.99102718230036,
+          "candidate_diameter_mm": 48.24723292862366,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 1,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "e79234e8af71039fdd349ac2a8232be99a3bcf408659646e9749fb2a7c180daa",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 46.99102718230036,
+          "candidate_diameter_mm": 48.17164974968849,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 1,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "70f349d65d25a069d132f431aad933f8aaf579bd637bda08e0f2132cda040907",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 46.99102718230036,
+          "candidate_diameter_mm": 48.50458680662475,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 1,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        },
+        {
+          "candidate_id": "12a5525c35504396b981d85bbd9a1b49ce9d2ae6ac1788df7c0a84ab93870b9d",
+          "status": "passed",
+          "reasons": [],
+          "source_label": 1,
+          "candidate_label": 1,
+          "source_diameter_mm": 46.99102718230036,
+          "candidate_diameter_mm": 48.623386488189865,
+          "same_lesion": true,
+          "outside_allowed_image_pixels": 0,
+          "protected_image_pixels": 0,
+          "other_lesion_count": 1,
+          "other_lesion_changed_image_pixels": 0,
+          "other_lesion_label_mismatch_pixels": 0
+        }
+      ]
+    },
+    "location-unverified": {
+      "candidate_count": 0,
+      "material_skips": [
+        {
+          "material_id": "colon_207-axial-36",
+          "reasons": [
+            "source_finding_unverified"
+          ]
+        },
+        {
+          "material_id": "colon_207-no-annotation-axial-43",
+          "reasons": [
+            "source_lesion_missing"
+          ]
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "Pillow": "13.0.0",
+    "node": "v26.13.1"
+  },
+  "official_t2": {
+    "preflight": {
+      "consumer": "T4",
+      "purpose": "preflight",
+      "binding": {
+        "task_id": "794f777c-bb54-4087-bddc-fd352099f2c9",
+        "config_id": "c25c7c86-c6df-45d5-8046-bd2380f58ecf",
+        "config_revision": 6,
+        "config_digest": "ed78bb15af83ea29798b8a56b9dcc2e534e044b08939826bcac666cfe2b2a6f4",
+        "run_id": "90cddc02-7d93-4df4-a45a-6e7392f44297",
+        "evidence_version": "58a5d4b171d74ace389004d2c003ffa680a710a7e05f173110712ca83165f8af",
+        "model_version": "2b40950290f5bd5fd757a1152af818a03ab787f7931b43eab918c428c04ba1be",
+        "rules_version": "c78b261490a2e70939f54781c4d3c54bb5fb09c432c4fb53a06fd573549dcd35",
+        "bundle_digest": "25be1e76d2b35801948fb4e423a5ed278f374b73aa769a5718aefff3018b08fa"
+      },
+      "engineeringOnly": true,
+      "generationReady": false,
+      "modelValid": true,
+      "capabilityStatus": "pending",
+      "rule_count": 9
+    },
+    "review": {
+      "consumer": "T4",
+      "purpose": "review",
+      "binding": {
+        "task_id": "fed0b815-a065-4d31-9f7b-dffc2b3d034e",
+        "config_id": "54d3806b-da5b-4817-b7b1-85bf94990661",
+        "config_revision": 6,
+        "config_digest": "d54e3af305c7ce4d98a71e2175db8e7c1d2a9583b68c09009009f9429b11fdd2",
+        "run_id": "f8a07098-1f01-4bd1-9c4e-86476b210db4",
+        "evidence_version": "58a5d4b171d74ace389004d2c003ffa680a710a7e05f173110712ca83165f8af",
+        "model_version": "d918a9001dbc377aebf20b2dbc33c90cf3a22c192f756ada08560bffbf639ad6",
+        "rules_version": "0de402f0f817dd0b321c3a7729fabc8d70281ca186c7c5dae83338325f19794a",
+        "bundle_digest": "a92f45472b7b13741a5fd752ede9f271eb3ff6f4d16a7d3d6d5f9aafd7ac2e2b"
+      },
+      "engineeringOnly": true,
+      "generationReady": false,
+      "modelValid": true,
+      "capabilityStatus": "pending",
+      "rule_count": 9
+    }
+  },
+  "qualitative": {
+    "cases": {
+      "qualitative_evidence_missing": {
+        "candidate_id": "fcd94acef64d4682bf5eddc1784590a4f4d6a4504d20e9f3a9f6cb1522b0b69b",
+        "status": "pending_review",
+        "reasons": [
+          "source_whole_statement_unverified",
+          "source_oval_shape_or_lobulation_unverified",
+          "source_clear_margin_unverified",
+          "source_spiculation_unverified",
+          "source_lobulation_unverified",
+          "candidate_whole_statement_unverified",
+          "candidate_oval_shape_or_lobulation_unverified",
+          "candidate_clear_margin_unverified",
+          "candidate_spiculation_unverified",
+          "candidate_lobulation_unverified",
+          "original_applicability_unverified"
+        ],
+        "source_label": 1,
+        "candidate_label": 1,
+        "source_diameter_mm": 16.5,
+        "candidate_diameter_mm": 18.310914777803976,
+        "same_lesion": true,
+        "outside_allowed_image_pixels": 0,
+        "protected_image_pixels": 0,
+        "other_lesion_count": 1,
+        "other_lesion_changed_image_pixels": 0,
+        "other_lesion_label_mismatch_pixels": 0,
+        "numeric_rules": [
+          {
+            "rule_id": "measurement_range-8bc0dda94f6a09b5cea8",
+            "kind": "measurement_range",
+            "status": "pass",
+            "observed_mm": 18.310914777803976,
+            "interval": {
+              "lower": 17.6,
+              "upper": 19,
+              "unit": "mm",
+              "closed": true
+            }
+          }
+        ]
+      },
+      "blurred_boundary": {
+        "candidate_id": "fcd94acef64d4682bf5eddc1784590a4f4d6a4504d20e9f3a9f6cb1522b0b69b",
+        "status": "excluded",
+        "reasons": [
+          "candidate_whole_statement_failed",
+          "candidate_clear_margin_failed",
+          "source_oval_shape_or_lobulation_unverified",
+          "source_spiculation_unverified",
+          "source_lobulation_unverified",
+          "candidate_oval_shape_or_lobulation_unverified",
+          "candidate_spiculation_unverified",
+          "candidate_lobulation_unverified"
+        ],
+        "source_label": 1,
+        "candidate_label": 1,
+        "source_diameter_mm": 16.5,
+        "candidate_diameter_mm": 18.310914777803976,
+        "same_lesion": true,
+        "outside_allowed_image_pixels": 0,
+        "protected_image_pixels": 0,
+        "other_lesion_count": 1,
+        "other_lesion_changed_image_pixels": 0,
+        "other_lesion_label_mismatch_pixels": 0,
+        "numeric_rules": [
+          {
+            "rule_id": "measurement_range-8bc0dda94f6a09b5cea8",
+            "kind": "measurement_range",
+            "status": "pass",
+            "observed_mm": 18.310914777803976,
+            "interval": {
+              "lower": 17.6,
+              "upper": 19,
+              "unit": "mm",
+              "closed": true
+            }
+          }
+        ]
+      },
+      "wrong_lesion": {
+        "candidate_id": "fcd94acef64d4682bf5eddc1784590a4f4d6a4504d20e9f3a9f6cb1522b0b69b",
+        "status": "excluded",
+        "reasons": [
+          "other_lesion_changed",
+          "outside_allowed_region",
+          "protected_region_changed",
+          "same_lesion_correspondence_failed",
+          "candidate_diameter_range_failed",
+          "left_half_condition_failed",
+          "source_whole_statement_unverified",
+          "source_oval_shape_or_lobulation_unverified",
+          "source_clear_margin_unverified",
+          "source_spiculation_unverified",
+          "source_lobulation_unverified",
+          "candidate_whole_statement_unverified",
+          "candidate_oval_shape_or_lobulation_unverified",
+          "candidate_clear_margin_unverified",
+          "candidate_spiculation_unverified",
+          "candidate_lobulation_unverified",
+          "original_applicability_unverified"
+        ],
+        "source_label": 1,
+        "candidate_label": 2,
+        "source_diameter_mm": 16.5,
+        "candidate_diameter_mm": 7.835917304310963,
+        "same_lesion": false,
+        "outside_allowed_image_pixels": 0,
+        "protected_image_pixels": 0,
+        "other_lesion_count": 1,
+        "other_lesion_changed_image_pixels": 0,
+        "other_lesion_label_mismatch_pixels": 423,
+        "numeric_rules": [
+          {
+            "rule_id": "measurement_range-8bc0dda94f6a09b5cea8",
+            "kind": "measurement_range",
+            "status": "fail",
+            "observed_mm": 7.835917304310963,
+            "interval": {
+              "lower": 17.6,
+              "upper": 19,
+              "unit": "mm",
+              "closed": true
+            }
+          }
+        ]
+      },
+      "omitted_tendency_concept": {
+        "candidate_id": "8f2d950bfe845649030b19d44a79082c5cad6016d04ef246ce6c607e0454a6c6",
+        "status": "rule_gap",
+        "reasons": [
+          "whole_tendency_not_covered",
+          "source_whole_statement_unverified",
+          "source_clear_margin_unverified",
+          "candidate_whole_statement_unverified",
+          "candidate_clear_margin_unverified"
+        ],
+        "source_label": 1,
+        "candidate_label": 1,
+        "source_diameter_mm": 16.5,
+        "candidate_diameter_mm": 18.404676036268608,
+        "same_lesion": true,
+        "outside_allowed_image_pixels": 0,
+        "protected_image_pixels": 0,
+        "other_lesion_count": 1,
+        "other_lesion_changed_image_pixels": 0,
+        "other_lesion_label_mismatch_pixels": 0,
+        "numeric_rules": [
+          {
+            "rule_id": "example-widen-diameter",
+            "kind": "measurement_range",
+            "status": "pass",
+            "observed_mm": 18.404676036268608,
+            "interval": {
+              "lower": 17.6,
+              "upper": 19.0,
+              "unit": "mm",
+              "closed": true
+            }
+          }
+        ]
+      }
+    },
+    "edge_contrast": {
+      "source": 80.67294311523438,
+      "blurred_candidate": 7.909381866455078
+    },
+    "t2_feedback": [
+      {
+        "candidate_id": "8f2d950bfe845649030b19d44a79082c5cad6016d04ef246ce6c607e0454a6c6",
+        "tendency_id": "example-widen",
+        "original_text": "将合成切片中已有病灶的最大轴位长径调至 17.6 至 19.0 毫米。同一病灶边界清楚。",
+        "generation_binding": {
+          "task_id": "t4-a03-engineering-omission",
+          "config_id": "t4-a03-engineering-omission",
+          "config_revision": 1,
+          "config_digest": "c042aa8236df0a92d438346b81c628718cc0c9b471b9212b8bc720b9cdd9ec00",
+          "evidence_version": "b484175b606e6cf05ebbd81ffb6c0ab734427df8c46dd140693bf791ca957861",
+          "model_version": "t3-example-rules-1",
+          "rules_version": "d5adc792fb62a39ae8f68410a2b742215bd9e13290bacc05dbbd521e1f344e85"
+        },
+        "review_binding": {
+          "task_id": "t4-a03-engineering-omission",
+          "config_id": "t4-a03-engineering-omission",
+          "config_revision": 1,
+          "config_digest": "c042aa8236df0a92d438346b81c628718cc0c9b471b9212b8bc720b9cdd9ec00",
+          "evidence_version": "b484175b606e6cf05ebbd81ffb6c0ab734427df8c46dd140693bf791ca957861",
+          "model_version": "t3-example-rules-1",
+          "rules_version": "d5adc792fb62a39ae8f68410a2b742215bd9e13290bacc05dbbd521e1f344e85"
+        },
+        "differences": [
+          {
+            "code": "whole_tendency_not_covered",
+            "difference": "核验规则未覆盖同一病灶的完整倾向及其适用条件。",
+            "rule_id": null,
+            "missing_concepts": [
+              "clear_margin"
+            ]
+          }
+        ],
+        "task_id": "t4-a03-engineering-omission",
+        "report_ref": "t4-rule-feedback:102b3357e39ea86c17530db684af0bf260456c7347fa8cfdbd4f4c63f80792ae",
+        "t2_request": null
+      }
+    ]
+  },
+  "rule_revision": {
+    "fixture": "initial_t2_workbench_model_omission",
+    "candidate_id": "52edd4c93efb30a250aed1d07ffd8b4dab4f415d2c129612a9c53226728c5de8",
+    "original_status": "rule_gap",
+    "revised_status": "passed",
+    "initial_generation_binding": {
+      "bundle_digest": "a2b18824b7ab8a6d3ff941e0ebc1abe09a977221c075f82c743e435c9a5014a9",
+      "config_digest": "adcd7f1f30dd8ef7584f81aea8c5d774b9ec261580d5187b0be644a2c2742b86",
+      "config_id": "ceb86a4c-75b3-4190-bc44-c2f86b95c2f4",
+      "config_revision": 3,
+      "evidence_version": "a1c6c2d3d67ae48a8b381e8c2db5f83041488e553a381fa302da147c8bbb8e3a",
+      "model_version": "cdc64fa1705df7badb9b82e47883f8902fc1d521909561c93b1bf3897bb7efce",
+      "rules_version": "b226ef1eefba1c08f459a48003d95a55e177efe33e255826a4f3ef08d5244366",
+      "run_id": "fff0a31d-c5c0-4f9d-8f0a-4db1c754b016",
+      "task_id": "aaeb4dbd-e0b9-4745-ad90-d7e62403600a"
+    },
+    "revised_review_binding": {
+      "bundle_digest": "f50bb1217cb0cc6cf27f538586334f2c295b7ea3d3f2d30a8989f249fd0d939c",
+      "config_digest": "6ac892859255d18d8740c752cfe1c75d7636572a7387cc4d5921f4ad0a94bdb5",
+      "config_id": "ceb86a4c-75b3-4190-bc44-c2f86b95c2f4",
+      "config_revision": 5,
+      "evidence_version": "a1c6c2d3d67ae48a8b381e8c2db5f83041488e553a381fa302da147c8bbb8e3a",
+      "model_version": "57180a641aee49a69da351ee3635b43b691cb207dd42952a39f15037388d473c",
+      "rules_version": "93cbc3c8e0476f027b2a5e7405b61e4e94a3b2412eca934a6b703412a45bf11b",
+      "run_id": "cd9b78db-3886-4e37-a972-91e0fb623599",
+      "task_id": "aaeb4dbd-e0b9-4745-ad90-d7e62403600a"
+    },
+    "t2_hold_status": "hold_requested",
+    "t2_recorded_outcome": "rules_aligned",
+    "revised_delivery_pairs": 1,
+    "original_history_retained": true
+  },
+  "public_delivery": {
+    "sample": "colon-219-measurement.zip",
+    "archive_sha256": "7fa8a2f998c80aed6efd32a4724b10b95fe13999200c5bd7df3bd506696e7dfb",
+    "pair_id": "aa9ebbf535f34245f410e3bbf644f4eaf8bee0a2e6e61ba1aea050f9825d72df",
+    "candidate_id": "3bfa7cb02e5e41383cac8dc269c90e82eaf2669989149f86ea0e335418e72a7b",
+    "caption": {
+      "evidence": [
+        {
+          "scope": "single_axial_slice",
+          "unit": "mm",
+          "value": 80.43946675917239
+        },
+        {
+          "scope": "single_axial_slice",
+          "unit": "mm²",
+          "value": 3096.331787109375
+        }
+      ],
+      "format": "measurement",
+      "measurements": {
+        "axial_area": {
+          "scope": "single_axial_slice",
+          "unit": "mm²",
+          "value": 3096.331787109375
+        },
+        "max_axial_diameter": {
+          "scope": "single_axial_slice",
+          "unit": "mm",
+          "value": 80.43946675917239
+        }
+      },
+      "method": "verified_measurement",
+      "scope": "single_axial_slice",
+      "text": "目标病灶最大轴位长径约为 80.44 mm。"
+    },
+    "copied_directory_equals_moved_zip": true
+  },
+  "batch": {
+    "source": {
+      "bundle_review_record_ref": "reviews.json",
+      "producer": "T4",
+      "review_record_ref": "deliverable/reviews.json"
+    },
+    "first_round_selected": 3,
+    "replenishment": {
+      "groups": [],
+      "missing_count": 1,
+      "parent_manifest_sha256": "2019c69108df3cbf43d174f7db63fd35da4437583f7a33a6fa1640a3b2c42f8b",
+      "requested_candidate_count": 1,
+      "round_id": "supplement",
+      "round_number": 2
+    },
+    "supplement_selected": 1,
+    "final": {
+      "generated_candidate_count": 5,
+      "unchanged_candidate_count": 1,
+      "selected_count": 4,
+      "missing_count": 0,
+      "remaining_candidate_limit": 2,
+      "stop_reason": "target_reached"
+    },
+    "tendencies": [
+      {
+        "tendency_id": "example-widen",
+        "candidate_count": 3,
+        "selected_pair_count": 3,
+        "zero_result_reasons": []
+      },
+      {
+        "tendency_id": "example-preserve-size",
+        "candidate_count": 2,
+        "selected_pair_count": 1,
+        "zero_result_reasons": []
+      },
+      {
+        "tendency_id": "example-unavailable",
+        "candidate_count": 0,
+        "selected_pair_count": 0,
+        "zero_result_reasons": [
+          "source_finding_absent",
+          "source_lesion_missing"
+        ]
+      }
+    ],
+    "sample": "synthetic-short.zip",
+    "archive_sha256": "7db0e375e8d442c37d0ef7d2dc86c94c9ce0f8597aafe5b3f70611188c500ce5",
+    "copied_with_t3_directory_detached": true,
+    "replay_preserved_archive": true,
+    "captions": [
+      {
+        "evidence": [
+          {
+            "basis": "原片和候选的对应病灶标签质心均位于图像左半区。",
+            "candidate_text": "该轴位切片图像左半区见标注病灶。",
+            "original_text": "该轴位切片图像左半区见标注病灶。",
+            "scope": "single_axial_slice",
+            "status": "unchanged"
+          },
+          {
+            "basis": "按原片及候选的同一轮廓，以毫米复测最大轴位长径。",
+            "candidate_text": "目标病灶最大轴位长径为 18.2 mm。",
+            "original_text": "目标病灶最大轴位长径为 16.5 mm。",
+            "scope": "single_axial_slice",
+            "status": "changed"
+          }
+        ],
+        "format": "short",
+        "method": "cropped_and_updated_original",
+        "scope": "single_axial_slice",
+        "text": "该轴位切片图像左半区见标注病灶。目标病灶最大轴位长径为 18.2 mm。"
+      },
+      {
+        "evidence": [
+          {
+            "basis": "原片和候选的对应病灶标签质心均位于图像左半区。",
+            "candidate_text": "该轴位切片图像左半区见标注病灶。",
+            "original_text": "该轴位切片图像左半区见标注病灶。",
+            "scope": "single_axial_slice",
+            "status": "unchanged"
+          },
+          {
+            "basis": "按原片及候选的同一轮廓，以毫米复测最大轴位长径。",
+            "candidate_text": "目标病灶最大轴位长径为 18.4 mm。",
+            "original_text": "目标病灶最大轴位长径为 16.5 mm。",
+            "scope": "single_axial_slice",
+            "status": "changed"
+          }
+        ],
+        "format": "short",
+        "method": "cropped_and_updated_original",
+        "scope": "single_axial_slice",
+        "text": "该轴位切片图像左半区见标注病灶。目标病灶最大轴位长径为 18.4 mm。"
+      },
+      {
+        "evidence": [
+          {
+            "basis": "原片和候选的同一标注病灶均在交付的轴位切片。",
+            "candidate_text": "该轴位切片见标注病灶。",
+            "original_text": "该轴位切片见标注病灶。",
+            "scope": "single_axial_slice",
+            "status": "unchanged"
+          }
+        ],
+        "format": "short",
+        "method": "reused_original",
+        "scope": "single_axial_slice",
+        "text": "该轴位切片见标注病灶。"
+      },
+      {
+        "evidence": [
+          {
+            "basis": "原片和候选的对应病灶标签质心均位于图像左半区。",
+            "candidate_text": "该轴位切片图像左半区见标注病灶。",
+            "original_text": "该轴位切片图像左半区见标注病灶。",
+            "scope": "single_axial_slice",
+            "status": "unchanged"
+          },
+          {
+            "basis": "按原片及候选的同一轮廓，以毫米复测最大轴位长径。",
+            "candidate_text": "目标病灶最大轴位长径为 18.32 mm。",
+            "original_text": "目标病灶最大轴位长径为 16.5 mm。",
+            "scope": "single_axial_slice",
+            "status": "changed"
+          }
+        ],
+        "format": "short",
+        "method": "cropped_and_updated_original",
+        "scope": "single_axial_slice",
+        "text": "该轴位切片图像左半区见标注病灶。目标病灶最大轴位长径为 18.32 mm。"
+      }
+    ]
+  },
+  "confirmed_distribution": {
+    "rounds_requested": [
+      {
+        "request": {
+          "groups": [
+            {
+              "missing_count": 2,
+              "requested_candidate_count": 2,
+              "tendency_id": "tendency-767476826a7b7f73460dd329d3c4fb9d0d338c1c71f15009212108bda9b17b34",
+              "tendency_version": "94b79d0927d408847c647b0082a3c2d1105f53730044e6cb8c7c54dbafb35a84"
+            }
+          ],
+          "missing_count": 3,
+          "parent_manifest_sha256": "cef0b48b1bc498a33d21b245716c5b81e3f6062bc167b77d050357524884ffd2",
+          "requested_candidate_count": 3,
+          "round_id": "t4-supplement-2",
+          "round_number": 2
+        },
+        "generated_for_group": 2,
+        "generated_in_round": 3
+      },
+      {
+        "request": {
+          "groups": [
+            {
+              "missing_count": 2,
+              "requested_candidate_count": 2,
+              "tendency_id": "tendency-767476826a7b7f73460dd329d3c4fb9d0d338c1c71f15009212108bda9b17b34",
+              "tendency_version": "94b79d0927d408847c647b0082a3c2d1105f53730044e6cb8c7c54dbafb35a84"
+            }
+          ],
+          "missing_count": 3,
+          "parent_manifest_sha256": "a5d9c229d1156c28ae5bca32b938a0c0625ab20f6ba066708ba8f91671f55509",
+          "requested_candidate_count": 2,
+          "round_id": "t4-supplement-3",
+          "round_number": 3
+        },
+        "generated_for_group": 2,
+        "generated_in_round": 2
+      }
+    ],
+    "final": {
+      "generated_candidate_count": 6,
+      "unchanged_candidate_count": 0,
+      "selected_count": 0,
+      "missing_count": 3,
+      "remaining_candidate_limit": 0,
+      "stop_reason": "candidate_limit_reached"
+    },
+    "distribution": {
+      "comparator": "ge",
+      "denominator": 0,
+      "maximum_matching_at_target": 3,
+      "maximum_possible_share": null,
+      "minimum_matching_at_target": 2,
+      "numerator": 0,
+      "reasons": [
+        "no_selected_pairs"
+      ],
+      "rule_id": "batch_share-52f09de2489436ca1968",
+      "status": "undefined",
+      "target_share": 0.5,
+      "tendency_id": "tendency-767476826a7b7f73460dd329d3c4fb9d0d338c1c71f15009212108bda9b17b34",
+      "tendency_version": "94b79d0927d408847c647b0082a3c2d1105f53730044e6cb8c7c54dbafb35a84",
+      "tolerance": 0,
+      "unresolved_membership_count": 0,
+      "verified_nonmatching_count": 0,
+      "verified_pair_deficit": 0,
+      "verified_pair_deficit_at_target": 2,
+      "verified_pair_excess": 0,
+      "verified_share": null
+    }
+  },
+  "measured_distribution": {
+    "distribution": {
+      "comparator": "ge",
+      "denominator": 2,
+      "maximum_matching_at_target": 2,
+      "maximum_possible_share": 1.0,
+      "minimum_matching_at_target": 1,
+      "numerator": 2,
+      "reasons": [],
+      "rule_id": "batch_share-668ab2dcc4cbc351ceea",
+      "status": "met",
+      "target_share": 0.5,
+      "tendency_id": "tendency-b2510d214def48212771230a57349252f8c43c51b0bcde699ba2db460c0d540c",
+      "tendency_version": "c2a4fc68bccefca5a8187889fd4310ecde40ec9b5cbc5170e70e3a15173dd226",
+      "tolerance": 0,
+      "unresolved_membership_count": 0,
+      "verified_nonmatching_count": 0,
+      "verified_pair_deficit": 0,
+      "verified_pair_deficit_at_target": 0,
+      "verified_pair_excess": 0,
+      "verified_share": 1.0
+    },
+    "same_lesion_fixture_measurements": [
+      {
+        "candidate_id": "aa440fc8ca30e3746e8895dc2479d8ed288d05349b551e3a4b6a5bb5785050fe",
+        "source": {
+          "ellipse_iou": 0.993127147766323,
+          "median_boundary_contrast": 80.67294311523438
+        },
+        "candidate": {
+          "ellipse_iou": 0.9087719298245615,
+          "median_boundary_contrast": 67.75004577636719
+        }
+      },
+      {
+        "candidate_id": "ca38ae9311b1b0faf775159ed70c841613f1ac07d3e84a94a09ee3992e838e36",
+        "source": {
+          "ellipse_iou": 0.993127147766323,
+          "median_boundary_contrast": 80.67294311523438
+        },
+        "candidate": {
+          "ellipse_iou": 0.9345454545454546,
+          "median_boundary_contrast": 71.21295166015625
+        }
+      }
+    ],
+    "verified_pair_ids": [
+      "d8e60c0b46efdcd426537de37e20e224d558098100cefad03ad29ba14baa6b47",
+      "ad91355785a253ca9a1a89cc7f93f88b000ffa803671e01af8da596b6a8a2ccd"
+    ],
+    "t3_status": {
+      "generated_candidate_count": 2,
+      "unchanged_candidate_count": 0,
+      "selected_count": 2,
+      "missing_count": 0,
+      "remaining_candidate_limit": 1,
+      "stop_reason": "target_reached"
+    }
+  },
+  "unavailable": {
+    "stop_reason": "material_unavailable",
+    "selected": 0,
+    "t3_status": {
+      "generated_candidate_count": 0,
+      "unchanged_candidate_count": 0,
+      "selected_count": 0,
+      "missing_count": 4,
+      "remaining_candidate_limit": 7,
+      "stop_reason": "material_unavailable"
+    }
+  },
+  "a05_fixed_count": {
+    "rounds": [
+      {
+        "round_id": "initial",
+        "candidates": 100,
+        "selected": 80,
+        "unchanged": 20
+      },
+      {
+        "round_id": "supplement",
+        "candidates": 30,
+        "selected": 18,
+        "unchanged": 12
+      }
+    ],
+    "final": {
+      "generated_candidate_count": 130,
+      "selected_count": 98,
+      "missing_count": 2,
+      "remaining_candidate_limit": 0,
+      "stop_reason": "candidate_limit_reached"
+    },
+    "delivery_readback_pairs": 98
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "material_id": "colon_143-axial-0044",
+  "source_id": "colon_143",
+  "cancer_type": "colon",
+  "image_ref": "t3-ct://slice/70364079fc4bd8701450ac922830835bd70078b9072a043de43a5f0c0d77e84c",
+  "annotation_ref": "t3-automatic://prediction/9261282c78911145ab881066dce4097ed69e928adf74ccab3d3673fad1bbcebd",
+  "lesion_id": "auto-1",
+  "spacing_mm": [
+    0.828125,
+    0.828125
+  ],
+  "source_sha256": "70364079fc4bd8701450ac922830835bd70078b9072a043de43a5f0c0d77e84c",
+  "interval_mm": [
+    48.87979677849138,
+    50.37979677849138
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "engineering_only": true,
+  "cases": {
+    "preflight": {
+      "report": "preflight/capability-a9529a7b9ad4a6a43cb6386732158ef5b2a6c5f0bb11b43798a00454770a08f2.json",
+      "official_readback": "preflight/official-readback.json",
+      "outcomes": {
+        "candidate_pending_independent_review": 1,
+        "unavailable": 3,
+        "no_feasible_candidate_within_budget": 1,
+        "numeric_candidate_found": 1
+      }
+    },
+    "review": {
+      "report": "review/capability-6f94f6c9113d1e124f686c45c9dd9324f04f14384baafb0208c3bc98fca9788e.json",
+      "official_readback": "review/official-readback.json",
+      "outcomes": {
+        "candidate_pending_independent_review": 1,
+        "unavailable": 3,
+        "no_feasible_candidate_within_budget": 1,
+        "numeric_candidate_found": 1
+      }
+    }
+  }
+}

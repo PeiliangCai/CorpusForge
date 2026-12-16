@@ -1,0 +1,15 @@
+{
+  "schema_version": "t3-localization-source-handoff-1",
+  "purpose": "engineering_example",
+  "materials_digest": "7f7a06b798cc6f1aafe414676a60125e801348033ba4fd9e3fb39560365cb5eb",
+  "automatic_localization": [
+    {
+      "material_id": "colon_143-axial-0044",
+      "status": "skipped",
+      "reason": "automatic_localization_not_authorized",
+      "source_sha256": "70364079fc4bd8701450ac922830835bd70078b9072a043de43a5f0c0d77e84c",
+      "action": "supply_independent_lesion_annotation_or_skip"
+    }
+  ],
+  "candidate_count": 0
+}

@@ -1,0 +1,19 @@
+{
+  "batch_id": "msd-colon-applicability-diameter-control",
+  "binding": {
+    "task_id": "msd-colon-applicability-diameter-control",
+    "config_id": "msd-colon-applicability-diameter-control",
+    "config_revision": 1,
+    "config_digest": "5ddd833989288105e4c598a7c375a36cdfd094e66ca34ed9a95a6d1f67389705",
+    "evidence_version": "8cb2885ba9b02d2bd76a8aad30d0e281a1d3bc92e3692735b15cc58c8157906d",
+    "model_version": "t3-example-rules-1",
+    "rules_version": "4bcc87499414e65e426b26fd014c1607f927a89b5227afa4785a91113a15a430"
+  },
+  "target_count": 1,
+  "candidate_limit": 1,
+  "materials_digest": "fcd2b0fbc99086a60600f89f7744da6a4d5b0c024fa238a9267b6db5e20ffc5c",
+  "engineering_only": true,
+  "tendency_ids": [
+    "example-size"
+  ]
+}

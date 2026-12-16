@@ -203,8 +203,8 @@
     "proposed_decisions": [],
     "current_development_target": "本轮癌种→图像模态两层运营配置与开放特征抽取已完成限定工程核验。目录校验CLI、81项自动检查、两端typecheck、最终生产构建及其TypeScript检查通过；前端lint为0错误、1条unused disable指令警告。同一构建的隔离Chromium5场景通过，覆盖桌面与390px手机模拟。 同一已验构建已更新普通30141/3210，线上4项只读核对通过，page/console错误0。当前17表、7run、2删除标记、6paper、1profile、0活动，integrity ok、外键错误0，两份env字节hash保持。上线窗口用户已确认自行删除2条（9→7run、0→2删除标记），未还原；用户删除后17表行数/逻辑hash稳定，余存原行未改。 S2按当前准备/两层配置工程范围通过：R03来源/隔离治理、R04/R05抽样协议准备沿用既有工程证据，R27由本轮81项自动检查及5个隔离浏览器场景验证。stage_passed与engineering_complete_for_current_scope为true；医学能力及术语医学批准未作，medical_quality_approved为false，完整独立S6/S7不升级。 代理新增付费模型调用0、生产业务写入0，未读取独立IN内容。浏览器限Chromium及手机模拟，未新增真实抽取医学质量、20篇长期负载或完整独立S6/S7验收。 唯一证据入口为code/docs/acceptance/two-layer-catalog-2026-11-14/report.json。",
     "source_scope_sha256": "e0517e35a83e94b7f0d78f1feeb6410fda1cbb0576f30826c86b55199ef04743",
-    "sha256": "ba75a351d520e6a3fa709355126aff34f789af2d288d163bc27f517791423078",
-    "current_plan_sha256": "c6803c0d51bc597ce7a009a90d62172d2f970f50ebcaea5b99725a79bc2ddecd",
+    "sha256": "c442855f61630bffbbd515e931543ce1eba0e852527aed228f024af1a0571241",
+    "current_plan_sha256": "7dac5ee2fafbaddd9c3bf5816314cb71d5ecccd82025bdbaac9b0db3997e93ae",
     "current_plan_sha256_subject": "T1智能体开发计划.docx",
     "source_scope_sha256_time_scope": "Original approved business-scope snapshot retained; not current readable document hash",
     "current_scope_override": {
@@ -214,13 +214,16 @@
     }
   },
   "workspace": {
-    "project_root": "/home/ecs-user/projects/t1-agent",
-    "code_root": "/home/ecs-user/projects/t1-agent/code",
+    "project_root": ".",
+    "code_root": "FeatureExtractorAgent/code",
     "plans": "方案/子任务T1",
-    "research": "research",
-    "runtime_data": "code/runtime-data",
-    "commands_working_directory": "code/",
-    "current_development_target": "本轮上传文案、左栏类型与AGICTO内模型配置已完成限定工程核验并以同一构建上线30141/3210。18项后端/SDK、11项前端、额外Luna别名隔离、typecheck、生产构建及隔离Chromium7场景通过，线上桌面/手机只读检查通过。原15表内容与四份env字节保持，新增模型档案表仅1条服务器默认配置，共16表；原9run不变，0新run、0提交、0活动任务和0新增付费调用。默认Luna medium、2槽及原每run硬额度保持；新增模型供应商兼容性/容量和医学效果未实测，过小本地上下文可能中止抽取，浏览器仅覆盖Chromium；不升级医学或完整S2/S6/S7结论。"
+    "research": "FeatureExtractorAgent/research",
+    "runtime_data": "FeatureExtractorAgent/code/runtime-data",
+    "commands_working_directory": "FeatureExtractorAgent/code/",
+    "current_development_target": "S0—S5按记录中的相应工程范围已验收。S6独立质量与性能及S7完整真实部署链路待完成。工程证据见stages和对应的专项交付记录。",
+    "path_base": "CorpusForge 仓库根目录",
+    "module_root": "FeatureExtractorAgent",
+    "parent_progress_record": "方案/总体执行记录.csv"
   },
   "strategy_comparison": {
     "status": "completed_historical_basis_for_B0_selection",
@@ -670,11 +673,13 @@
   "original_approved_revision": "approved-plan-three-strategy-2026-11-04",
   "revision_basis": "2026-11-13用户确认一次抽取记录的组织与删除范围；本轮已完成限定工程核验并同构建上线，0新增付费测试，不提高医学或完整S2/S6/S7门槛。",
   "current_document_fingerprints": {
-    "plan_sha256": "3bbe7c602a059d6bce2f61f40f431f208381255b168281ed25e5ae72cc11bd86",
-    "execution_guide_sha256": "d859654528fae4576d641a02a2d1e40aaf6a038e7ab718502afdccd972c9047d",
-    "validation": "code/docs/acceptance/storage-management-2026-11-15/documentation/validation.json",
-    "history": "原五项交付/审查/指纹按原时点保留；F02仅增量修改现行存储条目与时点歧义，文档基线见本次documentation/before-manifest.json。",
-    "validation_status": "targeted_F02_document_structure_and_content_preservation_checked"
+    "plan_sha256": "7dac5ee2fafbaddd9c3bf5816314cb71d5ecccd82025bdbaac9b0db3997e93ae",
+    "execution_guide_sha256": "c442855f61630bffbbd515e931543ce1eba0e852527aed228f024af1a0571241",
+    "validation": "方案/历史归档.zip",
+    "validation_member": "2026-11-18_方案目录整理/索引.csv",
+    "validation_status": "本次目录整理已核对文件结构、导航和内容指纹。",
+    "history": "此前工程校验对应整理前的Word。其原件与原始SHA随本次目录索引保存。",
+    "previous_engineering_validation": "FeatureExtractorAgent/code/docs/acceptance/storage-management-2026-11-15/documentation/validation.json"
   },
   "current_bibliography_scope": {
     "status": "frozen_implementation_versions_recorded_business_scope_unchanged",

@@ -1,0 +1,143 @@
+{
+  "batch_id": "msd-colon-applicability-location-unverified",
+  "binding": {
+    "config_digest": "9cd0c7a39c10633ecfba6722e04f16e20ca423ca909db5de978858a604935fdd",
+    "config_id": "msd-colon-applicability-location-unverified",
+    "config_revision": 1,
+    "evidence_version": "bf14622b005449cc12911b07fba9bd4ccf181cfa91e7ea622634da62e12c1f1c",
+    "model_version": "t3-example-rules-1",
+    "rules_version": "4e73677b8da86ff53112c16644f05404759876f2b13aa1fa859f6f6f9eeb790d",
+    "task_id": "msd-colon-applicability-location-unverified"
+  },
+  "candidate_limit": 1,
+  "engineering_only": true,
+  "materials_digest": "fcd2b0fbc99086a60600f89f7744da6a4d5b0c024fa238a9267b6db5e20ffc5c",
+  "target_count": 1,
+  "tendency_ids": [
+    "example-ascending-colon"
+  ],
+  "generated_candidate_count": 0,
+  "unchanged_candidate_count": 0,
+  "changed_candidate_count": 0,
+  "selected_count": 0,
+  "missing_count": 1,
+  "remaining_candidate_limit": 1,
+  "stop_reason": "material_unavailable",
+  "rounds": [
+    {
+      "round_id": "initial",
+      "round_number": 1,
+      "requested_count": 1,
+      "allocated_count": 1,
+      "generated_candidate_count": 0,
+      "unchanged_candidate_count": 0,
+      "changed_candidate_count": 0,
+      "selected_count": 0,
+      "duplicate_pair_count": 0,
+      "feedback_received": false,
+      "feedback_pending": false,
+      "feedback_simulated": null,
+      "feedback_source": null,
+      "material_available": false,
+      "details": {
+        "manifest": "rounds/4f1cf8d86a66caf554db9ac6/manifest.json",
+        "manifest_sha256": "684a94d84928b0e76f353af905e1d98adeb8bcd6466e3ccb60b4315f8d841624",
+        "tendencies": [
+          {
+            "candidate_count": 0,
+            "reasons": [
+              "source_finding_unverified",
+              "source_lesion_missing"
+            ],
+            "tendency": {
+              "adopted_text": "仅在原标注或来源记录证实同一肿瘤位于升结肠时，将其最大轴位长径调整到 57.260432402327375–58.760432402327375 毫米。",
+              "id": "example-ascending-colon",
+              "original_text": "仅在原标注或来源记录证实同一肿瘤位于升结肠时，将其最大轴位长径调整到 57.260432402327375–58.760432402327375 毫米。",
+              "rules": [
+                {
+                  "engineeringOnly": true,
+                  "id": "example-ascending-colon-diameter",
+                  "interval": {
+                    "closed": true,
+                    "lower": 57.260432402327375,
+                    "unit": "mm",
+                    "upper": 58.760432402327375
+                  },
+                  "kind": "measurement_range",
+                  "metric": "max_axial_diameter",
+                  "schemaVersion": "t3-example-rules-1",
+                  "tendencyId": "example-ascending-colon",
+                  "tendencyVersion": "85ce576c366b59d45fd75593e2d6e8425a82b25aedb8b4a8856995faab2d68e2"
+                }
+              ],
+              "source": {
+                "id": "example-ascending-colon",
+                "originalText": "仅在原标注或来源记录证实同一肿瘤位于升结肠时，将其最大轴位长径调整到 57.260432402327375–58.760432402327375 毫米。",
+                "provenance": {
+                  "example_id": "example-ascending-colon",
+                  "kind": "engineering_example",
+                  "reference": "RegionAugmentationEngine/code/examples/run_msd_applicability.py::applicability_rules"
+                }
+              },
+              "t4_review_rule_ids": [],
+              "version": "85ce576c366b59d45fd75593e2d6e8425a82b25aedb8b4a8856995faab2d68e2"
+            },
+            "tendency_id": "example-ascending-colon",
+            "zero_result_reasons": [
+              "source_finding_unverified",
+              "source_lesion_missing"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "tendencies": [
+    {
+      "tendency_id": "example-ascending-colon",
+      "candidate_count": 0,
+      "reasons": [
+        "source_finding_unverified",
+        "source_lesion_missing"
+      ],
+      "tendency": {
+        "adopted_text": "仅在原标注或来源记录证实同一肿瘤位于升结肠时，将其最大轴位长径调整到 57.260432402327375–58.760432402327375 毫米。",
+        "id": "example-ascending-colon",
+        "original_text": "仅在原标注或来源记录证实同一肿瘤位于升结肠时，将其最大轴位长径调整到 57.260432402327375–58.760432402327375 毫米。",
+        "rules": [
+          {
+            "engineeringOnly": true,
+            "id": "example-ascending-colon-diameter",
+            "interval": {
+              "closed": true,
+              "lower": 57.260432402327375,
+              "unit": "mm",
+              "upper": 58.760432402327375
+            },
+            "kind": "measurement_range",
+            "metric": "max_axial_diameter",
+            "schemaVersion": "t3-example-rules-1",
+            "tendencyId": "example-ascending-colon",
+            "tendencyVersion": "85ce576c366b59d45fd75593e2d6e8425a82b25aedb8b4a8856995faab2d68e2"
+          }
+        ],
+        "source": {
+          "id": "example-ascending-colon",
+          "originalText": "仅在原标注或来源记录证实同一肿瘤位于升结肠时，将其最大轴位长径调整到 57.260432402327375–58.760432402327375 毫米。",
+          "provenance": {
+            "example_id": "example-ascending-colon",
+            "kind": "engineering_example",
+            "reference": "RegionAugmentationEngine/code/examples/run_msd_applicability.py::applicability_rules"
+          }
+        },
+        "t4_review_rule_ids": [],
+        "version": "85ce576c366b59d45fd75593e2d6e8425a82b25aedb8b4a8856995faab2d68e2"
+      },
+      "zero_result_reasons": [
+        "source_finding_unverified",
+        "source_lesion_missing"
+      ]
+    }
+  ],
+  "final": true
+}

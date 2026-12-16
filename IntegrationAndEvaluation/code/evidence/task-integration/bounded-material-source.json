@@ -1,0 +1,374 @@
+{
+  "dataset": "Medical Segmentation Decathlon, Task10_Colon",
+  "provider": "Memorial Sloan Kettering Cancer Center",
+  "official_release": "1.0 06/08/2018",
+  "official_registry": "https://registry.opendata.aws/msd/",
+  "citation": "Antonelli et al. The Medical Segmentation Decathlon. Nature Communications 13, 4128 (2022).",
+  "citation_url": "https://doi.org/10.1038/s41467-022-30695-9",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modifications": "从同网格体数据抽取一个轴位平面，CT 和标注同步转置及翻转。CT 保留输入强度精度。原二值分割转为连通分量编号，目标为 1。该切片派生数据沿用 CC BY-SA 4.0。 T5 工程配置另新增允许编辑区掩码。CT、标注与像素间距数组原样保留。",
+  "archive": {
+    "url": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task10_Colon.tar",
+    "etag": "\"6b639adce21b4e4fffc3b61ee5682559-745\"",
+    "size_bytes": 6242760704,
+    "members": {
+      "dataset": {
+        "local_name": "dataset.json",
+        "member_name": "Task10_Colon/dataset.json",
+        "inclusive_byte_range": [
+          7680,
+          19804
+        ],
+        "sha256": "bd77b3c4c07e149b194f9ea969c7ba07a13cbaecd483b2bbb72b185799e3ff54"
+      },
+      "image": {
+        "local_name": "image-colon_219.nii.gz",
+        "member_name": "Task10_Colon/imagesTr/colon_219.nii.gz",
+        "inclusive_byte_range": [
+          2033945088,
+          2074278891
+        ],
+        "sha256": "d323c02bfdf96c0e26495db63e3f804a364def7cdd1946be6a2369dd3a4bd7d1"
+      },
+      "label": {
+        "local_name": "label-colon_219.nii.gz",
+        "member_name": "Task10_Colon/labelsTr/colon_219.nii.gz",
+        "inclusive_byte_range": [
+          6228508672,
+          6228657438
+        ],
+        "sha256": "bde7ef2a6d41949f01b855cbcc3867509d74f67ea51f8bbdc4873b7a1e9a7f4c"
+      }
+    }
+  },
+  "case_id": "colon_219",
+  "case_number": 219,
+  "training_entry_zero_based_index": 0,
+  "training_entry": {
+    "image": "./imagesTr/colon_219.nii.gz",
+    "label": "./labelsTr/colon_219.nii.gz"
+  },
+  "slice": {
+    "path": "slice.npz",
+    "sha256": "5a8a1164da157e54b372fe5096dfd5364d4568e115a175bfb5ebe5f6a54c47ac",
+    "selection": "比较所有轴位层的正标注面积，取最大值，平局取 RAS 体素层索引较低者。选中层内取最大 8 连通分量，平局取输出行优先扫描较早者。",
+    "axial_index_zero_based": 42,
+    "maximum_area_tied_indices_zero_based": [
+      42
+    ],
+    "annotated_pixels": 5994,
+    "annotated_area_mm2": 2963.34228515625,
+    "component_sizes_in_label_order": [
+      5994
+    ],
+    "target_label": 1,
+    "protected_labels": [],
+    "source_shape_ijk": [
+      512,
+      512,
+      137
+    ],
+    "shape_rc": [
+      512,
+      512
+    ],
+    "nifti_xyz_unit": "mm",
+    "original_axis_codes_ijk": [
+      "R",
+      "A",
+      "S"
+    ],
+    "canonical_axis_codes_ijk": [
+      "R",
+      "A",
+      "S"
+    ],
+    "display_axis_codes_rck": [
+      "P",
+      "L",
+      "S"
+    ],
+    "source_spacing_mm_ijk": [
+      0.703125,
+      0.703125,
+      5.0
+    ],
+    "spacing_mm_rc": [
+      0.703125,
+      0.703125
+    ],
+    "source_image_voxel_to_ras_mm": [
+      [
+        0.703125,
+        0.0,
+        0.0,
+        -182.9968719482422
+      ],
+      [
+        0.0,
+        0.703125,
+        0.0,
+        -179.296875
+      ],
+      [
+        0.0,
+        0.0,
+        5.0,
+        -641.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "source_label_voxel_to_ras_mm": [
+      [
+        0.703125,
+        0.0,
+        0.0,
+        -182.9968719482422
+      ],
+      [
+        0.0,
+        0.703125,
+        0.0,
+        -179.296875
+      ],
+      [
+        0.0,
+        0.0,
+        5.0,
+        -641.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "source_affine_max_abs_difference": 0.0,
+    "source_transform_codes_qform_sform": {
+      "image": [
+        1,
+        1
+      ],
+      "label": [
+        1,
+        1
+      ]
+    },
+    "canonical_voxel_to_ras_mm": [
+      [
+        0.703125,
+        0.0,
+        0.0,
+        -182.9968719482422
+      ],
+      [
+        0.0,
+        0.703125,
+        0.0,
+        -179.296875
+      ],
+      [
+        0.0,
+        0.0,
+        5.0,
+        -641.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "display_rck_to_original_ijk": [
+      [
+        0.0,
+        -1.0,
+        0.0,
+        511.0
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0,
+        511.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "display_rck_to_ras_mm": [
+      [
+        0.0,
+        -0.703125,
+        0.0,
+        176.3000030517578
+      ],
+      [
+        -0.703125,
+        0.0,
+        0.0,
+        180.0
+      ],
+      [
+        0.0,
+        0.0,
+        5.0,
+        -641.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "axial_position_ras_s_mm": -431.5,
+    "image_dtype": "float32",
+    "source_image_nifti_scaling": [
+      1.0,
+      0.0
+    ],
+    "image_intensity_range": [
+      -1024.0,
+      1043.0
+    ]
+  },
+  "baseline_measurement": {
+    "definition": "同一标注病灶二维外轮廓上任意两前景像素中心的最大欧氏距离，行列分别按毫米间距换算。",
+    "diameter_mm": 79.31611527664555,
+    "independent_method": "提取四邻域像素轮廓，穷举所有点对后以实际 RAS 毫米坐标复核最长点对。",
+    "independent_diameter_mm": 79.31611527664555,
+    "endpoint_world_distance_mm": 79.31611527664555,
+    "contour_pixels": 402,
+    "endpoints_rc": [
+      [
+        174,
+        172
+      ],
+      [
+        247,
+        86
+      ]
+    ],
+    "endpoints_original_ijk": [
+      [
+        339,
+        337,
+        42
+      ],
+      [
+        425,
+        264,
+        42
+      ]
+    ],
+    "endpoints_ras_mm": [
+      [
+        55.36250305175781,
+        57.65625,
+        -431.5
+      ],
+      [
+        115.83125305175781,
+        6.328125,
+        -431.5
+      ]
+    ]
+  },
+  "prespecified_comparison": {
+    "purpose": "真实单片工程例，区间和搜索参数作方法对照使用。",
+    "closed_interval_mm": [
+      79.81611527664555,
+      81.31611527664555
+    ],
+    "interval_from_baseline_increment_mm": [
+      0.5,
+      2.0
+    ],
+    "methods": [
+      "mhoa",
+      "mscea",
+      "hybrid"
+    ],
+    "includes_identity_control": true,
+    "evaluations_per_method_seed": 60,
+    "population_size": 10,
+    "top_k_per_method_seed": 1,
+    "seeds": [
+      11,
+      23,
+      37
+    ],
+    "n_controls": 8,
+    "max_displacement_px_per_axis": 3,
+    "margin_px": 6,
+    "mscea_hybrid_initial_radius_px": 1,
+    "mscea_hybrid_alpha": 0.001953125,
+    "alpha_normalization_canvas_px_rc": [
+      512,
+      512
+    ],
+    "alpha_reason": "论文 α=0.07 在 512 像素轴上产生约 35 像素初始半径，超出每轴 3 像素的 T3 硬界。首例将初始半径设为 1 像素以保留自适应扩展空间。",
+    "numeric_threads": {
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1
+    }
+  },
+  "engineering_allowed_region": {
+    "region": "interpolation_window",
+    "original_slice_sha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+    "ct_case": "colon_219",
+    "axial_index_zero_based": 42,
+    "label": 1,
+    "target_pixels": 5994,
+    "added_arrays": [
+      "allowed_mask"
+    ],
+    "allowed_region": "binary source lesion mask plus a 3×3 interpolation window",
+    "fixed_control_rc": [
+      247,
+      86
+    ],
+    "source_control_points_rc": [
+      [
+        247,
+        86
+      ],
+      [
+        174,
+        172
+      ],
+      [
+        173,
+        98
+      ]
+    ],
+    "window_selection": "Fixed after exploration for this source slice. The window adds one source contour control in the three-control configuration while the 3×3 eroded allowed region stays within the target label.",
+    "allowed_pixels": 5998,
+    "allowed_pixels_outside_source_target": 4,
+    "allowed_mask_sha256": "37dd2dedf8f7144abef49b3f6a92d692a8aeba5003a7d640b0cd2680273aa875",
+    "bound_slice_sha256": "5a8a1164da157e54b372fe5096dfd5364d4568e115a175bfb5ebe5f6a54c47ac",
+    "unchanged_array_sha256": {
+      "image": "6eca02e330609362993f5bdfbc8f05ffa6cbbc89cf6fe5646063394edfc62000",
+      "lesion_labels": "cf9e7995d64e1e7fd91d8176622e869aad25d6584740d11966378a10c4d9d757",
+      "spacing_mm": "b58af4fa38222eebf70d21ee86405d3dd02b7dcd516aba11499b4345b5bb90db"
+    }
+  }
+}

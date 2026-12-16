@@ -1,0 +1,17 @@
+{
+  "name": "@corpusforge/t2-trueopt",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "exports": "./adapter.mjs",
+  "scripts": {
+    "pilot": "node pilot.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "typebox": "1.3.27"
+  }
+}

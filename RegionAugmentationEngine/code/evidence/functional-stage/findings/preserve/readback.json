@@ -1,0 +1,66 @@
+{
+  "schema_version": "t3-simulated-t4-readback-1",
+  "purpose": "independent_numeric_and_spatial_readback",
+  "simulated_t4": true,
+  "source_purpose": "batch_round",
+  "binding": {
+    "task_id": "794f777c-bb54-4087-bddc-fd352099f2c9",
+    "config_id": "c25c7c86-c6df-45d5-8046-bd2380f58ecf",
+    "config_revision": 6,
+    "config_digest": "ed78bb15af83ea29798b8a56b9dcc2e534e044b08939826bcac666cfe2b2a6f4",
+    "run_id": "90cddc02-7d93-4df4-a45a-6e7392f44297",
+    "evidence_version": "58a5d4b171d74ace389004d2c003ffa680a710a7e05f173110712ca83165f8af",
+    "model_version": "2b40950290f5bd5fd757a1152af818a03ab787f7931b43eab918c428c04ba1be",
+    "rules_version": "c78b261490a2e70939f54781c4d3c54bb5fb09c432c4fb53a06fd573549dcd35",
+    "bundle_digest": "25be1e76d2b35801948fb4e423a5ed278f374b73aa769a5718aefff3018b08fa"
+  },
+  "fully_reviewed_for_clinical_use": false,
+  "reviewed_candidate_count": 1,
+  "assessments": [
+    {
+      "candidate_id": "081da01250963a01785c6c51500ab9d16dadbe0ba0ef7baccca59166aaa8e27d",
+      "tendency_id": "tendency-bc2921f5268f57e8c58eb77a42f186eb406627351cf788c4332c41477ab38877",
+      "quantitative_status": "not_applicable",
+      "source_finding_observation_recorded": true,
+      "matches_generation_record": true,
+      "passes_numeric_rules": null,
+      "spatial_checks_pass": true,
+      "region_masks_match_independent_reconstruction": true,
+      "other_lesion_label_mismatch_pixels": 0,
+      "other_lesions_are_protected": true,
+      "changed_image_pixels": 769,
+      "changed_target_mask_pixels": 107,
+      "outside_allowed_image_pixels": 0,
+      "outside_allowed_mask_pixels": 0,
+      "protected_image_pixels": 0,
+      "target_overlap_protected_pixels": 0,
+      "unresolved_visual_rule_ids": [
+        "preserve_finding-98645f028cd034631f5c"
+      ],
+      "batch_rule_ids_for_t4": [],
+      "unchanged_image": false,
+      "eligible_for_simulated_selection": false
+    }
+  ],
+  "batch_rule_ids_for_t4": [
+    "batch_share-52f09de2489436ca1968"
+  ],
+  "feedback": {
+    "schema_version": "t3-t4-feedback-1",
+    "batch_id": "t3-findings-preserve",
+    "round_id": "initial",
+    "binding": {
+      "task_id": "794f777c-bb54-4087-bddc-fd352099f2c9",
+      "config_id": "c25c7c86-c6df-45d5-8046-bd2380f58ecf",
+      "config_revision": 6,
+      "config_digest": "ed78bb15af83ea29798b8a56b9dcc2e534e044b08939826bcac666cfe2b2a6f4",
+      "run_id": "90cddc02-7d93-4df4-a45a-6e7392f44297",
+      "evidence_version": "58a5d4b171d74ace389004d2c003ffa680a710a7e05f173110712ca83165f8af",
+      "model_version": "2b40950290f5bd5fd757a1152af818a03ab787f7931b43eab918c428c04ba1be",
+      "rules_version": "c78b261490a2e70939f54781c4d3c54bb5fb09c432c4fb53a06fd573549dcd35",
+      "bundle_digest": "25be1e76d2b35801948fb4e423a5ed278f374b73aa769a5718aefff3018b08fa"
+    },
+    "simulated_t4": true,
+    "selected": []
+  }
+}

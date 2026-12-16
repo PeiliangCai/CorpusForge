@@ -1,0 +1,353 @@
+{
+  "schema_version": "t3-t2-preflight-1",
+  "engineering_only": true,
+  "official_reader_consumers": [
+    "T3",
+    "T4"
+  ],
+  "binding": {
+    "task_id": "01901048-e37e-4cf6-aa6c-6a53257520a0",
+    "config_id": "a97845a1-8657-4c8a-a954-4e308f135cb0",
+    "config_revision": 2,
+    "config_digest": "da362631bea497d499c947ded0217346d339f0fd0a090a1fdfc55d09d89c6934",
+    "run_id": "cf975fba-0883-4cb4-87bd-6ab5abe15100",
+    "evidence_version": "5885cc570e66f7617781376a2828d049b450fda82d1dae3130170e8872dcad38",
+    "model_version": "4c57493badfb710a2ddd345bea1685bacecf0bff6be5c5b8f928c2889bc2ee4a",
+    "rules_version": "637c849fb03c85f5ad46431df1f729bd93d863325594abd2f5234e192774834b",
+    "bundle_digest": "3810902f854cf52c01c67656c3b1917e4de349b304c107a73b2839409af8f7c0"
+  },
+  "generation_ready": false,
+  "model_valid": true,
+  "t2_capability_status": "pending",
+  "diagnostics": [
+    {
+      "code": "t3_capability_unverified",
+      "message": "T3 的参考素材、许可变形参数及当前方法的可行性仍待验证。",
+      "severity": "info"
+    }
+  ],
+  "target_count": 5,
+  "candidate_limit": 12,
+  "tendencies": [
+    {
+      "id": "tendency-1f4813ae4bab1f73afa295eef1ae78755d3657ae58ec6a3f31cd16472f4d35fd",
+      "version": "550073c016f53eff62c899f6ec3bc05b26d42c6a55cee1747f57a1ac381fe407",
+      "source": {
+        "id": "tendency-1f4813ae4bab1f73afa295eef1ae78755d3657ae58ec6a3f31cd16472f4d35fd",
+        "sourceType": "user",
+        "sourceRef": {
+          "locator": "工程样例 FIX-01（合成描述）",
+          "uri": null
+        },
+        "originalText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+        "context": {
+          "status": "not_provided",
+          "fragments": [],
+          "diseaseOrLesion": {
+            "value": "合成结节",
+            "status": "provided",
+            "evidence": []
+          },
+          "modality": {
+            "value": "CT",
+            "status": "provided",
+            "evidence": []
+          },
+          "sequenceOrPhase": {
+            "value": "单张轴位切片",
+            "status": "provided",
+            "evidence": []
+          },
+          "applicability": {
+            "status": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "assertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          }
+        },
+        "tags": [
+          "形态",
+          "边界"
+        ],
+        "role": "primary_candidate",
+        "provenance": {
+          "origin": "manual_entry",
+          "fixture": true,
+          "controlledFixture": false,
+          "engineeringOnly": true,
+          "coverageStatus": null
+        },
+        "approval": {
+          "medicalQualityApproved": false,
+          "text": "unconfirmed",
+          "image": "unconfirmed",
+          "historicalReviews": []
+        },
+        "figures": {
+          "status": "not_checked",
+          "declaredStatus": "not_checked",
+          "paired": [],
+          "proposedFigureIds": []
+        },
+        "locationSuggestion": null
+      },
+      "original_text": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+      "adopted_text": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+      "rules": [
+        {
+          "id": "measurement_range-f61bf7b1c3ce90413c02",
+          "schemaVersion": "t2-verification-rule-1",
+          "kind": "measurement_range",
+          "tendencyId": "tendency-1f4813ae4bab1f73afa295eef1ae78755d3657ae58ec6a3f31cd16472f4d35fd",
+          "tendencyVersion": "550073c016f53eff62c899f6ec3bc05b26d42c6a55cee1747f57a1ac381fe407",
+          "requirementId": "engineering-mm",
+          "confirmedRequirement": {
+            "id": "engineering-mm",
+            "label": "工程样例最大轴位长径范围",
+            "kind": "measurement_range",
+            "tendencyId": "tendency-1f4813ae4bab1f73afa295eef1ae78755d3657ae58ec6a3f31cd16472f4d35fd",
+            "metric": "max_axial_diameter",
+            "lower": 17.6,
+            "upper": 19,
+            "unit": "mm"
+          },
+          "sourceType": "user",
+          "sourceRef": {
+            "locator": "工程样例 FIX-01（合成描述）",
+            "uri": null
+          },
+          "originalText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+          "adoptedText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+          "valueAuthority": "confirmed_requirement",
+          "tags": [
+            "形态",
+            "边界"
+          ],
+          "sourceContext": {
+            "status": "not_provided",
+            "fragments": [],
+            "diseaseOrLesion": {
+              "value": "合成结节",
+              "status": "provided",
+              "evidence": []
+            },
+            "modality": {
+              "value": "CT",
+              "status": "provided",
+              "evidence": []
+            },
+            "sequenceOrPhase": {
+              "value": "单张轴位切片",
+              "status": "provided",
+              "evidence": []
+            },
+            "applicability": {
+              "status": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "assertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            }
+          },
+          "sourceApproval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "rewriteApplied": false,
+          "originalAssertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "applicability": {
+            "sameLesion": true,
+            "sourceModality": "CT",
+            "sourceDiseaseOrLesion": "合成结节",
+            "sourceSequenceOrPhase": "单张轴位切片",
+            "sourceConditions": {
+              "status": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "referenceIds": [
+              "FIX-01"
+            ]
+          },
+          "outcomes": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "metric": "max_axial_diameter",
+          "interval": {
+            "lower": 17.6,
+            "upper": 19,
+            "unit": "mm",
+            "closed": true
+          },
+          "observation": {
+            "type": "external_candidate_measurement",
+            "scope": "single_axial_slice",
+            "unit": "mm",
+            "method": "以候选侧同一病灶更新后的标注外轮廓为准，按候选切片二维物理像素间距转换轮廓点坐标，实测两点间最大欧氏距离。",
+            "requiredInputs": [
+              "sourceLesionAnnotation",
+              "candidateLesionAnnotation",
+              "lesionCorrespondence",
+              "candidateAxialSlice",
+              "candidatePixelSpacingMm"
+            ],
+            "sourceImageUse": "verify_source_lesion_and_augmentation_eligibility",
+            "sourceMustMeetTargetRange": false,
+            "missingObservationOutcome": "needs_review",
+            "symbolId": "observedAxialDiameter",
+            "indices": [
+              1
+            ]
+          },
+          "algebraicConstraints": [
+            "diameterLowerBound1",
+            "diameterUpperBound1"
+          ]
+        },
+        {
+          "id": "preserve_finding-26a313e83a1f22037bed",
+          "schemaVersion": "t2-verification-rule-1",
+          "kind": "preserve_finding",
+          "tendencyId": "tendency-1f4813ae4bab1f73afa295eef1ae78755d3657ae58ec6a3f31cd16472f4d35fd",
+          "tendencyVersion": "550073c016f53eff62c899f6ec3bc05b26d42c6a55cee1747f57a1ac381fe407",
+          "sourceType": "user",
+          "sourceRef": {
+            "locator": "工程样例 FIX-01（合成描述）",
+            "uri": null
+          },
+          "originalText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+          "adoptedText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+          "valueAuthority": "confirmed_tendency",
+          "tags": [
+            "形态",
+            "边界"
+          ],
+          "sourceContext": {
+            "status": "not_provided",
+            "fragments": [],
+            "diseaseOrLesion": {
+              "value": "合成结节",
+              "status": "provided",
+              "evidence": []
+            },
+            "modality": {
+              "value": "CT",
+              "status": "provided",
+              "evidence": []
+            },
+            "sequenceOrPhase": {
+              "value": "单张轴位切片",
+              "status": "provided",
+              "evidence": []
+            },
+            "applicability": {
+              "status": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "assertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            }
+          },
+          "sourceApproval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "rewriteApplied": false,
+          "originalAssertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "applicability": {
+            "sameLesion": true,
+            "sourceModality": "CT",
+            "sourceDiseaseOrLesion": "合成结节",
+            "sourceSequenceOrPhase": "单张轴位切片",
+            "sourceConditions": {
+              "status": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "referenceIds": [
+              "FIX-01"
+            ]
+          },
+          "outcomes": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "status": "ready_for_independent_review",
+          "baseline": "recognizable_variant_of_source_finding",
+          "review": {
+            "method": "compare_annotated_same_lesion_on_source_and_candidate_under_matched_conditions",
+            "criterion": null,
+            "criterionBasis": "deterministic_observable_finding_subset",
+            "observableChecks": [
+              {
+                "concept": "oval_shape",
+                "criterion": "在同一切片的目标病灶轮廓上判读整体形状及长、短轴，记录是否可辨认椭圆形轮廓。"
+              },
+              {
+                "concept": "clear_margin",
+                "criterion": "沿同一病灶轮廓核对与邻近组织的可辨界面，在原图和候选图上以相同窗设和范围判读边界可见性。"
+              }
+            ],
+            "originalAssertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "sourceLanguage": {
+              "negationPresent": false,
+              "uncertaintyPresent": false,
+              "conditionPresent": false,
+              "alternativePresent": false
+            },
+            "wholeStatement": true,
+            "preserveConjunctionAndAlternatives": true,
+            "preserveNegationAndUncertainty": true,
+            "useOriginalApplicability": true,
+            "qualification": "在同一候选的同一病灶一次核对完整原句及确认表述；按原文核对并列、选择、否定、可能性和适用条件。联合表达全部满足才通过，明确不符排除，无法判读待复核。",
+            "requiredInputs": [
+              "sourceSlice",
+              "sourceLesionAnnotation",
+              "candidateSlice",
+              "candidateLesionAnnotation",
+              "lesionCorrespondence"
+            ]
+          },
+          "diagnostics": []
+        }
+      ],
+      "t4_review_rule_ids": [
+        "preserve_finding-26a313e83a1f22037bed"
+      ],
+      "blocking_reasons": [],
+      "candidate_diameter_interval_mm": [
+        17.6,
+        19.0
+      ]
+    }
+  ]
+}

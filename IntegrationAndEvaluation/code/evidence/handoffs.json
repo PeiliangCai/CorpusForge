@@ -1,0 +1,185 @@
+{
+  "schema_version": "t5-handoff-check-1",
+  "observed_at_utc": "2026-11-24T04:39:38.500Z",
+  "node": "v26.13.1",
+  "status": "passed",
+  "t1_to_t2": {
+    "status": "passed",
+    "entry_point": "T2 workbench HTTP import and revision readback",
+    "task_scope": "real_mode_evidence_draft",
+    "reexport_record": "ConstraintModelingAgent/code/fixtures/evidence/development-reexport-verification.json",
+    "single": {
+      "archive": "IntegrationAndEvaluation/code/fixtures/t1-development-single.tar.gz",
+      "archive_sha256": "a2e62a58d289944227a132af1c96fec514a061e276f9609a6c8fdc00bff383b7",
+      "input_scope": "public_development_reexport",
+      "batch_id": null,
+      "saved_revision": 2,
+      "primary": 22,
+      "background": 4,
+      "documents": [
+        {
+          "document_id": "L07",
+          "run_id": "b0-revalidation-2151bbfc-5883-49c4-9e17-d3b600f92a9f:source-L07",
+          "status": "imported",
+          "primary": 22,
+          "background": 4,
+          "source_check": "pinned_t1_artifacts",
+          "pdf_sha256": "b7850a291694e3c7018f1acbe29c0a31333442f1b1b35154de30ac44662719ff",
+          "ir_sha256": "8354fa99a43cc71e0a5880a7791b9ef133d4202006025843c6c3664b410f6c76",
+          "text_version": "s3v3-d02234726f7eb16e37bb5143199a21ee",
+          "source_origin": "historical_compatibility_replay",
+          "source_state": "partial",
+          "source_block_processing_complete": false,
+          "verified_ir_fragments": 197,
+          "bibliographic_identity_statuses": {
+            "unverified": 26
+          },
+          "attribution_origins": {
+            "background_definition": 10,
+            "study_authors": 5,
+            "unclear": 3,
+            "cited_research": 8
+          },
+          "figure_pairing": {
+            "no_explicit_reference": 18,
+            "pending": 8
+          }
+        }
+      ],
+      "diagnostics": {
+        "record_needs_context": 22
+      },
+      "medical_quality_approved": false
+    },
+    "batch": {
+      "archive": "IntegrationAndEvaluation/code/fixtures/t1-development-batch.tar.gz",
+      "archive_sha256": "727df1296ed8c85618ed21da5db389eebfe197f71b4283e0a65b5e1e3a5748ea",
+      "input_scope": "public_development_reexport",
+      "batch_id": "9e9612e1-40f7-4acb-941e-0785b4b4ebf1",
+      "saved_revision": 2,
+      "primary": 24,
+      "background": 4,
+      "documents": [
+        {
+          "document_id": "L01",
+          "run_id": "b0-revalidation-2151bbfc-5883-49c4-9e17-d3b600f92a9f:source-L01",
+          "status": "imported",
+          "primary": 2,
+          "background": 0,
+          "source_check": "pinned_t1_artifacts",
+          "pdf_sha256": "8f5e38ac6575cd776469506fece887e85acb95bf4df0d61ae489cc88cf0de267",
+          "ir_sha256": "7c465f648693b331d57d3b1b8c908c66a7c39b9b6e0a83e7034281b9c317cd12",
+          "text_version": "s3v3-030caa8389b4ce0d4cf349ec77c98733",
+          "source_origin": "historical_compatibility_replay",
+          "source_state": "partial",
+          "source_block_processing_complete": false,
+          "verified_ir_fragments": 10,
+          "bibliographic_identity_statuses": {
+            "unverified": 2
+          },
+          "attribution_origins": {
+            "study_authors": 1,
+            "cited_research": 1
+          },
+          "figure_pairing": {
+            "pending": 1,
+            "no_explicit_reference": 1
+          }
+        },
+        {
+          "document_id": "L05",
+          "run_id": "b0-revalidation-2151bbfc-5883-49c4-9e17-d3b600f92a9f:source-L05",
+          "status": "empty",
+          "primary": 0,
+          "background": 0,
+          "source_check": "pinned_t1_artifacts",
+          "pdf_sha256": "bd60db7e7fe5c7950ac85264c653f48feeb9c503eca76147da26d297f830535f",
+          "empty_reason": "no_retained_records"
+        },
+        {
+          "document_id": "L07",
+          "run_id": "b0-revalidation-2151bbfc-5883-49c4-9e17-d3b600f92a9f:source-L07",
+          "status": "imported",
+          "primary": 22,
+          "background": 4,
+          "source_check": "pinned_t1_artifacts",
+          "pdf_sha256": "b7850a291694e3c7018f1acbe29c0a31333442f1b1b35154de30ac44662719ff",
+          "ir_sha256": "8354fa99a43cc71e0a5880a7791b9ef133d4202006025843c6c3664b410f6c76",
+          "text_version": "s3v3-d02234726f7eb16e37bb5143199a21ee",
+          "source_origin": "historical_compatibility_replay",
+          "source_state": "partial",
+          "source_block_processing_complete": false,
+          "verified_ir_fragments": 197,
+          "bibliographic_identity_statuses": {
+            "unverified": 26
+          },
+          "attribution_origins": {
+            "background_definition": 10,
+            "study_authors": 5,
+            "unclear": 3,
+            "cited_research": 8
+          },
+          "figure_pairing": {
+            "no_explicit_reference": 18,
+            "pending": 8
+          }
+        }
+      ],
+      "diagnostics": {
+        "no_retained_records": 1,
+        "record_needs_context": 23
+      },
+      "medical_quality_approved": false
+    }
+  },
+  "t2_to_t3_and_t4": {
+    "status": "passed",
+    "archive": "ConstraintModelingAgent/code/acceptance/a02-engineering/handoff.json",
+    "archive_sha256": "26a53c10ebd1810fa0b01d2c07e5069e53f0dddb18911bace66f14c70a061074",
+    "purpose": "preflight",
+    "engineering_only": true,
+    "generation_ready": false,
+    "readers": {
+      "T3": "python3 -m region_augmentation preflight",
+      "T4": "python3 -m dataset_curation read-t2 --purpose preflight"
+    },
+    "binding": {
+      "task_id": "861ae753-4981-4e80-b278-5737efd27c53",
+      "config_id": "7f6024f3-a314-4d45-9783-d8862f008bc7",
+      "config_revision": 7,
+      "config_digest": "edf9caa09a72da3521bb477568e901045213bac777ab5c46ee14f9206fef5641",
+      "run_id": "2428d707-3fd2-4eb1-8cc6-42c2c3e810a9",
+      "evidence_version": "75ad42dc644589db394626d4e8858f5f1b8fe7bea0b03da51099e00677b3e8df",
+      "model_version": "b60fc773acc6618e95d6decfd2ca5edefd1fad9458f16f9dcd6dd7777883eefc",
+      "rules_version": "8fba7c3bb283b2abdbbfbba1e42fa5d26a3fe484ab9e4b48a6c15ce0f8a537ba",
+      "bundle_digest": "0d21666a49a13ef976df101fd536c75e1ac54ff04f253303f8387979fd04a1bf"
+    },
+    "confirmation_event_id": "67163020-dc8f-42a1-8065-bab424cebcf0",
+    "confirmation_type": "fixture_preflight_confirmed",
+    "model_valid": true,
+    "capability_status": "pending",
+    "rule_kinds": [
+      "task_counts",
+      "measurement_range",
+      "batch_share",
+      "preserve_finding"
+    ],
+    "official_reader_dispatch_rejections": {
+      "T3": "handoff_purpose_mismatch",
+      "T4": "handoff_purpose_mismatch"
+    }
+  },
+  "not_run": [
+    "new_t1_extraction",
+    "new_t2_modeling_run",
+    "A01_clinical_acceptance",
+    "A02_clinical_acceptance",
+    "formal_generation_dispatch",
+    "T3_candidate_generation",
+    "T4_independent_image_assessment",
+    "T3_to_T4",
+    "T4_to_T2",
+    "T4_to_T3",
+    "T4_to_T5"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "t3-localization-model-1",
+  "id": "msd-colon-tiny-unet-2d",
+  "version": "1.0.0",
+  "adapter": "msd_colon_2d_v1",
+  "adapter_sha256": "78691a74ba49786483a7184c045b0ab7de106087b7f38c8f931a08c4869cfe15",
+  "artifact": {
+    "path": "colon-locator-weights.npz",
+    "sha256": "d871b93eedc32a705f9b16f738ab70175e1d9908d37e93718052cfdded44677f"
+  },
+  "scope": {
+    "dataset": "msd-task10-colon",
+    "cancer_type": "colon",
+    "modality": "CT",
+    "scope": "single_axial_slice"
+  },
+  "training_source_ids": [
+    "colon_219",
+    "colon_207",
+    "colon_215",
+    "colon_194",
+    "colon_098",
+    "colon_086",
+    "colon_120",
+    "colon_075",
+    "colon_175",
+    "colon_008",
+    "colon_108",
+    "colon_104"
+  ],
+  "provenance": {
+    "dataset": "Medical Segmentation Decathlon Task10_Colon public development release",
+    "provider": "Memorial Sloan Kettering Cancer Center",
+    "citation": "https://doi.org/10.1038/s41467-022-30695-9",
+    "weights_origin": "Supervised training from initialization on the declared development split in this repository.",
+    "training_report": "training.json",
+    "training_report_sha256": "f3eb42e0f9c0939c03e5d0ed51842c98c1f7511cec7d663cca8012be4e64fac0",
+    "frozen_at_utc": "2026-11-24T03:17:00.410775+00:00"
+  }
+}

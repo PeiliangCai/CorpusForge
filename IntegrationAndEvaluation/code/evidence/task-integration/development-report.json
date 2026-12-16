@@ -1,0 +1,1957 @@
+{
+  "schema_version": "t5-public-colon-development-1",
+  "started_at": "2026-11-24T05:51:29.885Z",
+  "cases": {
+    "open": {
+      "started_at": "2026-11-24T05:51:29.921Z",
+      "configuration": {
+        "region": "open",
+        "interval": [
+          79.8,
+          81.3
+        ],
+        "target": 2,
+        "limit": 2,
+        "first": 1,
+        "controls": 8,
+        "margin": 6
+      },
+      "literature": {
+        "artifact": "t1-med03-excerpt.json",
+        "excerpt_sha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+        "supported_report_field": "结肠癌分期 CT 报告记录病灶大小",
+        "supplement_review": {
+          "uri": "https://static-content.springer.com/esm/art%3A10.1007%2Fs11547-021-01418-9/MediaObjects/11547_2021_1418_MOESM1_ESM.docx",
+          "docx_sha256": "b4d4d1a06cb093b3c41a2609e96b39466e176a993b2154ae5675c934e9483d87",
+          "fields": [
+            "Longitudinal diameter (D1) (mm)",
+            "Wall thickness (D2) (mm)"
+          ],
+          "application": "本次仅采用正文的报告字段。附录的纵向径与壁厚条目未定义本例在选定轴位掩码上使用的二维像素中心配对算法。"
+        },
+        "independent_pdf_check": {
+          "pdf_path": "FeatureExtractorAgent/code/evaluation/corpus/development-candidates/MED03.pdf",
+          "file_sha256": "36038f5e0ad453343334326a3ba03e6c94e3687ca88574640d54be7056ffa760",
+          "doi": "10.1007/s11547-021-01418-9",
+          "physical_page": 3,
+          "printed_page": 23,
+          "physical_pages": 9,
+          "independent_parser": "pypdf",
+          "comparison_only_normalization": [
+            "whitespace",
+            "quotation marks"
+          ],
+          "excerpt_in_independent_page_text": true
+        },
+        "extract_and_verify_seconds": 3.4032342610000006
+      },
+      "material": {
+        "region": "open",
+        "original_slice_sha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+        "ct_case": "colon_219",
+        "axial_index_zero_based": 42,
+        "label": 1,
+        "target_pixels": 5994,
+        "added_arrays": [],
+        "allowed_region": "default_local_region",
+        "bound_slice_sha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+        "unchanged_array_sha256": {
+          "image": "6eca02e330609362993f5bdfbc8f05ffa6cbbc89cf6fe5646063394edfc62000",
+          "lesion_labels": "cf9e7995d64e1e7fd91d8176622e869aad25d6584740d11966378a10c4d9d757",
+          "spacing_mm": "b58af4fa38222eebf70d21ee86405d3dd02b7dcd516aba11499b4345b5bb90db"
+        }
+      },
+      "material_prepare_seconds": 0.30510865900000045,
+      "model": {
+        "task_id": "c383e556-3d83-4d8b-8d42-fa8174ceba58",
+        "run_id": "fbdc9cfd-0d68-4bcc-87c5-d61d12641b37",
+        "task_mode": "real",
+        "request": "候选同一病灶最大轴位长径为 79.8 至 81.3 毫米。目标交付 2 组图文对。累计候选上限 2。",
+        "measurement_definition": "同一轴位上的同一病灶轮廓前景像素中心按行列物理间距计算最远欧氏距离。",
+        "measurement_source_type": "user",
+        "measurement_source_id": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+        "reference": {
+          "id": "colon_219-axial-42",
+          "imageRef": "msd://Task10_Colon/colon_219/axial/42",
+          "annotationRef": "msd://Task10_Colon/colon_219/label/42",
+          "lesionRef": "colon_219-lesion-1",
+          "modality": "CT",
+          "cancerType": "结肠肿瘤",
+          "scope": "单张轴位切片",
+          "npzSha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+          "pixelSpacingMm": [
+            0.703125,
+            0.703125
+          ],
+          "applicableTendencyIds": [
+            "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e"
+          ]
+        },
+        "t1_excerpt_id": "t1-excerpt-25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+        "t1_excerpt_sha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+        "confirmation": {
+          "id": "30efbc91-ccf5-491c-b4cb-0d8a77b199f0",
+          "type": "confirmed",
+          "task_id": "c383e556-3d83-4d8b-8d42-fa8174ceba58",
+          "config_id": "024ae6b9-f5f0-4922-aee4-2ca31fe1e2cb",
+          "config_revision": 6,
+          "config_digest": "a2e89883d6dada5db4aee4462ae04d475498ea8f611510469a28670085775425",
+          "mode": "real",
+          "actor": "本机开发验收操作者",
+          "actor_source": "operator_supplied",
+          "confirmed_at": "2026-11-24T05:51:36.617Z"
+        },
+        "binding_before_capability": {
+          "task_id": "c383e556-3d83-4d8b-8d42-fa8174ceba58",
+          "config_id": "024ae6b9-f5f0-4922-aee4-2ca31fe1e2cb",
+          "config_revision": 6,
+          "config_digest": "a2e89883d6dada5db4aee4462ae04d475498ea8f611510469a28670085775425",
+          "run_id": "fbdc9cfd-0d68-4bcc-87c5-d61d12641b37",
+          "evidence_version": "e73c901f0346f701bf3666363a2295dfe651165aa3b212aec4e3c802a7d3a716",
+          "model_version": "9576b6e2696cb25feed33754154204d9f1b28d775522d834fa6b922de4bfb7a8",
+          "rules_version": "6bfb65753f8f3c4cc212d62a4d80d0f4a742544a72d3ea6a92f4c00e977e8838"
+        },
+        "t2_source_import_seconds": 2.7191889439999994,
+        "t2_create_and_confirm_seconds": 2.9899884890000004,
+        "t2_model_seconds": 0.1876770889999998,
+        "dispatch_before_capability": "generation_not_ready"
+      },
+      "finished_at": "2026-11-24T05:51:40.725Z",
+      "status": "pending_review",
+      "run": {
+        "exit_code": 1,
+        "status": "pending_review",
+        "rounds": 1,
+        "qualified_pairs": 0,
+        "report": "open/run/run-report.json",
+        "counts": {
+          "target_count": 2,
+          "candidate_limit": 2,
+          "generated_candidate_count": 1,
+          "selected_count": 0,
+          "missing_count": 2,
+          "remaining_candidate_limit": 1
+        },
+        "stop_reason": "independent_review_required",
+        "metrics": null,
+        "cli_seconds_measured": 3.9058899569999994,
+        "capability": {
+          "sha256": "cb0ae7fb8e2df80b6256a8a1a49d9fb74643b84aab733d5fb94ec8649293ae60",
+          "source_sha256": "74c60dfb6df4d629e61d09b4d9fb45c80878b9fbacaa2858546bc5449b9befa2",
+          "disposition": "pass",
+          "coverage": {
+            "required": [
+              {
+                "tendencyId": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                "referenceId": "colon_219-axial-42"
+              }
+            ],
+            "proven": [
+              {
+                "tendencyId": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                "referenceId": "colon_219-axial-42",
+                "lesionId": "colon_219-lesion-1",
+                "lesionLabel": 1,
+                "sliceSha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+                "status": "numeric_candidate_found",
+                "candidateId": "88c9a9fb44b3e7b61a06746fc2bbcff6923b69d3f134d0d747a180efa2730d9a",
+                "independentFindingReviewPending": false,
+                "batchRuleIdsForT4": []
+              }
+            ],
+            "missing": []
+          },
+          "outcomes": {
+            "numeric_candidate_found": 1
+          },
+          "report": {
+            "path": "attempts/163978afb4958c87e01fd66eae4ab97259e9f58fb68b5d35d835cce1584c9472/capability-cb0ae7fb8e2df80b6256a8a1a49d9fb74643b84aab733d5fb94ec8649293ae60.json",
+            "sha256": "cb0ae7fb8e2df80b6256a8a1a49d9fb74643b84aab733d5fb94ec8649293ae60"
+          },
+          "source": {
+            "path": "attempts/163978afb4958c87e01fd66eae4ab97259e9f58fb68b5d35d835cce1584c9472/t2-capability-source-74c60dfb6df4d629e61d09b4d9fb45c80878b9fbacaa2858546bc5449b9befa2.json",
+            "sha256": "74c60dfb6df4d629e61d09b4d9fb45c80878b9fbacaa2858546bc5449b9befa2"
+          },
+          "rearchived_probe_byte_identical": true,
+          "counts_toward_candidate_limit": false,
+          "status": "numeric_candidate_found",
+          "reasons": [],
+          "evaluations": 60
+        },
+        "round_results": [
+          {
+            "round_id": "initial",
+            "generated_candidate_count": 1,
+            "new_pair_count": 0,
+            "t3_feedback_received": false
+          }
+        ],
+        "pending_screen": {
+          "report_sha256": "78e217ab6350cc8b1abfcac118c0f27b827a0871e6b4d3f77e27e6d70a6a81f0",
+          "counts": {
+            "passed": 0,
+            "excluded": 0,
+            "pending_review": 1,
+            "rule_gap": 0
+          },
+          "candidates": [
+            {
+              "candidate_id": "6274b91c8caac4ec7388ff2ccfed83fae6d7f6f9dfaef2ad83b44e2b5ca721af",
+              "status": "pending_review",
+              "reasons": [
+                "unannotated_neighboring_structures_unverified"
+              ],
+              "changed_image_pixels": 8586,
+              "changed_permitted_neighbor_pixels": 2335,
+              "measured_diameter_mm": 80.59297147258718
+            }
+          ]
+        },
+        "dispatch_sha256": "3034c5419cc62c018fbb021ac7ad8890d9caf8093b2bc9b741f029609ec82ecb"
+      },
+      "elapsed_seconds": 10.803582676,
+      "qualified_pairs_per_second": null
+    },
+    "lesion_only": {
+      "started_at": "2026-11-24T05:51:40.725Z",
+      "configuration": {
+        "region": "lesion_only",
+        "interval": [
+          79.3,
+          79.32
+        ],
+        "target": 1,
+        "limit": 2,
+        "first": 1,
+        "controls": 3,
+        "margin": 2
+      },
+      "literature": {
+        "artifact": "t1-med03-excerpt.json",
+        "excerpt_sha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+        "supported_report_field": "结肠癌分期 CT 报告记录病灶大小",
+        "supplement_review": {
+          "uri": "https://static-content.springer.com/esm/art%3A10.1007%2Fs11547-021-01418-9/MediaObjects/11547_2021_1418_MOESM1_ESM.docx",
+          "docx_sha256": "b4d4d1a06cb093b3c41a2609e96b39466e176a993b2154ae5675c934e9483d87",
+          "fields": [
+            "Longitudinal diameter (D1) (mm)",
+            "Wall thickness (D2) (mm)"
+          ],
+          "application": "本次仅采用正文的报告字段。附录的纵向径与壁厚条目未定义本例在选定轴位掩码上使用的二维像素中心配对算法。"
+        },
+        "independent_pdf_check": {
+          "pdf_path": "FeatureExtractorAgent/code/evaluation/corpus/development-candidates/MED03.pdf",
+          "file_sha256": "36038f5e0ad453343334326a3ba03e6c94e3687ca88574640d54be7056ffa760",
+          "doi": "10.1007/s11547-021-01418-9",
+          "physical_page": 3,
+          "printed_page": 23,
+          "physical_pages": 9,
+          "independent_parser": "pypdf",
+          "comparison_only_normalization": [
+            "whitespace",
+            "quotation marks"
+          ],
+          "excerpt_in_independent_page_text": true
+        },
+        "extract_and_verify_seconds": 2.8402927340000006
+      },
+      "material": {
+        "region": "lesion_only",
+        "original_slice_sha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+        "ct_case": "colon_219",
+        "axial_index_zero_based": 42,
+        "label": 1,
+        "target_pixels": 5994,
+        "added_arrays": [
+          "allowed_mask"
+        ],
+        "allowed_region": "binary source lesion mask",
+        "allowed_pixels": 5994,
+        "allowed_pixels_outside_source_target": 0,
+        "allowed_mask_sha256": "e6a9727cf618ff6d290e034c6a563775544bea39940f5bf66662d7f866b4fe75",
+        "bound_slice_sha256": "082612c46a4815faeef6a922bc356bbe49bceb19bda074fa2eb1d33e7dc8aeaa",
+        "unchanged_array_sha256": {
+          "image": "6eca02e330609362993f5bdfbc8f05ffa6cbbc89cf6fe5646063394edfc62000",
+          "lesion_labels": "cf9e7995d64e1e7fd91d8176622e869aad25d6584740d11966378a10c4d9d757",
+          "spacing_mm": "b58af4fa38222eebf70d21ee86405d3dd02b7dcd516aba11499b4345b5bb90db"
+        }
+      },
+      "material_prepare_seconds": 0.34694098900000064,
+      "model": {
+        "task_id": "30893e24-fa26-4b1d-a836-a99593fb5b2a",
+        "run_id": "d06a0351-db7f-486d-a313-47f5719d0023",
+        "task_mode": "real",
+        "request": "候选同一病灶最大轴位长径为 79.3 至 79.32 毫米。目标交付 1 组图文对。累计候选上限 2。",
+        "measurement_definition": "同一轴位上的同一病灶轮廓前景像素中心按行列物理间距计算最远欧氏距离。",
+        "measurement_source_type": "user",
+        "measurement_source_id": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+        "reference": {
+          "id": "colon_219-axial-42",
+          "imageRef": "msd://Task10_Colon/colon_219/axial/42",
+          "annotationRef": "msd://Task10_Colon/colon_219/label/42",
+          "lesionRef": "colon_219-lesion-1",
+          "modality": "CT",
+          "cancerType": "结肠肿瘤",
+          "scope": "单张轴位切片",
+          "npzSha256": "082612c46a4815faeef6a922bc356bbe49bceb19bda074fa2eb1d33e7dc8aeaa",
+          "pixelSpacingMm": [
+            0.703125,
+            0.703125
+          ],
+          "applicableTendencyIds": [
+            "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e"
+          ]
+        },
+        "t1_excerpt_id": "t1-excerpt-25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+        "t1_excerpt_sha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+        "confirmation": {
+          "id": "1f2a4804-6200-41bc-ad71-2d0f9635a1d8",
+          "type": "confirmed",
+          "task_id": "30893e24-fa26-4b1d-a836-a99593fb5b2a",
+          "config_id": "7e028603-6d45-4423-b714-a0160dcaacc2",
+          "config_revision": 6,
+          "config_digest": "688645a692e11e776494bc2941af0721d0794754fe1499f92178da2639d7e40b",
+          "mode": "real",
+          "actor": "本机开发验收操作者",
+          "actor_source": "operator_supplied",
+          "confirmed_at": "2026-11-24T05:51:46.545Z"
+        },
+        "binding_before_capability": {
+          "task_id": "30893e24-fa26-4b1d-a836-a99593fb5b2a",
+          "config_id": "7e028603-6d45-4423-b714-a0160dcaacc2",
+          "config_revision": 6,
+          "config_digest": "688645a692e11e776494bc2941af0721d0794754fe1499f92178da2639d7e40b",
+          "run_id": "d06a0351-db7f-486d-a313-47f5719d0023",
+          "evidence_version": "5d8a9c530152ef8e2e930d704979b798613942a2aaf7caf60598ddc7c99a8e72",
+          "model_version": "395ba8872bfa01b5a7340eacecc8c562a81567798639c11a35c0e26643037c87",
+          "rules_version": "7c06b1b6ffdfb8c4c748737a7d8f464817eb3745f2c462d71dc7ba76343b15a5"
+        },
+        "t2_source_import_seconds": 2.608734176,
+        "t2_create_and_confirm_seconds": 2.6348292969999982,
+        "t2_model_seconds": 0.017447548000000097,
+        "dispatch_before_capability": "generation_not_ready"
+      },
+      "finished_at": "2026-11-24T05:51:47.547Z",
+      "status": "capability_incomplete",
+      "run": {
+        "exit_code": 1,
+        "status": "capability_incomplete",
+        "reason": {
+          "code": "generation_not_ready",
+          "message": "T2 requires complete verified capability coverage",
+          "coverage": {
+            "required": [
+              {
+                "tendencyId": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                "referenceId": "colon_219-axial-42"
+              }
+            ],
+            "proven": [],
+            "missing": [
+              {
+                "tendencyId": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                "referenceId": "colon_219-axial-42"
+              }
+            ]
+          }
+        },
+        "rounds": 0,
+        "qualified_pairs": 0,
+        "report": "lesion_only/run/run-report.json",
+        "counts": null,
+        "stop_reason": null,
+        "metrics": null,
+        "cli_seconds_measured": 0.9766282129999999,
+        "capability": {
+          "sha256": "43f4be0bec17bad9248eb45a525d00564d624630f15efb6f3fba57284dfd7b61",
+          "source_sha256": "d630a169910e4b5e7da7d65e799030628fcc216d16458af07e7d0a103c0cc269",
+          "disposition": "unsupported",
+          "coverage": {
+            "required": [
+              {
+                "tendencyId": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                "referenceId": "colon_219-axial-42"
+              }
+            ],
+            "proven": [],
+            "missing": [
+              {
+                "tendencyId": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                "referenceId": "colon_219-axial-42"
+              }
+            ]
+          },
+          "outcomes": {
+            "no_feasible_candidate_within_budget": 1
+          },
+          "report": {
+            "path": "attempts/d194e9309e626d40cc71660730ad56839e2f91d971546be4df239e0f6e0d3237/capability-43f4be0bec17bad9248eb45a525d00564d624630f15efb6f3fba57284dfd7b61.json",
+            "sha256": "43f4be0bec17bad9248eb45a525d00564d624630f15efb6f3fba57284dfd7b61"
+          },
+          "source": {
+            "path": "attempts/d194e9309e626d40cc71660730ad56839e2f91d971546be4df239e0f6e0d3237/t2-capability-source-d630a169910e4b5e7da7d65e799030628fcc216d16458af07e7d0a103c0cc269.json",
+            "sha256": "d630a169910e4b5e7da7d65e799030628fcc216d16458af07e7d0a103c0cc269"
+          },
+          "rearchived_probe_byte_identical": true,
+          "counts_toward_candidate_limit": false,
+          "status": "no_feasible_candidate_within_budget",
+          "reasons": [
+            "unchanged_proposals_only"
+          ],
+          "evaluations": 60
+        }
+      },
+      "elapsed_seconds": 6.821707432999998,
+      "qualified_pairs_per_second": null
+    },
+    "bounded_one": {
+      "started_at": "2026-11-24T05:51:47.547Z",
+      "configuration": {
+        "region": "interpolation_window",
+        "interval": [
+          79.3,
+          79.32
+        ],
+        "target": 1,
+        "limit": 4,
+        "first": 1,
+        "controls": 3,
+        "margin": 2
+      },
+      "literature": {
+        "artifact": "t1-med03-excerpt.json",
+        "excerpt_sha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+        "supported_report_field": "结肠癌分期 CT 报告记录病灶大小",
+        "supplement_review": {
+          "uri": "https://static-content.springer.com/esm/art%3A10.1007%2Fs11547-021-01418-9/MediaObjects/11547_2021_1418_MOESM1_ESM.docx",
+          "docx_sha256": "b4d4d1a06cb093b3c41a2609e96b39466e176a993b2154ae5675c934e9483d87",
+          "fields": [
+            "Longitudinal diameter (D1) (mm)",
+            "Wall thickness (D2) (mm)"
+          ],
+          "application": "本次仅采用正文的报告字段。附录的纵向径与壁厚条目未定义本例在选定轴位掩码上使用的二维像素中心配对算法。"
+        },
+        "independent_pdf_check": {
+          "pdf_path": "FeatureExtractorAgent/code/evaluation/corpus/development-candidates/MED03.pdf",
+          "file_sha256": "36038f5e0ad453343334326a3ba03e6c94e3687ca88574640d54be7056ffa760",
+          "doi": "10.1007/s11547-021-01418-9",
+          "physical_page": 3,
+          "printed_page": 23,
+          "physical_pages": 9,
+          "independent_parser": "pypdf",
+          "comparison_only_normalization": [
+            "whitespace",
+            "quotation marks"
+          ],
+          "excerpt_in_independent_page_text": true
+        },
+        "extract_and_verify_seconds": 2.783455116000001
+      },
+      "material": {
+        "region": "interpolation_window",
+        "original_slice_sha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+        "ct_case": "colon_219",
+        "axial_index_zero_based": 42,
+        "label": 1,
+        "target_pixels": 5994,
+        "added_arrays": [
+          "allowed_mask"
+        ],
+        "allowed_region": "binary source lesion mask plus a 3×3 interpolation window",
+        "fixed_control_rc": [
+          247,
+          86
+        ],
+        "source_control_points_rc": [
+          [
+            247,
+            86
+          ],
+          [
+            174,
+            172
+          ],
+          [
+            173,
+            98
+          ]
+        ],
+        "window_selection": "Fixed after exploration for this source slice. The window adds one source contour control in the three-control configuration while the 3×3 eroded allowed region stays within the target label.",
+        "allowed_pixels": 5998,
+        "allowed_pixels_outside_source_target": 4,
+        "allowed_mask_sha256": "37dd2dedf8f7144abef49b3f6a92d692a8aeba5003a7d640b0cd2680273aa875",
+        "bound_slice_sha256": "5a8a1164da157e54b372fe5096dfd5364d4568e115a175bfb5ebe5f6a54c47ac",
+        "unchanged_array_sha256": {
+          "image": "6eca02e330609362993f5bdfbc8f05ffa6cbbc89cf6fe5646063394edfc62000",
+          "lesion_labels": "cf9e7995d64e1e7fd91d8176622e869aad25d6584740d11966378a10c4d9d757",
+          "spacing_mm": "b58af4fa38222eebf70d21ee86405d3dd02b7dcd516aba11499b4345b5bb90db"
+        }
+      },
+      "material_prepare_seconds": 0.3562739119999969,
+      "model": {
+        "task_id": "db567031-e3ff-497f-8464-c5ba5665e886",
+        "run_id": "48964961-cbf2-4f72-ba6b-6e545b1dc9b3",
+        "task_mode": "real",
+        "request": "候选同一病灶最大轴位长径为 79.3 至 79.32 毫米。目标交付 1 组图文对。累计候选上限 4。",
+        "measurement_definition": "同一轴位上的同一病灶轮廓前景像素中心按行列物理间距计算最远欧氏距离。",
+        "measurement_source_type": "user",
+        "measurement_source_id": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+        "reference": {
+          "id": "colon_219-axial-42",
+          "imageRef": "msd://Task10_Colon/colon_219/axial/42",
+          "annotationRef": "msd://Task10_Colon/colon_219/label/42",
+          "lesionRef": "colon_219-lesion-1",
+          "modality": "CT",
+          "cancerType": "结肠肿瘤",
+          "scope": "单张轴位切片",
+          "npzSha256": "5a8a1164da157e54b372fe5096dfd5364d4568e115a175bfb5ebe5f6a54c47ac",
+          "pixelSpacingMm": [
+            0.703125,
+            0.703125
+          ],
+          "applicableTendencyIds": [
+            "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e"
+          ]
+        },
+        "t1_excerpt_id": "t1-excerpt-25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+        "t1_excerpt_sha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+        "confirmation": {
+          "id": "bfed4d10-ebba-4e82-8dc8-00fc1b066681",
+          "type": "confirmed",
+          "task_id": "db567031-e3ff-497f-8464-c5ba5665e886",
+          "config_id": "fb1e3d6e-c6c1-4ba8-8bbc-21f5d8e43b9c",
+          "config_revision": 6,
+          "config_digest": "60ab80499dbc21043e164be9772469084b891894ff95c7c8d91c0e3784e65cbd",
+          "mode": "real",
+          "actor": "本机开发验收操作者",
+          "actor_source": "operator_supplied",
+          "confirmed_at": "2026-11-24T05:51:53.332Z"
+        },
+        "binding_before_capability": {
+          "task_id": "db567031-e3ff-497f-8464-c5ba5665e886",
+          "config_id": "fb1e3d6e-c6c1-4ba8-8bbc-21f5d8e43b9c",
+          "config_revision": 6,
+          "config_digest": "60ab80499dbc21043e164be9772469084b891894ff95c7c8d91c0e3784e65cbd",
+          "run_id": "48964961-cbf2-4f72-ba6b-6e545b1dc9b3",
+          "evidence_version": "86d62b33f35d52fb1069bea67476d9240971da6aa579b46119259105c7c0dd21",
+          "model_version": "6ac58203b932024fbad182544088de475b4df43258d26503b20a8f141bea3068",
+          "rules_version": "c7546fcd87956197d9b50521d489a6df8af42713496f7b49a73d1bf38f4c694d"
+        },
+        "t2_source_import_seconds": 2.626503507000001,
+        "t2_create_and_confirm_seconds": 2.647540611999997,
+        "t2_model_seconds": 0.01623944499999925,
+        "dispatch_before_capability": "generation_not_ready"
+      },
+      "finished_at": "2026-11-24T05:51:56.546Z",
+      "status": "delivered",
+      "run": {
+        "exit_code": 0,
+        "status": "delivered",
+        "rounds": 1,
+        "qualified_pairs": 1,
+        "report": "bounded_one/run/run-report.json",
+        "counts": {
+          "target_count": 1,
+          "candidate_limit": 4,
+          "generated_candidate_count": 1,
+          "selected_count": 1,
+          "missing_count": 0,
+          "remaining_candidate_limit": 3
+        },
+        "stop_reason": "target_reached",
+        "metrics": {
+          "scope": "accepted_confirmed_t2_run_to_verified_delivery",
+          "accepted_at": "2026-11-24T05:51:53.410+00:00",
+          "verified_at": "2026-11-24T05:51:56.384+00:00",
+          "elapsed_seconds": 2.974,
+          "unique_qualified_pairs": 1,
+          "qualified_pairs_per_second": 0.3362474781439139,
+          "delivery_sha256": "3546f48758b4262c8557a1139ca1364af161559fdb7c2a3d63f449de1888d582"
+        },
+        "cli_seconds_measured": 3.0651208110000008,
+        "capability": {
+          "sha256": "5945b0ce8b55557c86baa708a9de66377a0980e5740b11705a5b04b7bd250067",
+          "source_sha256": "34e311d91b99b0cb7fdfc6160e2a6f1a83285033e3a7adb9bed94d249f510ee1",
+          "disposition": "pass",
+          "coverage": {
+            "required": [
+              {
+                "tendencyId": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                "referenceId": "colon_219-axial-42"
+              }
+            ],
+            "proven": [
+              {
+                "tendencyId": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                "referenceId": "colon_219-axial-42",
+                "lesionId": "colon_219-lesion-1",
+                "lesionLabel": 1,
+                "sliceSha256": "5a8a1164da157e54b372fe5096dfd5364d4568e115a175bfb5ebe5f6a54c47ac",
+                "status": "numeric_candidate_found",
+                "candidateId": "20f8d7f83f8bc648d398a81635431b020f7ef8adf97cd6bd897149c2e3de39cc",
+                "independentFindingReviewPending": false,
+                "batchRuleIdsForT4": []
+              }
+            ],
+            "missing": []
+          },
+          "outcomes": {
+            "numeric_candidate_found": 1
+          },
+          "report": {
+            "path": "attempts/f90bf92c4d89903addcaeb7a19e832730b25070b0b5cd92f23b57d1868922565/capability-5945b0ce8b55557c86baa708a9de66377a0980e5740b11705a5b04b7bd250067.json",
+            "sha256": "5945b0ce8b55557c86baa708a9de66377a0980e5740b11705a5b04b7bd250067"
+          },
+          "source": {
+            "path": "attempts/f90bf92c4d89903addcaeb7a19e832730b25070b0b5cd92f23b57d1868922565/t2-capability-source-34e311d91b99b0cb7fdfc6160e2a6f1a83285033e3a7adb9bed94d249f510ee1.json",
+            "sha256": "34e311d91b99b0cb7fdfc6160e2a6f1a83285033e3a7adb9bed94d249f510ee1"
+          },
+          "rearchived_probe_byte_identical": true,
+          "counts_toward_candidate_limit": false,
+          "status": "numeric_candidate_found",
+          "reasons": [],
+          "evaluations": 60
+        },
+        "round_results": [
+          {
+            "round_id": "initial",
+            "generated_candidate_count": 1,
+            "new_pair_count": 1,
+            "t3_feedback_received": true
+          }
+        ],
+        "dispatch_sha256": "277092d6a810d759a667031cd443856da741f8e7f4ea3eca0d23a89521107a52",
+        "delivery": {
+          "delivery_zip_sha256": "3546f48758b4262c8557a1139ca1364af161559fdb7c2a3d63f449de1888d582",
+          "summary": {
+            "affected_tendency_ids": [],
+            "available_replenishment_tendencies": {
+              "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e": "cbfd0d99fbcfb57cf75dcbc07e1bde8792bf4e1be167e47aa9da4ad9e614cffb"
+            },
+            "batch_id": "t5-48964961-cbf2-4f72-ba6b-6e545b1dc9b3",
+            "batch_material_available": true,
+            "binding": {
+              "bundle_digest": "3cb2d1c9347c4e399a1c3f0fd598e12765f8d56d7624d2721dda76d31f6b09db",
+              "config_digest": "60ab80499dbc21043e164be9772469084b891894ff95c7c8d91c0e3784e65cbd",
+              "config_id": "fb1e3d6e-c6c1-4ba8-8bbc-21f5d8e43b9c",
+              "config_revision": 6,
+              "evidence_version": "86d62b33f35d52fb1069bea67476d9240971da6aa579b46119259105c7c0dd21",
+              "model_version": "6ac58203b932024fbad182544088de475b4df43258d26503b20a8f141bea3068",
+              "rules_version": "c7546fcd87956197d9b50521d489a6df8af42713496f7b49a73d1bf38f4c694d",
+              "run_id": "48964961-cbf2-4f72-ba6b-6e545b1dc9b3",
+              "task_id": "db567031-e3ff-497f-8464-c5ba5665e886"
+            },
+            "candidate_limit": 4,
+            "caption_format": "measurement",
+            "distribution": [],
+            "engineering_only": false,
+            "final": true,
+            "generated_candidate_count": 1,
+            "materials_digest": "82ea48497bcf63ff8452fc75a495bcd2b8047faae25807ac9fd8f0251653df4b",
+            "missing_count": 0,
+            "reading_output": "measurement",
+            "remaining_candidate_limit": 3,
+            "review_binding": {
+              "bundle_digest": "3cb2d1c9347c4e399a1c3f0fd598e12765f8d56d7624d2721dda76d31f6b09db",
+              "config_digest": "60ab80499dbc21043e164be9772469084b891894ff95c7c8d91c0e3784e65cbd",
+              "config_id": "fb1e3d6e-c6c1-4ba8-8bbc-21f5d8e43b9c",
+              "config_revision": 6,
+              "evidence_version": "86d62b33f35d52fb1069bea67476d9240971da6aa579b46119259105c7c0dd21",
+              "model_version": "6ac58203b932024fbad182544088de475b4df43258d26503b20a8f141bea3068",
+              "rules_version": "c7546fcd87956197d9b50521d489a6df8af42713496f7b49a73d1bf38f4c694d",
+              "run_id": "48964961-cbf2-4f72-ba6b-6e545b1dc9b3",
+              "task_id": "db567031-e3ff-497f-8464-c5ba5665e886"
+            },
+            "review_only_reason": null,
+            "review_revision": 1,
+            "round_candidate_count": 1,
+            "round_id": "initial",
+            "round_number": 1,
+            "round_selected_count": 1,
+            "rounds": [
+              {
+                "candidate_count": 1,
+                "review_binding": {
+                  "bundle_digest": "3cb2d1c9347c4e399a1c3f0fd598e12765f8d56d7624d2721dda76d31f6b09db",
+                  "config_digest": "60ab80499dbc21043e164be9772469084b891894ff95c7c8d91c0e3784e65cbd",
+                  "config_id": "fb1e3d6e-c6c1-4ba8-8bbc-21f5d8e43b9c",
+                  "config_revision": 6,
+                  "evidence_version": "86d62b33f35d52fb1069bea67476d9240971da6aa579b46119259105c7c0dd21",
+                  "model_version": "6ac58203b932024fbad182544088de475b4df43258d26503b20a8f141bea3068",
+                  "rules_version": "c7546fcd87956197d9b50521d489a6df8af42713496f7b49a73d1bf38f4c694d",
+                  "run_id": "48964961-cbf2-4f72-ba6b-6e545b1dc9b3",
+                  "task_id": "db567031-e3ff-497f-8464-c5ba5665e886"
+                },
+                "round_id": "initial",
+                "round_number": 1,
+                "selected_count": 1
+              }
+            ],
+            "rule_review_required": false,
+            "screening_statuses": {
+              "passed": 1
+            },
+            "selected_count": 1,
+            "shortfall_reasons": [],
+            "stop_reason": "target_reached",
+            "t3_generation_result_reason": null,
+            "target_count": 1,
+            "task_id": "db567031-e3ff-497f-8464-c5ba5665e886",
+            "tendencies": [
+              {
+                "candidate_count": 1,
+                "reasons": [],
+                "screening_statuses": {
+                  "passed": 1
+                },
+                "selected_count": 1,
+                "tendency_id": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                "zero_result_reasons": []
+              }
+            ],
+            "upstream_receipt_selection_count": null
+          },
+          "pairs": [
+            {
+              "pair_id": "09eeb5be76c0fe7a9719746576f9309ecf56cb725fff74dfece81b3e20f96108",
+              "candidate_id": "061e5230fd7116a0fde0ae3c0491f68956a1a3d442b0dbb1b1f6ffd3d937072c",
+              "round_id": "initial",
+              "t2_dispatch_zip_member": "assets/277092d6a810d759a667031cd443856da741f8e7f4ea3eca0d23a89521107a52.json",
+              "t2_dispatch_sha256": "277092d6a810d759a667031cd443856da741f8e7f4ea3eca0d23a89521107a52",
+              "t1_excerpt_id": "t1-excerpt-25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+              "t1_excerpt_sha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+              "t1_pdf_sha256": "36038f5e0ad453343334326a3ba03e6c94e3687ca88574640d54be7056ffa760",
+              "t1_physical_page": 3,
+              "user_measurement_source_id": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+              "t2_rule_id": "measurement_range-02d8c98969460db2582e",
+              "interval": {
+                "lower": 79.3,
+                "upper": 79.32,
+                "unit": "mm",
+                "closed": true
+              },
+              "source_slice_sha256": "5a8a1164da157e54b372fe5096dfd5364d4568e115a175bfb5ebe5f6a54c47ac",
+              "candidate_slice_sha256": "7e8930011e951a137cb4c2af06a81f19a108df4e94132b1c1e5bf7d4ed22de31",
+              "changed_image_pixels": 5307,
+              "changed_pixels_outside_source_or_candidate_target": 0,
+              "t4_axis_diameter_mm": 79.31299866864511
+            }
+          ],
+          "candidate_review": [
+            {
+              "candidate_id": "061e5230fd7116a0fde0ae3c0491f68956a1a3d442b0dbb1b1f6ffd3d937072c",
+              "status": "passed",
+              "reasons": [],
+              "facts": {
+                "anatomical_site": null,
+                "automatic_localization": null,
+                "cancer_type": "结肠肿瘤",
+                "candidate_area_mm2": 2962.847900390625,
+                "candidate_area_pixels": 5993,
+                "candidate_diameter_endpoints_rc": [
+                  [
+                    174,
+                    172
+                  ],
+                  [
+                    242,
+                    82
+                  ]
+                ],
+                "candidate_diameter_mm": 79.31299866864511,
+                "candidate_label": 1,
+                "candidate_target_bounds_rc": [
+                  [
+                    165,
+                    78
+                  ],
+                  [
+                    259,
+                    172
+                  ]
+                ],
+                "candidate_target_components": 1,
+                "caption_measurement_disagreements": 0,
+                "caption_measurement_issues": [],
+                "case_id": "colon_219",
+                "changed_image_pixels": 5307,
+                "changed_permitted_neighbor_pixels": 0,
+                "changed_target_image_pixels": 5307,
+                "changed_target_mask_pixels": 1,
+                "diameter_delta_mm": -0.003116608000439669,
+                "generation_record_discrepancies": [],
+                "grid_shape_rc": [
+                  512,
+                  512
+                ],
+                "matched_display_window": [
+                  -1024,
+                  407
+                ],
+                "measurement_scope": "single_axial_slice",
+                "modality": "CT",
+                "neighboring_structures_status": "pixel_and_label_protection_only",
+                "other_lesion_changed_image_pixels": 0,
+                "other_lesion_count": 0,
+                "other_lesion_label_mismatch_pixels": 0,
+                "outside_allowed_image_pixels": 0,
+                "outside_allowed_mask_pixels": 0,
+                "physical_spacing_verified": true,
+                "protected_image_pixels": 0,
+                "region_masks_match": true,
+                "rule_checks": [
+                  {
+                    "interval": {
+                      "closed": true,
+                      "lower": 79.3,
+                      "unit": "mm",
+                      "upper": 79.32
+                    },
+                    "kind": "measurement_range",
+                    "observed_mm": 79.31299866864511,
+                    "rule_id": "measurement_range-02d8c98969460db2582e",
+                    "status": "pass"
+                  }
+                ],
+                "same_lesion": true,
+                "shared_target_pixels": 5993,
+                "slice_index": 42,
+                "source_area_mm2": 2963.34228515625,
+                "source_area_pixels": 5994,
+                "source_diameter_endpoints_rc": [
+                  [
+                    174,
+                    172
+                  ],
+                  [
+                    247,
+                    86
+                  ]
+                ],
+                "source_diameter_mm": 79.31611527664555,
+                "source_label": 1,
+                "source_target_components": 1,
+                "source_target_label_matches_provenance": true,
+                "spacing_mm": [
+                  0.703125,
+                  0.703125
+                ],
+                "target_overlap_protected_pixels": 0,
+                "target_union_bounds_rc": [
+                  [
+                    165,
+                    78
+                  ],
+                  [
+                    259,
+                    172
+                  ]
+                ],
+                "unchanged_image": false,
+                "verified_caption_fragments": [],
+                "verified_finding_concepts": [],
+                "verified_tendency_matches": [
+                  {
+                    "status": "pass",
+                    "tendency_id": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                    "tendency_version": "cbfd0d99fbcfb57cf75dcbc07e1bde8792bf4e1be167e47aa9da4ad9e614cffb"
+                  }
+                ],
+                "verified_tendency_text": null
+              }
+            }
+          ],
+          "path": "bounded_one/run/batch/t4/round-1/delivery.zip",
+          "readback_seconds": 0.12133681600000273
+        }
+      },
+      "elapsed_seconds": 8.998776356000002,
+      "qualified_pairs_per_second": 0.11112621988135558
+    },
+    "bounded_replenish": {
+      "started_at": "2026-11-24T05:51:56.546Z",
+      "configuration": {
+        "region": "interpolation_window",
+        "interval": [
+          79.3,
+          79.32
+        ],
+        "target": 2,
+        "limit": 6,
+        "first": 1,
+        "controls": 3,
+        "margin": 2
+      },
+      "literature": {
+        "artifact": "t1-med03-excerpt.json",
+        "excerpt_sha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+        "supported_report_field": "结肠癌分期 CT 报告记录病灶大小",
+        "supplement_review": {
+          "uri": "https://static-content.springer.com/esm/art%3A10.1007%2Fs11547-021-01418-9/MediaObjects/11547_2021_1418_MOESM1_ESM.docx",
+          "docx_sha256": "b4d4d1a06cb093b3c41a2609e96b39466e176a993b2154ae5675c934e9483d87",
+          "fields": [
+            "Longitudinal diameter (D1) (mm)",
+            "Wall thickness (D2) (mm)"
+          ],
+          "application": "本次仅采用正文的报告字段。附录的纵向径与壁厚条目未定义本例在选定轴位掩码上使用的二维像素中心配对算法。"
+        },
+        "independent_pdf_check": {
+          "pdf_path": "FeatureExtractorAgent/code/evaluation/corpus/development-candidates/MED03.pdf",
+          "file_sha256": "36038f5e0ad453343334326a3ba03e6c94e3687ca88574640d54be7056ffa760",
+          "doi": "10.1007/s11547-021-01418-9",
+          "physical_page": 3,
+          "printed_page": 23,
+          "physical_pages": 9,
+          "independent_parser": "pypdf",
+          "comparison_only_normalization": [
+            "whitespace",
+            "quotation marks"
+          ],
+          "excerpt_in_independent_page_text": true
+        },
+        "extract_and_verify_seconds": 2.766854660000001
+      },
+      "material": {
+        "region": "interpolation_window",
+        "original_slice_sha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+        "ct_case": "colon_219",
+        "axial_index_zero_based": 42,
+        "label": 1,
+        "target_pixels": 5994,
+        "added_arrays": [
+          "allowed_mask"
+        ],
+        "allowed_region": "binary source lesion mask plus a 3×3 interpolation window",
+        "fixed_control_rc": [
+          247,
+          86
+        ],
+        "source_control_points_rc": [
+          [
+            247,
+            86
+          ],
+          [
+            174,
+            172
+          ],
+          [
+            173,
+            98
+          ]
+        ],
+        "window_selection": "Fixed after exploration for this source slice. The window adds one source contour control in the three-control configuration while the 3×3 eroded allowed region stays within the target label.",
+        "allowed_pixels": 5998,
+        "allowed_pixels_outside_source_target": 4,
+        "allowed_mask_sha256": "37dd2dedf8f7144abef49b3f6a92d692a8aeba5003a7d640b0cd2680273aa875",
+        "bound_slice_sha256": "5a8a1164da157e54b372fe5096dfd5364d4568e115a175bfb5ebe5f6a54c47ac",
+        "unchanged_array_sha256": {
+          "image": "6eca02e330609362993f5bdfbc8f05ffa6cbbc89cf6fe5646063394edfc62000",
+          "lesion_labels": "cf9e7995d64e1e7fd91d8176622e869aad25d6584740d11966378a10c4d9d757",
+          "spacing_mm": "b58af4fa38222eebf70d21ee86405d3dd02b7dcd516aba11499b4345b5bb90db"
+        }
+      },
+      "material_prepare_seconds": 0.3606570489999976,
+      "model": {
+        "task_id": "50ee72a7-601d-457a-8469-bf0a098ef7be",
+        "run_id": "2451bac5-80d5-427f-8fa1-fa721a18cb8c",
+        "task_mode": "real",
+        "request": "候选同一病灶最大轴位长径为 79.3 至 79.32 毫米。目标交付 2 组图文对。累计候选上限 6。",
+        "measurement_definition": "同一轴位上的同一病灶轮廓前景像素中心按行列物理间距计算最远欧氏距离。",
+        "measurement_source_type": "user",
+        "measurement_source_id": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+        "reference": {
+          "id": "colon_219-axial-42",
+          "imageRef": "msd://Task10_Colon/colon_219/axial/42",
+          "annotationRef": "msd://Task10_Colon/colon_219/label/42",
+          "lesionRef": "colon_219-lesion-1",
+          "modality": "CT",
+          "cancerType": "结肠肿瘤",
+          "scope": "单张轴位切片",
+          "npzSha256": "5a8a1164da157e54b372fe5096dfd5364d4568e115a175bfb5ebe5f6a54c47ac",
+          "pixelSpacingMm": [
+            0.703125,
+            0.703125
+          ],
+          "applicableTendencyIds": [
+            "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e"
+          ]
+        },
+        "t1_excerpt_id": "t1-excerpt-25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+        "t1_excerpt_sha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+        "confirmation": {
+          "id": "aa485a3d-5402-4b4f-a6da-ef1e895977dd",
+          "type": "confirmed",
+          "task_id": "50ee72a7-601d-457a-8469-bf0a098ef7be",
+          "config_id": "34542840-e7c4-4fdc-a441-9b51f08d6cd1",
+          "config_revision": 6,
+          "config_digest": "945fd70c01ed63977e0ece2d24a25874fd54a4d901c8b9c3e847a2e9fabb9f98",
+          "mode": "real",
+          "actor": "本机开发验收操作者",
+          "actor_source": "operator_supplied",
+          "confirmed_at": "2026-11-24T05:52:02.277Z"
+        },
+        "binding_before_capability": {
+          "task_id": "50ee72a7-601d-457a-8469-bf0a098ef7be",
+          "config_id": "34542840-e7c4-4fdc-a441-9b51f08d6cd1",
+          "config_revision": 6,
+          "config_digest": "945fd70c01ed63977e0ece2d24a25874fd54a4d901c8b9c3e847a2e9fabb9f98",
+          "run_id": "2451bac5-80d5-427f-8fa1-fa721a18cb8c",
+          "evidence_version": "9e767a31994b627f21683cbb47bb5e544fc140edb6f18785d7b5df467a0d1f9e",
+          "model_version": "d16a23a3d6017bad7ebc6a689f0b1a7532deb10580b27972c3765e880abf6814",
+          "rules_version": "d9ebc95699828d01e4450b33fb6da027a38aefad62266d8a038eb4d5a3f5faf8"
+        },
+        "t2_source_import_seconds": 2.569249262999998,
+        "t2_create_and_confirm_seconds": 2.6054914599999974,
+        "t2_model_seconds": 0.016456753000005847,
+        "dispatch_before_capability": "generation_not_ready"
+      },
+      "finished_at": "2026-11-24T05:52:08.351Z",
+      "status": "delivered",
+      "run": {
+        "exit_code": 0,
+        "status": "delivered",
+        "rounds": 3,
+        "qualified_pairs": 2,
+        "report": "bounded_replenish/run/run-report.json",
+        "counts": {
+          "target_count": 2,
+          "candidate_limit": 6,
+          "generated_candidate_count": 3,
+          "selected_count": 2,
+          "missing_count": 0,
+          "remaining_candidate_limit": 3
+        },
+        "stop_reason": "target_reached",
+        "metrics": {
+          "scope": "accepted_confirmed_t2_run_to_verified_delivery",
+          "accepted_at": "2026-11-24T05:52:02.357+00:00",
+          "verified_at": "2026-11-24T05:52:08.166+00:00",
+          "elapsed_seconds": 5.809,
+          "unique_qualified_pairs": 2,
+          "qualified_pairs_per_second": 0.34429333792391115,
+          "delivery_sha256": "ee142294c17b83d24677863b99a80b7e210aa71fad436392a7533124b21c0ddd"
+        },
+        "cli_seconds_measured": 5.902382421000002,
+        "capability": {
+          "sha256": "2a27d0144c57d9179239f063069f375f7db8e868da323c210050c94dd550801c",
+          "source_sha256": "679ac8581f4a5a37c5a6829bb234d06635b2be686bf43b1ba17d95d04f510ebb",
+          "disposition": "pass",
+          "coverage": {
+            "required": [
+              {
+                "tendencyId": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                "referenceId": "colon_219-axial-42"
+              }
+            ],
+            "proven": [
+              {
+                "tendencyId": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                "referenceId": "colon_219-axial-42",
+                "lesionId": "colon_219-lesion-1",
+                "lesionLabel": 1,
+                "sliceSha256": "5a8a1164da157e54b372fe5096dfd5364d4568e115a175bfb5ebe5f6a54c47ac",
+                "status": "numeric_candidate_found",
+                "candidateId": "798a45ba06f71d3789dd8ae8369625ea06af5c6bc3908e664681e2013c9911be",
+                "independentFindingReviewPending": false,
+                "batchRuleIdsForT4": []
+              }
+            ],
+            "missing": []
+          },
+          "outcomes": {
+            "numeric_candidate_found": 1
+          },
+          "report": {
+            "path": "attempts/5ce3ff8d9e7474d67eeb8c255f0e0b2faa514835716b4cacce10f0bc2892d8de/capability-2a27d0144c57d9179239f063069f375f7db8e868da323c210050c94dd550801c.json",
+            "sha256": "2a27d0144c57d9179239f063069f375f7db8e868da323c210050c94dd550801c"
+          },
+          "source": {
+            "path": "attempts/5ce3ff8d9e7474d67eeb8c255f0e0b2faa514835716b4cacce10f0bc2892d8de/t2-capability-source-679ac8581f4a5a37c5a6829bb234d06635b2be686bf43b1ba17d95d04f510ebb.json",
+            "sha256": "679ac8581f4a5a37c5a6829bb234d06635b2be686bf43b1ba17d95d04f510ebb"
+          },
+          "rearchived_probe_byte_identical": true,
+          "counts_toward_candidate_limit": false,
+          "status": "numeric_candidate_found",
+          "reasons": [],
+          "evaluations": 60
+        },
+        "round_results": [
+          {
+            "round_id": "initial",
+            "generated_candidate_count": 1,
+            "new_pair_count": 1,
+            "t3_feedback_received": true
+          },
+          {
+            "round_id": "t4-supplement-2",
+            "generated_candidate_count": 1,
+            "new_pair_count": 0,
+            "t3_feedback_received": true
+          },
+          {
+            "round_id": "t4-supplement-3",
+            "generated_candidate_count": 1,
+            "new_pair_count": 1,
+            "t3_feedback_received": true
+          }
+        ],
+        "dispatch_sha256": "8e8446b998a53ebd4d4ec79b2e44f31c4aaf32697c1dca381a86110f0aff0723",
+        "delivery": {
+          "delivery_zip_sha256": "ee142294c17b83d24677863b99a80b7e210aa71fad436392a7533124b21c0ddd",
+          "summary": {
+            "affected_tendency_ids": [],
+            "available_replenishment_tendencies": {
+              "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e": "cbfd0d99fbcfb57cf75dcbc07e1bde8792bf4e1be167e47aa9da4ad9e614cffb"
+            },
+            "batch_id": "t5-2451bac5-80d5-427f-8fa1-fa721a18cb8c",
+            "batch_material_available": true,
+            "binding": {
+              "bundle_digest": "bb284f4d27e28bb25d61446b5306016917e0a5f7d3d8235f1ec1f2fa562a7b6a",
+              "config_digest": "945fd70c01ed63977e0ece2d24a25874fd54a4d901c8b9c3e847a2e9fabb9f98",
+              "config_id": "34542840-e7c4-4fdc-a441-9b51f08d6cd1",
+              "config_revision": 6,
+              "evidence_version": "9e767a31994b627f21683cbb47bb5e544fc140edb6f18785d7b5df467a0d1f9e",
+              "model_version": "d16a23a3d6017bad7ebc6a689f0b1a7532deb10580b27972c3765e880abf6814",
+              "rules_version": "d9ebc95699828d01e4450b33fb6da027a38aefad62266d8a038eb4d5a3f5faf8",
+              "run_id": "2451bac5-80d5-427f-8fa1-fa721a18cb8c",
+              "task_id": "50ee72a7-601d-457a-8469-bf0a098ef7be"
+            },
+            "candidate_limit": 6,
+            "caption_format": "measurement",
+            "distribution": [],
+            "engineering_only": false,
+            "final": true,
+            "generated_candidate_count": 3,
+            "materials_digest": "82ea48497bcf63ff8452fc75a495bcd2b8047faae25807ac9fd8f0251653df4b",
+            "missing_count": 0,
+            "reading_output": "measurement",
+            "remaining_candidate_limit": 3,
+            "review_binding": {
+              "bundle_digest": "bb284f4d27e28bb25d61446b5306016917e0a5f7d3d8235f1ec1f2fa562a7b6a",
+              "config_digest": "945fd70c01ed63977e0ece2d24a25874fd54a4d901c8b9c3e847a2e9fabb9f98",
+              "config_id": "34542840-e7c4-4fdc-a441-9b51f08d6cd1",
+              "config_revision": 6,
+              "evidence_version": "9e767a31994b627f21683cbb47bb5e544fc140edb6f18785d7b5df467a0d1f9e",
+              "model_version": "d16a23a3d6017bad7ebc6a689f0b1a7532deb10580b27972c3765e880abf6814",
+              "rules_version": "d9ebc95699828d01e4450b33fb6da027a38aefad62266d8a038eb4d5a3f5faf8",
+              "run_id": "2451bac5-80d5-427f-8fa1-fa721a18cb8c",
+              "task_id": "50ee72a7-601d-457a-8469-bf0a098ef7be"
+            },
+            "review_only_reason": null,
+            "review_revision": 1,
+            "round_candidate_count": 1,
+            "round_id": "t4-supplement-3",
+            "round_number": 3,
+            "round_selected_count": 1,
+            "rounds": [
+              {
+                "candidate_count": 1,
+                "review_binding": {
+                  "bundle_digest": "bb284f4d27e28bb25d61446b5306016917e0a5f7d3d8235f1ec1f2fa562a7b6a",
+                  "config_digest": "945fd70c01ed63977e0ece2d24a25874fd54a4d901c8b9c3e847a2e9fabb9f98",
+                  "config_id": "34542840-e7c4-4fdc-a441-9b51f08d6cd1",
+                  "config_revision": 6,
+                  "evidence_version": "9e767a31994b627f21683cbb47bb5e544fc140edb6f18785d7b5df467a0d1f9e",
+                  "model_version": "d16a23a3d6017bad7ebc6a689f0b1a7532deb10580b27972c3765e880abf6814",
+                  "rules_version": "d9ebc95699828d01e4450b33fb6da027a38aefad62266d8a038eb4d5a3f5faf8",
+                  "run_id": "2451bac5-80d5-427f-8fa1-fa721a18cb8c",
+                  "task_id": "50ee72a7-601d-457a-8469-bf0a098ef7be"
+                },
+                "round_id": "initial",
+                "round_number": 1,
+                "selected_count": 1
+              },
+              {
+                "candidate_count": 1,
+                "review_binding": {
+                  "bundle_digest": "bb284f4d27e28bb25d61446b5306016917e0a5f7d3d8235f1ec1f2fa562a7b6a",
+                  "config_digest": "945fd70c01ed63977e0ece2d24a25874fd54a4d901c8b9c3e847a2e9fabb9f98",
+                  "config_id": "34542840-e7c4-4fdc-a441-9b51f08d6cd1",
+                  "config_revision": 6,
+                  "evidence_version": "9e767a31994b627f21683cbb47bb5e544fc140edb6f18785d7b5df467a0d1f9e",
+                  "model_version": "d16a23a3d6017bad7ebc6a689f0b1a7532deb10580b27972c3765e880abf6814",
+                  "rules_version": "d9ebc95699828d01e4450b33fb6da027a38aefad62266d8a038eb4d5a3f5faf8",
+                  "run_id": "2451bac5-80d5-427f-8fa1-fa721a18cb8c",
+                  "task_id": "50ee72a7-601d-457a-8469-bf0a098ef7be"
+                },
+                "round_id": "t4-supplement-2",
+                "round_number": 2,
+                "selected_count": 0
+              },
+              {
+                "candidate_count": 1,
+                "review_binding": {
+                  "bundle_digest": "bb284f4d27e28bb25d61446b5306016917e0a5f7d3d8235f1ec1f2fa562a7b6a",
+                  "config_digest": "945fd70c01ed63977e0ece2d24a25874fd54a4d901c8b9c3e847a2e9fabb9f98",
+                  "config_id": "34542840-e7c4-4fdc-a441-9b51f08d6cd1",
+                  "config_revision": 6,
+                  "evidence_version": "9e767a31994b627f21683cbb47bb5e544fc140edb6f18785d7b5df467a0d1f9e",
+                  "model_version": "d16a23a3d6017bad7ebc6a689f0b1a7532deb10580b27972c3765e880abf6814",
+                  "rules_version": "d9ebc95699828d01e4450b33fb6da027a38aefad62266d8a038eb4d5a3f5faf8",
+                  "run_id": "2451bac5-80d5-427f-8fa1-fa721a18cb8c",
+                  "task_id": "50ee72a7-601d-457a-8469-bf0a098ef7be"
+                },
+                "round_id": "t4-supplement-3",
+                "round_number": 3,
+                "selected_count": 1
+              }
+            ],
+            "rule_review_required": false,
+            "screening_statuses": {
+              "excluded": 1,
+              "passed": 2
+            },
+            "selected_count": 2,
+            "shortfall_reasons": [],
+            "stop_reason": "target_reached",
+            "t3_generation_result_reason": null,
+            "target_count": 2,
+            "task_id": "50ee72a7-601d-457a-8469-bf0a098ef7be",
+            "tendencies": [
+              {
+                "candidate_count": 3,
+                "reasons": [
+                  "excluded",
+                  "unchanged_image"
+                ],
+                "screening_statuses": {
+                  "excluded": 1,
+                  "passed": 2
+                },
+                "selected_count": 2,
+                "tendency_id": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                "zero_result_reasons": []
+              }
+            ],
+            "upstream_receipt_selection_count": null
+          },
+          "pairs": [
+            {
+              "pair_id": "d3f970a19071189adb370d888ad59ad8e9700a80558ff727dfafb63307ae73b3",
+              "candidate_id": "a111541e14836d77f8556cafb4fd6183aecc061da46e49e733cf1d210ceab9f9",
+              "round_id": "initial",
+              "t2_dispatch_zip_member": "assets/8e8446b998a53ebd4d4ec79b2e44f31c4aaf32697c1dca381a86110f0aff0723.json",
+              "t2_dispatch_sha256": "8e8446b998a53ebd4d4ec79b2e44f31c4aaf32697c1dca381a86110f0aff0723",
+              "t1_excerpt_id": "t1-excerpt-25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+              "t1_excerpt_sha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+              "t1_pdf_sha256": "36038f5e0ad453343334326a3ba03e6c94e3687ca88574640d54be7056ffa760",
+              "t1_physical_page": 3,
+              "user_measurement_source_id": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+              "t2_rule_id": "measurement_range-02d8c98969460db2582e",
+              "interval": {
+                "lower": 79.3,
+                "upper": 79.32,
+                "unit": "mm",
+                "closed": true
+              },
+              "source_slice_sha256": "5a8a1164da157e54b372fe5096dfd5364d4568e115a175bfb5ebe5f6a54c47ac",
+              "candidate_slice_sha256": "7e8930011e951a137cb4c2af06a81f19a108df4e94132b1c1e5bf7d4ed22de31",
+              "changed_image_pixels": 5307,
+              "changed_pixels_outside_source_or_candidate_target": 0,
+              "t4_axis_diameter_mm": 79.31299866864511
+            },
+            {
+              "pair_id": "a76a65f4a699d771d616144d2e1c49a9802e922b4c944e18e58921b8f38d3485",
+              "candidate_id": "c9e853a2e0a26df9886497053b448890ff3e40c0caac41226a6df94e714570b0",
+              "round_id": "t4-supplement-3",
+              "t2_dispatch_zip_member": "assets/8e8446b998a53ebd4d4ec79b2e44f31c4aaf32697c1dca381a86110f0aff0723.json",
+              "t2_dispatch_sha256": "8e8446b998a53ebd4d4ec79b2e44f31c4aaf32697c1dca381a86110f0aff0723",
+              "t1_excerpt_id": "t1-excerpt-25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+              "t1_excerpt_sha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+              "t1_pdf_sha256": "36038f5e0ad453343334326a3ba03e6c94e3687ca88574640d54be7056ffa760",
+              "t1_physical_page": 3,
+              "user_measurement_source_id": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+              "t2_rule_id": "measurement_range-02d8c98969460db2582e",
+              "interval": {
+                "lower": 79.3,
+                "upper": 79.32,
+                "unit": "mm",
+                "closed": true
+              },
+              "source_slice_sha256": "5a8a1164da157e54b372fe5096dfd5364d4568e115a175bfb5ebe5f6a54c47ac",
+              "candidate_slice_sha256": "92ced8313101a270ddeebe480f6973f3f4186dc791c0269af72999915e1e2209",
+              "changed_image_pixels": 5226,
+              "changed_pixels_outside_source_or_candidate_target": 0,
+              "t4_axis_diameter_mm": 79.31299866864511
+            }
+          ],
+          "candidate_review": [
+            {
+              "candidate_id": "a111541e14836d77f8556cafb4fd6183aecc061da46e49e733cf1d210ceab9f9",
+              "status": "passed",
+              "reasons": [],
+              "facts": {
+                "anatomical_site": null,
+                "automatic_localization": null,
+                "cancer_type": "结肠肿瘤",
+                "candidate_area_mm2": 2962.847900390625,
+                "candidate_area_pixels": 5993,
+                "candidate_diameter_endpoints_rc": [
+                  [
+                    174,
+                    172
+                  ],
+                  [
+                    242,
+                    82
+                  ]
+                ],
+                "candidate_diameter_mm": 79.31299866864511,
+                "candidate_label": 1,
+                "candidate_target_bounds_rc": [
+                  [
+                    165,
+                    78
+                  ],
+                  [
+                    259,
+                    172
+                  ]
+                ],
+                "candidate_target_components": 1,
+                "caption_measurement_disagreements": 0,
+                "caption_measurement_issues": [],
+                "case_id": "colon_219",
+                "changed_image_pixels": 5307,
+                "changed_permitted_neighbor_pixels": 0,
+                "changed_target_image_pixels": 5307,
+                "changed_target_mask_pixels": 1,
+                "diameter_delta_mm": -0.003116608000439669,
+                "generation_record_discrepancies": [],
+                "grid_shape_rc": [
+                  512,
+                  512
+                ],
+                "matched_display_window": [
+                  -1024,
+                  407
+                ],
+                "measurement_scope": "single_axial_slice",
+                "modality": "CT",
+                "neighboring_structures_status": "pixel_and_label_protection_only",
+                "other_lesion_changed_image_pixels": 0,
+                "other_lesion_count": 0,
+                "other_lesion_label_mismatch_pixels": 0,
+                "outside_allowed_image_pixels": 0,
+                "outside_allowed_mask_pixels": 0,
+                "physical_spacing_verified": true,
+                "protected_image_pixels": 0,
+                "region_masks_match": true,
+                "rule_checks": [
+                  {
+                    "interval": {
+                      "closed": true,
+                      "lower": 79.3,
+                      "unit": "mm",
+                      "upper": 79.32
+                    },
+                    "kind": "measurement_range",
+                    "observed_mm": 79.31299866864511,
+                    "rule_id": "measurement_range-02d8c98969460db2582e",
+                    "status": "pass"
+                  }
+                ],
+                "same_lesion": true,
+                "shared_target_pixels": 5993,
+                "slice_index": 42,
+                "source_area_mm2": 2963.34228515625,
+                "source_area_pixels": 5994,
+                "source_diameter_endpoints_rc": [
+                  [
+                    174,
+                    172
+                  ],
+                  [
+                    247,
+                    86
+                  ]
+                ],
+                "source_diameter_mm": 79.31611527664555,
+                "source_label": 1,
+                "source_target_components": 1,
+                "source_target_label_matches_provenance": true,
+                "spacing_mm": [
+                  0.703125,
+                  0.703125
+                ],
+                "target_overlap_protected_pixels": 0,
+                "target_union_bounds_rc": [
+                  [
+                    165,
+                    78
+                  ],
+                  [
+                    259,
+                    172
+                  ]
+                ],
+                "unchanged_image": false,
+                "verified_caption_fragments": [],
+                "verified_finding_concepts": [],
+                "verified_tendency_matches": [
+                  {
+                    "status": "pass",
+                    "tendency_id": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                    "tendency_version": "cbfd0d99fbcfb57cf75dcbc07e1bde8792bf4e1be167e47aa9da4ad9e614cffb"
+                  }
+                ],
+                "verified_tendency_text": null
+              }
+            },
+            {
+              "candidate_id": "1a1401e640b19df2396be5e919b35091079b7410eb51d468db307cdf1c99fa70",
+              "status": "excluded",
+              "reasons": [
+                "unchanged_image"
+              ],
+              "facts": {
+                "anatomical_site": null,
+                "automatic_localization": null,
+                "cancer_type": "结肠肿瘤",
+                "candidate_area_mm2": 2963.34228515625,
+                "candidate_area_pixels": 5994,
+                "candidate_diameter_endpoints_rc": [
+                  [
+                    174,
+                    172
+                  ],
+                  [
+                    247,
+                    86
+                  ]
+                ],
+                "candidate_diameter_mm": 79.31611527664555,
+                "candidate_label": 1,
+                "candidate_target_bounds_rc": [
+                  [
+                    165,
+                    78
+                  ],
+                  [
+                    259,
+                    172
+                  ]
+                ],
+                "candidate_target_components": 1,
+                "caption_measurement_disagreements": 0,
+                "caption_measurement_issues": [],
+                "case_id": "colon_219",
+                "changed_image_pixels": 0,
+                "changed_permitted_neighbor_pixels": 0,
+                "changed_target_image_pixels": 0,
+                "changed_target_mask_pixels": 0,
+                "diameter_delta_mm": 0,
+                "generation_record_discrepancies": [],
+                "grid_shape_rc": [
+                  512,
+                  512
+                ],
+                "matched_display_window": [
+                  -1024,
+                  407
+                ],
+                "measurement_scope": "single_axial_slice",
+                "modality": "CT",
+                "neighboring_structures_status": "pixel_and_label_protection_only",
+                "other_lesion_changed_image_pixels": 0,
+                "other_lesion_count": 0,
+                "other_lesion_label_mismatch_pixels": 0,
+                "outside_allowed_image_pixels": 0,
+                "outside_allowed_mask_pixels": 0,
+                "physical_spacing_verified": true,
+                "protected_image_pixels": 0,
+                "region_masks_match": true,
+                "rule_checks": [
+                  {
+                    "interval": {
+                      "closed": true,
+                      "lower": 79.3,
+                      "unit": "mm",
+                      "upper": 79.32
+                    },
+                    "kind": "measurement_range",
+                    "observed_mm": 79.31611527664555,
+                    "rule_id": "measurement_range-02d8c98969460db2582e",
+                    "status": "pass"
+                  }
+                ],
+                "same_lesion": true,
+                "shared_target_pixels": 5994,
+                "slice_index": 42,
+                "source_area_mm2": 2963.34228515625,
+                "source_area_pixels": 5994,
+                "source_diameter_endpoints_rc": [
+                  [
+                    174,
+                    172
+                  ],
+                  [
+                    247,
+                    86
+                  ]
+                ],
+                "source_diameter_mm": 79.31611527664555,
+                "source_label": 1,
+                "source_target_components": 1,
+                "source_target_label_matches_provenance": true,
+                "spacing_mm": [
+                  0.703125,
+                  0.703125
+                ],
+                "target_overlap_protected_pixels": 0,
+                "target_union_bounds_rc": [
+                  [
+                    165,
+                    78
+                  ],
+                  [
+                    259,
+                    172
+                  ]
+                ],
+                "unchanged_image": true,
+                "verified_caption_fragments": [],
+                "verified_finding_concepts": [],
+                "verified_tendency_matches": [],
+                "verified_tendency_text": null
+              }
+            },
+            {
+              "candidate_id": "c9e853a2e0a26df9886497053b448890ff3e40c0caac41226a6df94e714570b0",
+              "status": "passed",
+              "reasons": [],
+              "facts": {
+                "anatomical_site": null,
+                "automatic_localization": null,
+                "cancer_type": "结肠肿瘤",
+                "candidate_area_mm2": 2962.353515625,
+                "candidate_area_pixels": 5992,
+                "candidate_diameter_endpoints_rc": [
+                  [
+                    174,
+                    172
+                  ],
+                  [
+                    242,
+                    82
+                  ]
+                ],
+                "candidate_diameter_mm": 79.31299866864511,
+                "candidate_label": 1,
+                "candidate_target_bounds_rc": [
+                  [
+                    165,
+                    78
+                  ],
+                  [
+                    259,
+                    172
+                  ]
+                ],
+                "candidate_target_components": 1,
+                "caption_measurement_disagreements": 0,
+                "caption_measurement_issues": [],
+                "case_id": "colon_219",
+                "changed_image_pixels": 5226,
+                "changed_permitted_neighbor_pixels": 0,
+                "changed_target_image_pixels": 5226,
+                "changed_target_mask_pixels": 2,
+                "diameter_delta_mm": -0.003116608000439669,
+                "generation_record_discrepancies": [],
+                "grid_shape_rc": [
+                  512,
+                  512
+                ],
+                "matched_display_window": [
+                  -1024,
+                  407
+                ],
+                "measurement_scope": "single_axial_slice",
+                "modality": "CT",
+                "neighboring_structures_status": "pixel_and_label_protection_only",
+                "other_lesion_changed_image_pixels": 0,
+                "other_lesion_count": 0,
+                "other_lesion_label_mismatch_pixels": 0,
+                "outside_allowed_image_pixels": 0,
+                "outside_allowed_mask_pixels": 0,
+                "physical_spacing_verified": true,
+                "protected_image_pixels": 0,
+                "region_masks_match": true,
+                "rule_checks": [
+                  {
+                    "interval": {
+                      "closed": true,
+                      "lower": 79.3,
+                      "unit": "mm",
+                      "upper": 79.32
+                    },
+                    "kind": "measurement_range",
+                    "observed_mm": 79.31299866864511,
+                    "rule_id": "measurement_range-02d8c98969460db2582e",
+                    "status": "pass"
+                  }
+                ],
+                "same_lesion": true,
+                "shared_target_pixels": 5992,
+                "slice_index": 42,
+                "source_area_mm2": 2963.34228515625,
+                "source_area_pixels": 5994,
+                "source_diameter_endpoints_rc": [
+                  [
+                    174,
+                    172
+                  ],
+                  [
+                    247,
+                    86
+                  ]
+                ],
+                "source_diameter_mm": 79.31611527664555,
+                "source_label": 1,
+                "source_target_components": 1,
+                "source_target_label_matches_provenance": true,
+                "spacing_mm": [
+                  0.703125,
+                  0.703125
+                ],
+                "target_overlap_protected_pixels": 0,
+                "target_union_bounds_rc": [
+                  [
+                    165,
+                    78
+                  ],
+                  [
+                    259,
+                    172
+                  ]
+                ],
+                "unchanged_image": false,
+                "verified_caption_fragments": [],
+                "verified_finding_concepts": [],
+                "verified_tendency_matches": [
+                  {
+                    "status": "pass",
+                    "tendency_id": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+                    "tendency_version": "cbfd0d99fbcfb57cf75dcbc07e1bde8792bf4e1be167e47aa9da4ad9e614cffb"
+                  }
+                ],
+                "verified_tendency_text": null
+              }
+            }
+          ],
+          "path": "bounded_replenish/run/batch/t4/round-3/delivery.zip",
+          "readback_seconds": 0.14472860200000287
+        }
+      },
+      "elapsed_seconds": 11.805201437000003,
+      "qualified_pairs_per_second": 0.16941684652085445
+    }
+  },
+  "scope": "公开单张标注 CT、本机开发验收、离线确定性建模。临床读片、医学批准、独立训练和医用可接受性等待正式验收。",
+  "environment": {
+    "node": "v24.22.2",
+    "external_model_calls": 0,
+    "numeric_threads": 1,
+    "t2_database": "temporary SQLite",
+    "t1_workbench": "workflow with registered source excerpt route and memory SQLite",
+    "clinical_operator_participated": false
+  },
+  "timing": {
+    "clock": "local monotonic wall clock",
+    "t1": "starts at request for registered source excerpts, includes independent physical PDF page check",
+    "per_case": "each task starts immediately before its own T1 request; includes preparation, T2 confirmation and model, T5 entry and ZIP pair source/pixel readback",
+    "excluded": "dependency installation, local server start, original public CT retrieval, external publisher/supplement lookup and exploratory parameter selection",
+    "t5": "run_task reported wall clock from confirmed T2 run acceptance through verified delivery; local CLI timer also includes subprocess startup"
+  },
+  "local_elapsed_seconds": 38.472770708,
+  "finished_at": "2026-11-24T05:52:08.357Z",
+  "retained_artifacts": {
+    "t1_excerpt": {
+      "path": "t1-med03-excerpt.json",
+      "sha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c"
+    },
+    "bounded_material_provenance": {
+      "path": "bounded-material-source.json",
+      "sha256": "cd4c9782ba5a2f6eb74fa953a3cb93731713a47cf3e66ecd76a972cc7834cd47"
+    },
+    "open": {
+      "t4_screening": {
+        "path": "open-t4-screening.json",
+        "sha256": "78e217ab6350cc8b1abfcac118c0f27b827a0871e6b4d3f77e27e6d70a6a81f0"
+      },
+      "dispatch": {
+        "path": "open-dispatch.json",
+        "sha256": "3034c5419cc62c018fbb021ac7ad8890d9caf8093b2bc9b741f029609ec82ecb"
+      }
+    },
+    "lesion_only": {
+      "t3_capability": {
+        "path": "lesion-only-t3-capability.json",
+        "sha256": "43f4be0bec17bad9248eb45a525d00564d624630f15efb6f3fba57284dfd7b61"
+      },
+      "t2_review": {
+        "path": "lesion-only-t2-review.json",
+        "sha256": "d630a169910e4b5e7da7d65e799030628fcc216d16458af07e7d0a103c0cc269"
+      }
+    },
+    "bounded_one": {
+      "delivery": {
+        "path": "bounded-one-delivery.zip",
+        "sha256": "3546f48758b4262c8557a1139ca1364af161559fdb7c2a3d63f449de1888d582"
+      },
+      "dispatch": {
+        "path": "bounded-one-dispatch.json",
+        "sha256": "277092d6a810d759a667031cd443856da741f8e7f4ea3eca0d23a89521107a52"
+      }
+    },
+    "bounded_replenish": {
+      "delivery": {
+        "path": "bounded-replenish-delivery.zip",
+        "sha256": "ee142294c17b83d24677863b99a80b7e210aa71fad436392a7533124b21c0ddd"
+      },
+      "dispatch": {
+        "path": "bounded-replenish-dispatch.json",
+        "sha256": "8e8446b998a53ebd4d4ec79b2e44f31c4aaf32697c1dca381a86110f0aff0723"
+      }
+    }
+  },
+  "post_run_archive_readback": {
+    "checked_at": "2026-11-24T05:55:15.866431+00:00",
+    "reader": [
+      "T5 task_batch ZIP readback and source index",
+      "public example dispatch, document and changed-pixel readback"
+    ],
+    "checked_retained_artifact_sha256": true,
+    "cases": {
+      "bounded_one": {
+        "archive_sha256": "3546f48758b4262c8557a1139ca1364af161559fdb7c2a3d63f449de1888d582",
+        "task_id": "db567031-e3ff-497f-8464-c5ba5665e886",
+        "checked_pairs": 1,
+        "zip_dispatch_member": "assets/277092d6a810d759a667031cd443856da741f8e7f4ea3eca0d23a89521107a52.json",
+        "dispatch_sha256": "277092d6a810d759a667031cd443856da741f8e7f4ea3eca0d23a89521107a52",
+        "selected_tendency_sources": [
+          {
+            "tendency_id": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+            "tendency_version": "cbfd0d99fbcfb57cf75dcbc07e1bde8792bf4e1be167e47aa9da4ad9e614cffb",
+            "original_text": "同一病灶最大轴位长径，毫米。",
+            "source_type": "user",
+            "source_reference": {
+              "locator": "公开 MSD Task10_Colon 样本 colon_219 的本机开发测量要求",
+              "measurement_definition": "同一轴位上的同一病灶轮廓前景像素中心按行列物理间距计算最远欧氏距离。",
+              "public_material_registry": "https://registry.opendata.aws/msd/",
+              "report_field_evidence_id": "t1-excerpt-25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+              "report_field_excerpt_sha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+              "submitted_by": "本机开发验收操作者",
+              "uri": null
+            }
+          }
+        ],
+        "t1_background": {
+          "id": "t1-excerpt-25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+          "sourceType": "literature",
+          "role": "background_suggestion",
+          "originalText": "The \"Report\" section included data on lesion site, type,\nsize,",
+          "originalFragments": [
+            {
+              "block_id": "fc4eb9d0723cbcb3b289-p0003-l000075",
+              "text_version": "s3v3-6e1961cd5ca78500bff2c384428b425d",
+              "start": 0,
+              "end": 56,
+              "exact_quote": "The \"Report\" section included data on lesion site, type,",
+              "occurrence": 0,
+              "physical_page": 3,
+              "bbox": [
+                317.49169021500006,
+                371.723905274,
+                544.4506902149991,
+                381.4888906112434
+              ],
+              "location_precision": "whole_textline_not_exact_glyph"
+            },
+            {
+              "block_id": "fc4eb9d0723cbcb3b289-p0003-l000076",
+              "text_version": "s3v3-6e1961cd5ca78500bff2c384428b425d",
+              "start": 0,
+              "end": 5,
+              "exact_quote": "size,",
+              "occurrence": 0,
+              "physical_page": 3,
+              "bbox": [
+                306.1516902150001,
+                384.223905274,
+                544.2716902150001,
+                393.9888906112434
+              ],
+              "location_precision": "whole_textline_not_exact_glyph"
+            }
+          ],
+          "sourceRef": {
+            "documentId": "MED03",
+            "fileSha256": "36038f5e0ad453343334326a3ba03e6c94e3687ca88574640d54be7056ffa760",
+            "sourceIrSha256": "4e6546c908351dc68b765dc93296586ee36881863a7e0177209d86aa1d351df3",
+            "textVersion": "s3v3-6e1961cd5ca78500bff2c384428b425d",
+            "physicalPage": 3,
+            "physicalPageCount": 9,
+            "excerptSha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+            "sourceGlyphStatus": "checked_no_detected_gaps",
+            "uri": "https://link.springer.com/article/10.1007/s11547-021-01418-9",
+            "title": "Structured reporting of computed tomography in the staging of colon cancer: a Delphi consensus proposal",
+            "citation": {
+              "uri": "https://link.springer.com/article/10.1007/s11547-021-01418-9",
+              "doi": "10.1007/s11547-021-01418-9",
+              "credit": "Granata V, Faggioni L, Fusco R, et al. La radiologia medica 127, 21–29 (2022).",
+              "license": "CC BY 4.0",
+              "license_url": "https://creativecommons.org/licenses/by/4.0/"
+            },
+            "locator": "MED03 PDF p. 3"
+          },
+          "tags": [
+            "大小"
+          ],
+          "approval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "figures": {
+            "status": "not_checked",
+            "declaredStatus": "not_checked",
+            "paired": [],
+            "proposedFigureIds": []
+          },
+          "provenance": {
+            "origin": "t1_source_excerpt",
+            "coverageStatus": "specified_fragments",
+            "fullRecallClaimed": false,
+            "displayJoiner": "\n",
+            "localT1SourceChecked": true,
+            "modelExtractionPerformed": false
+          }
+        }
+      },
+      "bounded_replenish": {
+        "archive_sha256": "ee142294c17b83d24677863b99a80b7e210aa71fad436392a7533124b21c0ddd",
+        "task_id": "50ee72a7-601d-457a-8469-bf0a098ef7be",
+        "checked_pairs": 2,
+        "zip_dispatch_member": "assets/8e8446b998a53ebd4d4ec79b2e44f31c4aaf32697c1dca381a86110f0aff0723.json",
+        "dispatch_sha256": "8e8446b998a53ebd4d4ec79b2e44f31c4aaf32697c1dca381a86110f0aff0723",
+        "selected_tendency_sources": [
+          {
+            "tendency_id": "tendency-2a74fda5ccc9efbfcbf922554151d5b0e61b829bd52f352fb556a92c38a44e5e",
+            "tendency_version": "cbfd0d99fbcfb57cf75dcbc07e1bde8792bf4e1be167e47aa9da4ad9e614cffb",
+            "original_text": "同一病灶最大轴位长径，毫米。",
+            "source_type": "user",
+            "source_reference": {
+              "locator": "公开 MSD Task10_Colon 样本 colon_219 的本机开发测量要求",
+              "measurement_definition": "同一轴位上的同一病灶轮廓前景像素中心按行列物理间距计算最远欧氏距离。",
+              "public_material_registry": "https://registry.opendata.aws/msd/",
+              "report_field_evidence_id": "t1-excerpt-25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+              "report_field_excerpt_sha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+              "submitted_by": "本机开发验收操作者",
+              "uri": null
+            }
+          }
+        ],
+        "t1_background": {
+          "id": "t1-excerpt-25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+          "sourceType": "literature",
+          "role": "background_suggestion",
+          "originalText": "The \"Report\" section included data on lesion site, type,\nsize,",
+          "originalFragments": [
+            {
+              "block_id": "fc4eb9d0723cbcb3b289-p0003-l000075",
+              "text_version": "s3v3-6e1961cd5ca78500bff2c384428b425d",
+              "start": 0,
+              "end": 56,
+              "exact_quote": "The \"Report\" section included data on lesion site, type,",
+              "occurrence": 0,
+              "physical_page": 3,
+              "bbox": [
+                317.49169021500006,
+                371.723905274,
+                544.4506902149991,
+                381.4888906112434
+              ],
+              "location_precision": "whole_textline_not_exact_glyph"
+            },
+            {
+              "block_id": "fc4eb9d0723cbcb3b289-p0003-l000076",
+              "text_version": "s3v3-6e1961cd5ca78500bff2c384428b425d",
+              "start": 0,
+              "end": 5,
+              "exact_quote": "size,",
+              "occurrence": 0,
+              "physical_page": 3,
+              "bbox": [
+                306.1516902150001,
+                384.223905274,
+                544.2716902150001,
+                393.9888906112434
+              ],
+              "location_precision": "whole_textline_not_exact_glyph"
+            }
+          ],
+          "sourceRef": {
+            "documentId": "MED03",
+            "fileSha256": "36038f5e0ad453343334326a3ba03e6c94e3687ca88574640d54be7056ffa760",
+            "sourceIrSha256": "4e6546c908351dc68b765dc93296586ee36881863a7e0177209d86aa1d351df3",
+            "textVersion": "s3v3-6e1961cd5ca78500bff2c384428b425d",
+            "physicalPage": 3,
+            "physicalPageCount": 9,
+            "excerptSha256": "25fbfe3868fe7a135698b74f8df7d1a161f13eebfe20e709461f4c399781198c",
+            "sourceGlyphStatus": "checked_no_detected_gaps",
+            "uri": "https://link.springer.com/article/10.1007/s11547-021-01418-9",
+            "title": "Structured reporting of computed tomography in the staging of colon cancer: a Delphi consensus proposal",
+            "citation": {
+              "uri": "https://link.springer.com/article/10.1007/s11547-021-01418-9",
+              "doi": "10.1007/s11547-021-01418-9",
+              "credit": "Granata V, Faggioni L, Fusco R, et al. La radiologia medica 127, 21–29 (2022).",
+              "license": "CC BY 4.0",
+              "license_url": "https://creativecommons.org/licenses/by/4.0/"
+            },
+            "locator": "MED03 PDF p. 3"
+          },
+          "tags": [
+            "大小"
+          ],
+          "approval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "figures": {
+            "status": "not_checked",
+            "declaredStatus": "not_checked",
+            "paired": [],
+            "proposedFigureIds": []
+          },
+          "provenance": {
+            "origin": "t1_source_excerpt",
+            "coverageStatus": "specified_fragments",
+            "fullRecallClaimed": false,
+            "displayJoiner": "\n",
+            "localT1SourceChecked": true,
+            "modelExtractionPerformed": false
+          }
+        }
+      },
+      "open": {
+        "bound_review_sha256": "78e217ab6350cc8b1abfcac118c0f27b827a0871e6b4d3f77e27e6d70a6a81f0",
+        "status": "pending_review",
+        "reasons": [
+          "unannotated_neighboring_structures_unverified"
+        ]
+      },
+      "lesion_only": {
+        "bound_probe_sha256": "43f4be0bec17bad9248eb45a525d00564d624630f15efb6f3fba57284dfd7b61",
+        "status": "no_feasible_candidate_within_budget",
+        "reasons": [
+          "unchanged_proposals_only"
+        ]
+      }
+    }
+  }
+}

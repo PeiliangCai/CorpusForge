@@ -1,0 +1,11 @@
+{
+  "schema_version": "t3-msd-colon-locator-replay-1",
+  "environment": "Python 3.12 with NumPy/SciPy runtime only",
+  "verified_source": "verified cached held-out NIfTI CT; no labels are given to the predictor",
+  "ct_manifest_sha256": "ddfccf8a7b5577d67d16fae5462259c39e2b1d897059a40f05c11edc32f0e857",
+  "recreated_ct_manifest_byte_identically": true,
+  "per_slice_inference_rows_identical": 255,
+  "prediction_artifacts_byte_identical": 255,
+  "original_freeze_completed_at_utc": "2026-11-24T03:17:46.927217+00:00",
+  "replay_freeze_completed_at_utc": "2026-11-24T03:20:08.307545+00:00"
+}

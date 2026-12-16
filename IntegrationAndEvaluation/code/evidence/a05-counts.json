@@ -1,0 +1,142 @@
+{
+  "schema_version": "t5-a05-counts-1",
+  "scope": "engineering_fixture_with_actual_local_t3_generation_and_t4_screening",
+  "engineering_only": true,
+  "clinical_review": null,
+  "replay": {
+    "workdir": "DatasetCurationPipeline/code",
+    "requirements": "DatasetCurationPipeline/code/requirements.txt",
+    "environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "command": "python3 - \"$replay_dir\" <<'PYTHON'\nimport json\nfrom pathlib import Path\nimport sys\nfrom examples.fixed_count import run_fixed_count\nfrom examples.run_acceptance import _t3, _t4\nprint(json.dumps(run_fixed_count(Path(sys.argv[1]), t3=_t3, t4=_t4), ensure_ascii=False, indent=2))\nPYTHON",
+    "readback_commands": [
+      "python3 -m dataset_curation read-delivery --bundle \"$replay_dir/initial/delivery.zip\" --out \"$replay_dir/initial-readback.json\"",
+      "python3 -m dataset_curation read-delivery --bundle \"$replay_dir/supplement/delivery.zip\" --out \"$replay_dir/supplement-readback.json\""
+    ],
+    "upstream_runner": [
+      {
+        "path": "DatasetCurationPipeline/code/examples/fixed_count.py",
+        "sha256": "6e4c6410a2950748d9dc6d8644f5e2557e8b54e15b7765039e59e998573aa6d3"
+      },
+      {
+        "path": "DatasetCurationPipeline/code/examples/run_acceptance.py",
+        "sha256": "0850926d40f5dbaa8b432319cbb54502150b94de6ed768a5c46c141fa537dbde"
+      }
+    ],
+    "runtime": {
+      "python": "3.12.3",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pillow": "13.0.0"
+    }
+  },
+  "source": {
+    "t3_engineering_template": "RegionAugmentationEngine/code/evidence/engineering-2026-11-24/inputs",
+    "generated_synthetic_slices": 130,
+    "materials_digest": "7c94ef9e4b777325f05b6f73df96bba87e0ed6d60d16ae274814cc87fff25fd5",
+    "archived_rule_source_sha256": "81870ea2bbee5f28730543510740b260165e949494e59c97b24a221fb494932e",
+    "binding": {
+      "config_digest": "7c47c9ada5d53f2b5ab264d2c1069bf0275478564cdf38fac9585cef1db782db",
+      "config_id": "t4-a05-fixed-count",
+      "config_revision": 1,
+      "evidence_version": "58dc1196f183ccd28f9453fa5d5b0bbba55313cf2da1e77ff9a8b2f77f92dbb7",
+      "model_version": "t3-example-rules-1",
+      "rules_version": "c778a3f0daf30ac1a092bcf143ad768f19c8f66e1d088f2be85bdfec6823f87e",
+      "task_id": "t4-a05-fixed-count"
+    }
+  },
+  "batch_id": "t4-a05-fixed-count",
+  "target_pair_count": 100,
+  "candidate_limit": 130,
+  "rounds": [
+    {
+      "round_id": "initial",
+      "requested_candidate_count": 100,
+      "allocated_candidate_count": 100,
+      "generated_candidate_count": 100,
+      "unchanged_candidate_count": 20,
+      "t4_screening": {
+        "passed": 80,
+        "excluded": 20
+      },
+      "excluded_unchanged_image": 20,
+      "selected_pair_count": 80,
+      "cumulative_selected_pair_count": 80,
+      "missing_pair_count": 20,
+      "remaining_candidate_limit": 30,
+      "t3_manifest_sha256": "6ab326b86222941bc8abac7fb200e1dab40af4459c371c65fcd5e6010b8d6d95",
+      "t4_delivery_zip": {
+        "path_from_replay_root": "initial/delivery.zip",
+        "sha256": "fd4a8a4c0f86b590eda277f06e8294c11c57ae6385b74cc23cf40004c7fb9a55",
+        "verified_members": 251,
+        "pair_count": 80,
+        "reviews_sha256": "3dc3f1d203936122c49d7d6c498ff198d4d9ab7625b60ba82b6dfa163768d865"
+      }
+    },
+    {
+      "round_id": "supplement",
+      "requested_candidate_count": 30,
+      "allocated_candidate_count": 30,
+      "generated_candidate_count": 30,
+      "unchanged_candidate_count": 12,
+      "t4_screening": {
+        "passed": 18,
+        "excluded": 12
+      },
+      "excluded_unchanged_image": 12,
+      "selected_pair_count": 18,
+      "cumulative_selected_pair_count": 98,
+      "missing_pair_count": 2,
+      "remaining_candidate_limit": 0,
+      "t3_manifest_sha256": "9f287e0089f14a88692f77e3d6e8d85dbf048a240ca93c019faf2a5b2897d580",
+      "t4_delivery_zip": {
+        "path_from_replay_root": "supplement/delivery.zip",
+        "sha256": "4c35aaa2b4fe8dd4304f2eb637ac2c02c029baab3a93711f0f8f35495509fc21",
+        "verified_members": 306,
+        "pair_count": 98,
+        "reviews_sha256": "c9f5627fc57c139146e64d4293fef129b5edb15c67ab407abda8cf5bd8da4dbc"
+      }
+    }
+  ],
+  "t4_feedback": {
+    "producer": "T4",
+    "simulated_t4": true,
+    "zip_review_record": "reviews.json",
+    "initial_supplement_requested_candidate_count": 30,
+    "initial_missing_pair_count": 20,
+    "supplement_source_cohort": "predefined_synthetic_inputs",
+    "supplement_generation_entrypoint": "region_augmentation batch",
+    "terminal_supplement_requested": false
+  },
+  "trace": {
+    "t4_reviews_joined_to_t3_manifests_and_sqlite": 130,
+    "reviewed_source_npz_digests_and_same_lesion_checks": 130,
+    "pair_index_source_and_candidate_annotation_refs_verified": 98,
+    "t3_sqlite_candidates": 130,
+    "t3_sqlite_unique_selected_pairs": 98,
+    "t3_status_sha256": "34dde9e09d4c7d224047a34615ae9a668145900908f3c6c3bf8204ca3ac2b615",
+    "t3_sqlite_sha256": "bcf2aa7867b1dc7c2fce2025cfb862e6aaa7fb7f1fbf1ca479eed3649225a111",
+    "tendencies": [
+      {
+        "tendency_id": "count-initial-size",
+        "candidate_count": 100,
+        "selected_pair_count": 80
+      },
+      {
+        "tendency_id": "count-supplement-size",
+        "candidate_count": 30,
+        "selected_pair_count": 18
+      }
+    ]
+  },
+  "final": {
+    "generated_candidate_count": 130,
+    "selected_count": 98,
+    "missing_count": 2,
+    "remaining_candidate_limit": 0,
+    "stop_reason": "candidate_limit_reached"
+  }
+}

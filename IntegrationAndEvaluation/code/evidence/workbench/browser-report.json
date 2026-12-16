@@ -1,0 +1,56 @@
+{
+  "chromium": "149.0.7827.0",
+  "playwright": "1.65.1",
+  "checks": {
+    "desktop": {
+      "viewport": 1440,
+      "document": 1440,
+      "content": 1194,
+      "main": 1194
+    },
+    "publicDelivery": {
+      "taskId": "7a091bee-0435-4d62-ac3b-49b8dbaabb0b",
+      "runId": "bc261831-1f10-4d07-a451-27c6f55f7db1",
+      "confirmedRevision": 4,
+      "generated": 3,
+      "qualified": 2,
+      "rounds": 3,
+      "zipBytes": 1497915,
+      "zipSha256": "714abae06e014c09ee6970941f8080f5f15cc6748b79f7399f89166bab6654e7",
+      "browserReadbackAfterBackAndReload": true,
+      "reopenedThroughTaskHistory": true
+    },
+    "ordinaryDraft": {
+      "uploadedPdf": true,
+      "configuredT1ExtractionAvailable": false,
+      "manualExcerpt": true,
+      "manualSource": true,
+      "boundRegisteredMaterial": true,
+      "unconfirmedGenerationDisabled": true,
+      "retainedPackageImported": true
+    },
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "content": 390,
+      "main": 390
+    },
+    "sameOriginOnly": true,
+    "retainedWorkbench": {
+      "verified": true,
+      "readOnlyVisit": true,
+      "qualified": 2
+    }
+  },
+  "publicSteps": [
+    "新建任务 → 创建任务",
+    "选择资料库中的 MED03 → 选用此研究病例 → 绑定论文原句 → 去配置需求",
+    "载入公开案例草稿 → 接受增广方式建议值 → 保存草稿 → 勾选确认项 → 确认此版本",
+    "开始建模 → 去运行增广 → 启动 T3–T5",
+    "验收与交付 → 查看图文与核验 → 下载交付 ZIP、下载验收报告 JSON"
+  ],
+  "screenshots": [
+    "desktop-delivery.png",
+    "mobile-delivery.png"
+  ]
+}

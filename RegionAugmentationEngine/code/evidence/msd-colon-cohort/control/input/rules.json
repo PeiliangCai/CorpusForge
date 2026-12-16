@@ -1,0 +1,20 @@
+{
+  "schema_version": "t3-example-rules-1",
+  "task_id": "msd-colon-207-no-annotation-single-slice",
+  "target_count": 1,
+  "candidate_limit": 9,
+  "tendencies": [
+    {
+      "id": "example-size",
+      "original_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+      "source": {
+        "kind": "engineering_example",
+        "reference": "T3 多病例工程对照以同层目标分量原样长径加 0.5–2.0 mm 固定闭区间"
+      },
+      "interval_mm": [
+        57.260432402327375,
+        58.760432402327375
+      ]
+    }
+  ]
+}

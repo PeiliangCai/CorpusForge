@@ -1,0 +1,1316 @@
+{
+  "schema_version": "t2-handoff-1",
+  "purpose": "preflight",
+  "mode": "fixture",
+  "engineering_only": true,
+  "run": {
+    "id": "2428d707-3fd2-4eb1-8cc6-42c2c3e810a9",
+    "purpose": "preflight",
+    "finished_at": "2026-11-24T02:33:18.884Z"
+  },
+  "binding": {
+    "task_id": "861ae753-4981-4e80-b278-5737efd27c53",
+    "config_id": "7f6024f3-a314-4d45-9783-d8862f008bc7",
+    "config_revision": 7,
+    "config_digest": "edf9caa09a72da3521bb477568e901045213bac777ab5c46ee14f9206fef5641",
+    "run_id": "2428d707-3fd2-4eb1-8cc6-42c2c3e810a9",
+    "evidence_version": "75ad42dc644589db394626d4e8858f5f1b8fe7bea0b03da51099e00677b3e8df",
+    "model_version": "b60fc773acc6618e95d6decfd2ca5edefd1fad9458f16f9dcd6dd7777883eefc",
+    "rules_version": "8fba7c3bb283b2abdbbfbba1e42fa5d26a3fe484ab9e4b48a6c15ce0f8a537ba"
+  },
+  "snapshot": {
+    "schema_version": "t2-confirmed-config-1",
+    "task_id": "861ae753-4981-4e80-b278-5737efd27c53",
+    "task_type": "A02 两版定量与分布",
+    "input_references": {
+      "reading_input": "合成轴位 CT 单切片与标注",
+      "reading_output": "合成图文对",
+      "reference_images": [
+        {
+          "id": "A02-1",
+          "imageRef": "fixture://a02/slice/1",
+          "annotationRef": "fixture://a02/mask/1",
+          "lesionRef": "A02-L1",
+          "modality": "CT",
+          "cancerType": "合成结节",
+          "scope": "单张轴位切片",
+          "pixelSpacingMm": [
+            0.7,
+            0.7
+          ],
+          "applicableTendencyIds": [
+            "tendency-70643ed3d83a39051b9d706a9ff873278f83dca58a42d734c072bbbe791d8904"
+          ]
+        }
+      ]
+    },
+    "config_id": "7f6024f3-a314-4d45-9783-d8862f008bc7",
+    "config_revision": 7,
+    "confirmed_values": {
+      "requestText": "候选同一病灶最大轴位长径为 10 至 14 毫米。目标交付 8 组图文对。累计候选上限 18。符合该完整倾向的入选图文对占比至少为 60%。",
+      "readingInput": "合成轴位 CT 单切片与标注",
+      "readingOutput": "合成图文对",
+      "trainingModel": "工程对照模型",
+      "targetCount": 8,
+      "candidateLimit": 18,
+      "augmentationMode": "preserve_finding",
+      "distribution": null,
+      "references": [
+        {
+          "id": "A02-1",
+          "imageRef": "fixture://a02/slice/1",
+          "annotationRef": "fixture://a02/mask/1",
+          "lesionRef": "A02-L1",
+          "modality": "CT",
+          "cancerType": "合成结节",
+          "scope": "单张轴位切片",
+          "pixelSpacingMm": [
+            0.7,
+            0.7
+          ],
+          "applicableTendencyIds": [
+            "tendency-70643ed3d83a39051b9d706a9ff873278f83dca58a42d734c072bbbe791d8904"
+          ]
+        }
+      ],
+      "requirements": [
+        {
+          "kind": "measurement_range",
+          "label": "候选同一病灶的最大轴位长径",
+          "tendencyId": "tendency-70643ed3d83a39051b9d706a9ff873278f83dca58a42d734c072bbbe791d8904",
+          "metric": "max_axial_diameter",
+          "lower": 10,
+          "upper": 14,
+          "unit": "mm",
+          "id": "proposed-measurement_range-a9e57a68875a4428",
+          "requestQuote": "候选同一病灶最大轴位长径为 10 至 14 毫米"
+        },
+        {
+          "kind": "batch_share",
+          "label": "符合完整倾向的入选图文对占比",
+          "tendencyId": "tendency-70643ed3d83a39051b9d706a9ff873278f83dca58a42d734c072bbbe791d8904",
+          "targetShare": 0.6,
+          "comparator": "ge",
+          "id": "proposed-batch_share-69a1e5fd6d964a96",
+          "requestQuote": "符合该完整倾向的入选图文对占比至少为 60%"
+        }
+      ],
+      "tendencyDecisions": [
+        {
+          "tendencyId": "tendency-70643ed3d83a39051b9d706a9ff873278f83dca58a42d734c072bbbe791d8904",
+          "selected": true,
+          "applyRewrite": false,
+          "text": "同一病灶呈椭圆形，边界清楚，最大轴位长径以毫米为单位测量。"
+        }
+      ],
+      "defaults": [
+        {
+          "id": "augmentation-mode",
+          "label": "增广方式",
+          "field": "augmentationMode",
+          "value": "preserve_finding",
+          "status": "accepted",
+          "confirmedValue": "preserve_finding"
+        }
+      ],
+      "defaultValues": {},
+      "feedbackResolutions": []
+    },
+    "mode": "fixture",
+    "tendencies": [
+      {
+        "id": "tendency-70643ed3d83a39051b9d706a9ff873278f83dca58a42d734c072bbbe791d8904",
+        "sourceType": "user",
+        "sourceRef": {
+          "locator": "A02 两版定量与分布记录",
+          "uri": "fixture://a02/user/1"
+        },
+        "originalText": "同一病灶呈椭圆形，边界清楚，最大轴位长径以毫米为单位测量。",
+        "context": {
+          "status": "provided",
+          "fragments": [],
+          "text": "A02 工程单切片合成描写",
+          "diseaseOrLesion": {
+            "value": "合成结节",
+            "status": "provided",
+            "evidence": []
+          },
+          "modality": {
+            "value": "CT",
+            "status": "provided",
+            "evidence": []
+          },
+          "sequenceOrPhase": {
+            "value": "单张轴位切片",
+            "status": "provided",
+            "evidence": []
+          },
+          "applicability": {
+            "status": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "assertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          }
+        },
+        "tags": [
+          "形态",
+          "大小",
+          "边界"
+        ],
+        "role": "primary_candidate",
+        "provenance": {
+          "origin": "manual_entry",
+          "fixture": true,
+          "controlledFixture": false,
+          "engineeringOnly": true,
+          "coverageStatus": null
+        },
+        "approval": {
+          "medicalQualityApproved": false,
+          "text": "unconfirmed",
+          "image": "unconfirmed",
+          "historicalReviews": []
+        },
+        "figures": {
+          "status": "not_checked",
+          "declaredStatus": "not_checked",
+          "paired": [],
+          "proposedFigureIds": []
+        },
+        "locationSuggestion": null
+      }
+    ],
+    "unselected_tendencies": [],
+    "background": [],
+    "imports": [],
+    "feedback_refs": [],
+    "feedback_reports": [],
+    "confirmation_event_refs": [
+      "67163020-dc8f-42a1-8065-bab424cebcf0"
+    ],
+    "config_digest": "edf9caa09a72da3521bb477568e901045213bac777ab5c46ee14f9206fef5641"
+  },
+  "confirmation": {
+    "id": "67163020-dc8f-42a1-8065-bab424cebcf0",
+    "type": "fixture_preflight_confirmed",
+    "task_id": "861ae753-4981-4e80-b278-5737efd27c53",
+    "config_id": "7f6024f3-a314-4d45-9783-d8862f008bc7",
+    "config_revision": 7,
+    "config_digest": "edf9caa09a72da3521bb477568e901045213bac777ab5c46ee14f9206fef5641",
+    "mode": "fixture",
+    "actor": "A02 工程复验操作者",
+    "actor_source": "operator_supplied",
+    "confirmed_at": "2026-11-24T02:33:18.854Z"
+  },
+  "artifacts": {
+    "model": {
+      "schemaVersion": "t2-dynamic-model-1",
+      "binding": {
+        "taskId": "861ae753-4981-4e80-b278-5737efd27c53",
+        "configId": "7f6024f3-a314-4d45-9783-d8862f008bc7",
+        "revision": 7,
+        "digest": "edf9caa09a72da3521bb477568e901045213bac777ab5c46ee14f9206fef5641"
+      },
+      "task": {
+        "type": "A02 两版定量与分布",
+        "readingInput": "合成轴位 CT 单切片与标注",
+        "readingOutput": "合成图文对",
+        "trainingModel": "工程对照模型"
+      },
+      "augmentation": {
+        "mode": "preserve_finding",
+        "scope": "annotated_single_axial_slice",
+        "baseline": "recognizable_variant_of_an_existing_finding"
+      },
+      "objectives": {
+        "candidate": {
+          "goal": "generate_an_image_variant_satisfying_confirmed_requirements",
+          "rules": [
+            "measurement_range-5e0dce3eccfee0829900",
+            "preserve_finding-6803bd14bffc6a320294"
+          ]
+        },
+        "delivery": {
+          "goal": "minimize_missing_qualified_image_text_pairs",
+          "target": 8,
+          "maximumCumulativeCandidates": 18,
+          "ruleId": "task-counts"
+        }
+      },
+      "decisionVariables": [
+        {
+          "symbolId": "localDeformation",
+          "kind": "T3_local_spatial_deformation",
+          "domain": "real",
+          "coordinateCountSymbolId": "deformationCoordinateCount",
+          "lowerSymbolId": "deformationLower",
+          "upperSymbolId": "deformationUpper",
+          "boundsSource": "T3_method_and_source_lesion",
+          "boundsStatus": "awaiting_T3_capability",
+          "appliedTo": "one_annotated_source_lesion_and_its_local_region",
+          "outputs": [
+            "candidate_slice",
+            "updated_corresponding_lesion_annotation"
+          ]
+        }
+      ],
+      "externalObservations": [
+        {
+          "ruleId": "measurement_range-5e0dce3eccfee0829900",
+          "tendencyId": "tendency-70643ed3d83a39051b9d706a9ff873278f83dca58a42d734c072bbbe791d8904",
+          "tendencyVersion": "6ddd6efc39e670c034208cfee8cf34d12bc3751e41e2daed7a48df2ccd0b7e94",
+          "type": "external_candidate_measurement",
+          "scope": "single_axial_slice",
+          "unit": "mm",
+          "method": "以候选侧同一病灶更新后的标注外轮廓为准，按候选切片二维物理像素间距转换轮廓点坐标，实测两点间最大欧氏距离。",
+          "requiredInputs": [
+            "sourceLesionAnnotation",
+            "candidateLesionAnnotation",
+            "lesionCorrespondence",
+            "candidateAxialSlice",
+            "candidatePixelSpacingMm"
+          ],
+          "sourceImageUse": "verify_source_lesion_and_augmentation_eligibility",
+          "sourceMustMeetTargetRange": false,
+          "missingObservationOutcome": "needs_review",
+          "symbolId": "observedAxialDiameter",
+          "indices": [
+            1
+          ]
+        }
+      ],
+      "tendencies": [
+        {
+          "tendencyId": "tendency-70643ed3d83a39051b9d706a9ff873278f83dca58a42d734c072bbbe791d8904",
+          "tendencyVersion": "6ddd6efc39e670c034208cfee8cf34d12bc3751e41e2daed7a48df2ccd0b7e94",
+          "sourceType": "user",
+          "sourceRef": {
+            "locator": "A02 两版定量与分布记录",
+            "uri": "fixture://a02/user/1"
+          },
+          "originalText": "同一病灶呈椭圆形，边界清楚，最大轴位长径以毫米为单位测量。",
+          "adoptedText": "同一病灶呈椭圆形，边界清楚，最大轴位长径以毫米为单位测量。",
+          "rewriteApplied": false,
+          "tags": [
+            "形态",
+            "大小",
+            "边界"
+          ],
+          "status": "rules_available",
+          "capabilityStatus": "pending",
+          "materialStatus": "awaiting_T3_check",
+          "referenceChecks": [
+            {
+              "id": "A02-1",
+              "status": "unverified",
+              "pending": [],
+              "unsupported": []
+            }
+          ],
+          "ruleIds": [
+            "measurement_range-5e0dce3eccfee0829900",
+            "batch_share-d94c5d79049e328049a6",
+            "preserve_finding-6803bd14bffc6a320294"
+          ],
+          "diagnosticCodes": []
+        }
+      ],
+      "algebraicModel": {
+        "schemaVersion": "0.6",
+        "mode": "template",
+        "title": "读片图文对的局部增广与跨轮入选",
+        "description": "已确认数值、外部候选观测量和跨轮计数的代数模型。T3 提供各局部变形参数的许可范围，T4 独立复测。",
+        "sets": [
+          {
+            "id": "deformationCoordinates",
+            "latex": "J",
+            "lower": "one",
+            "upper": "deformationCoordinateCountRef"
+          },
+          {
+            "id": "diameterRules",
+            "latex": "I",
+            "lower": "one",
+            "upper": "diameterRuleCount"
+          },
+          {
+            "id": "batchShareRules",
+            "latex": "K",
+            "lower": "one",
+            "upper": "shareRuleCount"
+          }
+        ],
+        "parameters": [
+          {
+            "id": "deformationCoordinateCount",
+            "latex": "m",
+            "indices": [],
+            "unit": "1"
+          },
+          {
+            "id": "deformationLower",
+            "latex": "\\ell",
+            "indices": [
+              {
+                "name": "j",
+                "setId": "deformationCoordinates"
+              }
+            ]
+          },
+          {
+            "id": "deformationUpper",
+            "latex": "u",
+            "indices": [
+              {
+                "name": "j",
+                "setId": "deformationCoordinates"
+              }
+            ]
+          },
+          {
+            "id": "targetPairs",
+            "latex": "T",
+            "indices": [],
+            "unit": "1"
+          },
+          {
+            "id": "candidateCap",
+            "latex": "C",
+            "indices": [],
+            "unit": "1"
+          },
+          {
+            "id": "generatedBeforeRound",
+            "latex": "G",
+            "indices": [],
+            "unit": "1"
+          },
+          {
+            "id": "generatedThisRound",
+            "latex": "g",
+            "indices": [],
+            "unit": "1"
+          },
+          {
+            "id": "selectedBeforeRound",
+            "latex": "S",
+            "indices": [],
+            "unit": "1"
+          },
+          {
+            "id": "selectedThisRound",
+            "latex": "s",
+            "indices": [],
+            "unit": "1"
+          },
+          {
+            "id": "observedAxialDiameter",
+            "latex": "d",
+            "indices": [
+              {
+                "name": "i",
+                "setId": "diameterRules"
+              }
+            ],
+            "unit": "mm"
+          },
+          {
+            "id": "diameterLower",
+            "latex": "a",
+            "indices": [
+              {
+                "name": "i",
+                "setId": "diameterRules"
+              }
+            ],
+            "unit": "mm"
+          },
+          {
+            "id": "diameterUpper",
+            "latex": "b",
+            "indices": [
+              {
+                "name": "i",
+                "setId": "diameterRules"
+              }
+            ],
+            "unit": "mm"
+          },
+          {
+            "id": "selectedMatchingTendency",
+            "latex": "M",
+            "indices": [
+              {
+                "name": "k",
+                "setId": "batchShareRules"
+              }
+            ],
+            "unit": "1"
+          },
+          {
+            "id": "targetShare",
+            "latex": "p",
+            "indices": [
+              {
+                "name": "k",
+                "setId": "batchShareRules"
+              }
+            ],
+            "unit": "1"
+          }
+        ],
+        "variables": [
+          {
+            "id": "localDeformation",
+            "latex": "\\theta",
+            "displayName": "T3 局部空间变形参数",
+            "indices": [
+              {
+                "name": "j",
+                "setId": "deformationCoordinates"
+              }
+            ],
+            "domain": "real",
+            "lower": "deformationLowerRef",
+            "upper": "deformationUpperRef",
+            "semanticTags": [
+              "local_deformation",
+              "T3_method_defined_bounds"
+            ],
+            "domainRationale": {
+              "kind": "divisible_quantity",
+              "evidence": "连续的局部空间变形量；各分量的范围和单位由 T3 所选方法及素材许可域给出。"
+            }
+          }
+        ],
+        "expressions": [
+          {
+            "id": "zero",
+            "kind": "number",
+            "value": "0"
+          },
+          {
+            "id": "one",
+            "kind": "number",
+            "value": "1"
+          },
+          {
+            "id": "deformationCoordinate",
+            "kind": "index",
+            "name": "j"
+          },
+          {
+            "id": "deformationCoordinateCountRef",
+            "kind": "symbol",
+            "symbolId": "deformationCoordinateCount",
+            "indices": []
+          },
+          {
+            "id": "deformationLowerRef",
+            "kind": "symbol",
+            "symbolId": "deformationLower",
+            "indices": [
+              "deformationCoordinate"
+            ]
+          },
+          {
+            "id": "deformationUpperRef",
+            "kind": "symbol",
+            "symbolId": "deformationUpper",
+            "indices": [
+              "deformationCoordinate"
+            ]
+          },
+          {
+            "id": "targetPairsValue",
+            "kind": "number",
+            "value": "8"
+          },
+          {
+            "id": "targetPairsRef",
+            "kind": "symbol",
+            "symbolId": "targetPairs",
+            "indices": []
+          },
+          {
+            "id": "candidateCapValue",
+            "kind": "number",
+            "value": "18"
+          },
+          {
+            "id": "candidateCapRef",
+            "kind": "symbol",
+            "symbolId": "candidateCap",
+            "indices": []
+          },
+          {
+            "id": "generatedBeforeRoundRef",
+            "kind": "symbol",
+            "symbolId": "generatedBeforeRound",
+            "indices": []
+          },
+          {
+            "id": "generatedThisRoundRef",
+            "kind": "symbol",
+            "symbolId": "generatedThisRound",
+            "indices": []
+          },
+          {
+            "id": "selectedBeforeRoundRef",
+            "kind": "symbol",
+            "symbolId": "selectedBeforeRound",
+            "indices": []
+          },
+          {
+            "id": "selectedThisRoundRef",
+            "kind": "symbol",
+            "symbolId": "selectedThisRound",
+            "indices": []
+          },
+          {
+            "id": "generatedTotal",
+            "kind": "add",
+            "left": "generatedBeforeRoundRef",
+            "right": "generatedThisRoundRef"
+          },
+          {
+            "id": "selectedTotal",
+            "kind": "add",
+            "left": "selectedBeforeRoundRef",
+            "right": "selectedThisRoundRef"
+          },
+          {
+            "id": "deliveryGapRaw",
+            "kind": "subtract",
+            "left": "targetPairsRef",
+            "right": "selectedTotal"
+          },
+          {
+            "id": "deliveryGapMagnitude",
+            "kind": "function",
+            "function": "abs",
+            "operand": "deliveryGapRaw"
+          },
+          {
+            "id": "positiveDeliveryGapTwice",
+            "kind": "add",
+            "left": "deliveryGapRaw",
+            "right": "deliveryGapMagnitude"
+          },
+          {
+            "id": "two",
+            "kind": "number",
+            "value": "2"
+          },
+          {
+            "id": "deliveryShortfall",
+            "kind": "divide",
+            "left": "positiveDeliveryGapTwice",
+            "right": "two"
+          },
+          {
+            "id": "diameterRuleCount",
+            "kind": "number",
+            "value": "1"
+          },
+          {
+            "id": "diameterRule1",
+            "kind": "number",
+            "value": "1"
+          },
+          {
+            "id": "observedDiameter1",
+            "kind": "symbol",
+            "symbolId": "observedAxialDiameter",
+            "indices": [
+              "diameterRule1"
+            ]
+          },
+          {
+            "id": "lowerDiameter1",
+            "kind": "symbol",
+            "symbolId": "diameterLower",
+            "indices": [
+              "diameterRule1"
+            ]
+          },
+          {
+            "id": "upperDiameter1",
+            "kind": "symbol",
+            "symbolId": "diameterUpper",
+            "indices": [
+              "diameterRule1"
+            ]
+          },
+          {
+            "id": "diameterLower1Value",
+            "kind": "number",
+            "value": "10"
+          },
+          {
+            "id": "diameterUpper1Value",
+            "kind": "number",
+            "value": "14"
+          },
+          {
+            "id": "shareRuleCount",
+            "kind": "number",
+            "value": "1"
+          },
+          {
+            "id": "shareRule1",
+            "kind": "number",
+            "value": "1"
+          },
+          {
+            "id": "selectedMatching1",
+            "kind": "symbol",
+            "symbolId": "selectedMatchingTendency",
+            "indices": [
+              "shareRule1"
+            ]
+          },
+          {
+            "id": "confirmedShare1",
+            "kind": "symbol",
+            "symbolId": "targetShare",
+            "indices": [
+              "shareRule1"
+            ]
+          },
+          {
+            "id": "targetShare1Value",
+            "kind": "number",
+            "value": "0.6"
+          },
+          {
+            "id": "targetMatches1",
+            "kind": "multiply",
+            "left": "confirmedShare1",
+            "right": "selectedTotal"
+          }
+        ],
+        "predicates": [
+          {
+            "id": "hasSelectedPairs",
+            "kind": "comparison",
+            "left": "selectedTotal",
+            "relation": "gt",
+            "right": "zero"
+          }
+        ],
+        "constraints": [
+          {
+            "id": "generatedBeforeNonnegative",
+            "left": "generatedBeforeRoundRef",
+            "relation": "ge",
+            "right": "zero",
+            "forEach": []
+          },
+          {
+            "id": "generatedThisRoundNonnegative",
+            "left": "generatedThisRoundRef",
+            "relation": "ge",
+            "right": "zero",
+            "forEach": []
+          },
+          {
+            "id": "selectedBeforeNonnegative",
+            "left": "selectedBeforeRoundRef",
+            "relation": "ge",
+            "right": "zero",
+            "forEach": []
+          },
+          {
+            "id": "selectedThisRoundNonnegative",
+            "left": "selectedThisRoundRef",
+            "relation": "ge",
+            "right": "zero",
+            "forEach": []
+          },
+          {
+            "id": "cumulativeCandidateCap",
+            "left": "generatedTotal",
+            "relation": "le",
+            "right": "candidateCapRef",
+            "forEach": []
+          },
+          {
+            "id": "previousSelectionLimitedByCandidates",
+            "left": "selectedBeforeRoundRef",
+            "relation": "le",
+            "right": "generatedBeforeRoundRef",
+            "forEach": []
+          },
+          {
+            "id": "roundSelectionLimitedByCandidates",
+            "left": "selectedThisRoundRef",
+            "relation": "le",
+            "right": "generatedThisRoundRef",
+            "forEach": []
+          },
+          {
+            "id": "diameterLowerBound1",
+            "left": "lowerDiameter1",
+            "relation": "le",
+            "right": "observedDiameter1",
+            "forEach": []
+          },
+          {
+            "id": "diameterUpperBound1",
+            "left": "observedDiameter1",
+            "relation": "le",
+            "right": "upperDiameter1",
+            "forEach": []
+          },
+          {
+            "id": "matchingNonnegative1",
+            "left": "selectedMatching1",
+            "relation": "ge",
+            "right": "zero",
+            "forEach": []
+          },
+          {
+            "id": "matchingWithinSelected1",
+            "left": "selectedMatching1",
+            "relation": "le",
+            "right": "selectedTotal",
+            "forEach": []
+          },
+          {
+            "id": "selectedShareBoundary1",
+            "left": "selectedMatching1",
+            "relation": "ge",
+            "right": "targetMatches1",
+            "forEach": [],
+            "where": "hasSelectedPairs"
+          }
+        ],
+        "data": [
+          {
+            "id": "targetPairsData",
+            "targetSymbolId": "targetPairs",
+            "targetIndices": [],
+            "forEach": [],
+            "value": "targetPairsValue"
+          },
+          {
+            "id": "candidateCapData",
+            "targetSymbolId": "candidateCap",
+            "targetIndices": [],
+            "forEach": [],
+            "value": "candidateCapValue"
+          },
+          {
+            "id": "diameterLower1Data",
+            "targetSymbolId": "diameterLower",
+            "targetIndices": [
+              "diameterRule1"
+            ],
+            "forEach": [],
+            "value": "diameterLower1Value"
+          },
+          {
+            "id": "diameterUpper1Data",
+            "targetSymbolId": "diameterUpper",
+            "targetIndices": [
+              "diameterRule1"
+            ],
+            "forEach": [],
+            "value": "diameterUpper1Value"
+          },
+          {
+            "id": "targetShare1Data",
+            "targetSymbolId": "targetShare",
+            "targetIndices": [
+              "shareRule1"
+            ],
+            "forEach": [],
+            "value": "targetShare1Value"
+          }
+        ],
+        "views": [],
+        "objective": {
+          "sense": "min",
+          "expression": "deliveryShortfall"
+        }
+      },
+      "algebraicProjection": {
+        "purpose": "typed_representation_and_formula_compilation",
+        "validation": "valid",
+        "upstream": {
+          "release": "v1.0.0-deploy-no-mcp",
+          "packageDate": "2026-09-29",
+          "modelingAgent": "@earendil-works/pi-modeling-agent@1.0.0",
+          "archive": "trueopt-v1.0.0-deploy-no-mcp-20260929-133402.zip",
+          "sha256": "1c841210041dd4e2d2c501d6032bb4b9515bddc590f207507260b266e18b9d12",
+          "typebox": "1.3.27"
+        },
+        "modelHash": "eeb0b15e59b3280c52d97c45261954dbb01283fad89f7f5c500dd7f34f181518",
+        "latex": "\\begin{align}\n\\min && & \\frac{T - (S + s) + \\left|T - (S + s)\\right|}{2} \\\\\n&& & \\theta_{j} \\in \\mathbb{R} && j=1,\\dots,m \\\\\n&& & \\ell_{j} \\le \\theta_{j} \\le u_{j} && j=1,\\dots,m \\\\\n&& & G \\ge 0 \\\\\n&& & g \\ge 0 \\\\\n&& & S \\ge 0 \\\\\n&& & s \\ge 0 \\\\\n&& & G + g \\le C \\\\\n&& & S \\le G \\\\\n&& & s \\le g \\\\\n&& & a_{1} \\le d_{1} \\\\\n&& & d_{1} \\le b_{1} \\\\\n&& & M_{1} \\ge 0 \\\\\n&& & M_{1} \\le S + s \\\\\n&& & M_{1} \\ge p_{1} \\cdot (S + s) && S + s > 0 \\\\\n\\end{align}\n\\begin{align}\n&& & T = 8 \\\\\n&& & C = 18 \\\\\n&& & a_{1} = 10 \\\\\n&& & b_{1} = 14 \\\\\n&& & p_{1} = 0.6 \\\\\n\\end{align}\n"
+      }
+    },
+    "modelValid": true,
+    "capabilityStatus": "pending",
+    "rules": [
+      {
+        "id": "task-counts",
+        "schemaVersion": "t2-verification-rule-1",
+        "kind": "task_counts",
+        "tendencyId": null,
+        "targetCount": 8,
+        "candidateLimit": 18,
+        "candidateCountBasis": "all_candidates_across_all_rounds_including_unchanged",
+        "selectionCountBasis": "unique_newly_selected_qualified_image_text_pairs_across_rounds",
+        "counterDomain": "nonnegative_safe_integer",
+        "unchangedImage": {
+          "candidates": 1,
+          "newSamples": 0
+        },
+        "stop": [
+          "target_reached",
+          "candidate_limit_reached",
+          "material_unavailable"
+        ],
+        "reportOnShortfall": [
+          "selectedCount",
+          "generatedCandidateCount",
+          "missingCount",
+          "reason"
+        ],
+        "algebraicConstraints": [
+          "cumulativeCandidateCap",
+          "previousSelectionLimitedByCandidates",
+          "roundSelectionLimitedByCandidates"
+        ],
+        "algebraicObjective": "deliveryShortfall"
+      },
+      {
+        "id": "measurement_range-5e0dce3eccfee0829900",
+        "schemaVersion": "t2-verification-rule-1",
+        "kind": "measurement_range",
+        "tendencyId": "tendency-70643ed3d83a39051b9d706a9ff873278f83dca58a42d734c072bbbe791d8904",
+        "tendencyVersion": "6ddd6efc39e670c034208cfee8cf34d12bc3751e41e2daed7a48df2ccd0b7e94",
+        "requirementId": "proposed-measurement_range-a9e57a68875a4428",
+        "confirmedRequirement": {
+          "kind": "measurement_range",
+          "label": "候选同一病灶的最大轴位长径",
+          "tendencyId": "tendency-70643ed3d83a39051b9d706a9ff873278f83dca58a42d734c072bbbe791d8904",
+          "metric": "max_axial_diameter",
+          "lower": 10,
+          "upper": 14,
+          "unit": "mm",
+          "id": "proposed-measurement_range-a9e57a68875a4428",
+          "requestQuote": "候选同一病灶最大轴位长径为 10 至 14 毫米"
+        },
+        "sourceType": "user",
+        "sourceRef": {
+          "locator": "A02 两版定量与分布记录",
+          "uri": "fixture://a02/user/1"
+        },
+        "originalText": "同一病灶呈椭圆形，边界清楚，最大轴位长径以毫米为单位测量。",
+        "adoptedText": "同一病灶呈椭圆形，边界清楚，最大轴位长径以毫米为单位测量。",
+        "valueAuthority": "confirmed_requirement",
+        "tags": [
+          "形态",
+          "大小",
+          "边界"
+        ],
+        "sourceContext": {
+          "status": "provided",
+          "fragments": [],
+          "text": "A02 工程单切片合成描写",
+          "diseaseOrLesion": {
+            "value": "合成结节",
+            "status": "provided",
+            "evidence": []
+          },
+          "modality": {
+            "value": "CT",
+            "status": "provided",
+            "evidence": []
+          },
+          "sequenceOrPhase": {
+            "value": "单张轴位切片",
+            "status": "provided",
+            "evidence": []
+          },
+          "applicability": {
+            "status": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "assertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          }
+        },
+        "sourceApproval": {
+          "medicalQualityApproved": false,
+          "text": "unconfirmed",
+          "image": "unconfirmed",
+          "historicalReviews": []
+        },
+        "rewriteApplied": false,
+        "originalAssertion": {
+          "value": "unknown",
+          "original_wording": "",
+          "evidence": []
+        },
+        "applicability": {
+          "sameLesion": true,
+          "sourceModality": "CT",
+          "sourceDiseaseOrLesion": "合成结节",
+          "sourceSequenceOrPhase": "单张轴位切片",
+          "sourceConditions": {
+            "status": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "referenceIds": [
+            "A02-1"
+          ]
+        },
+        "outcomes": [
+          "pass",
+          "fail",
+          "needs_review"
+        ],
+        "metric": "max_axial_diameter",
+        "interval": {
+          "lower": 10,
+          "upper": 14,
+          "unit": "mm",
+          "closed": true
+        },
+        "observation": {
+          "type": "external_candidate_measurement",
+          "scope": "single_axial_slice",
+          "unit": "mm",
+          "method": "以候选侧同一病灶更新后的标注外轮廓为准，按候选切片二维物理像素间距转换轮廓点坐标，实测两点间最大欧氏距离。",
+          "requiredInputs": [
+            "sourceLesionAnnotation",
+            "candidateLesionAnnotation",
+            "lesionCorrespondence",
+            "candidateAxialSlice",
+            "candidatePixelSpacingMm"
+          ],
+          "sourceImageUse": "verify_source_lesion_and_augmentation_eligibility",
+          "sourceMustMeetTargetRange": false,
+          "missingObservationOutcome": "needs_review",
+          "symbolId": "observedAxialDiameter",
+          "indices": [
+            1
+          ]
+        },
+        "algebraicConstraints": [
+          "diameterLowerBound1",
+          "diameterUpperBound1"
+        ]
+      },
+      {
+        "id": "batch_share-d94c5d79049e328049a6",
+        "schemaVersion": "t2-verification-rule-1",
+        "kind": "batch_share",
+        "tendencyId": "tendency-70643ed3d83a39051b9d706a9ff873278f83dca58a42d734c072bbbe791d8904",
+        "tendencyVersion": "6ddd6efc39e670c034208cfee8cf34d12bc3751e41e2daed7a48df2ccd0b7e94",
+        "requirementId": "proposed-batch_share-69a1e5fd6d964a96",
+        "confirmedRequirement": {
+          "kind": "batch_share",
+          "label": "符合完整倾向的入选图文对占比",
+          "tendencyId": "tendency-70643ed3d83a39051b9d706a9ff873278f83dca58a42d734c072bbbe791d8904",
+          "targetShare": 0.6,
+          "comparator": "ge",
+          "id": "proposed-batch_share-69a1e5fd6d964a96",
+          "requestQuote": "符合该完整倾向的入选图文对占比至少为 60%"
+        },
+        "sourceType": "user",
+        "sourceRef": {
+          "locator": "A02 两版定量与分布记录",
+          "uri": "fixture://a02/user/1"
+        },
+        "originalText": "同一病灶呈椭圆形，边界清楚，最大轴位长径以毫米为单位测量。",
+        "adoptedText": "同一病灶呈椭圆形，边界清楚，最大轴位长径以毫米为单位测量。",
+        "valueAuthority": "confirmed_requirement",
+        "tags": [
+          "形态",
+          "大小",
+          "边界"
+        ],
+        "sourceContext": {
+          "status": "provided",
+          "fragments": [],
+          "text": "A02 工程单切片合成描写",
+          "diseaseOrLesion": {
+            "value": "合成结节",
+            "status": "provided",
+            "evidence": []
+          },
+          "modality": {
+            "value": "CT",
+            "status": "provided",
+            "evidence": []
+          },
+          "sequenceOrPhase": {
+            "value": "单张轴位切片",
+            "status": "provided",
+            "evidence": []
+          },
+          "applicability": {
+            "status": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "assertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          }
+        },
+        "sourceApproval": {
+          "medicalQualityApproved": false,
+          "text": "unconfirmed",
+          "image": "unconfirmed",
+          "historicalReviews": []
+        },
+        "rewriteApplied": false,
+        "originalAssertion": {
+          "value": "unknown",
+          "original_wording": "",
+          "evidence": []
+        },
+        "applicability": {
+          "sameLesion": true,
+          "sourceModality": "CT",
+          "sourceDiseaseOrLesion": "合成结节",
+          "sourceSequenceOrPhase": "单张轴位切片",
+          "sourceConditions": {
+            "status": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "referenceIds": [
+            "A02-1"
+          ]
+        },
+        "outcomes": [
+          "pass",
+          "fail",
+          "needs_review"
+        ],
+        "targetShare": 0.6,
+        "comparator": "ge",
+        "tolerance": 0,
+        "unit": "fraction",
+        "numerator": "unique_selected_pairs_verified_to_match_this_complete_tendency",
+        "denominator": "all_unique_selected_pairs",
+        "emptySet": "undefined",
+        "unresolvedMembership": "needs_review",
+        "aggregateAcrossRounds": true,
+        "membershipRuleIds": [
+          "measurement_range-5e0dce3eccfee0829900",
+          "preserve_finding-6803bd14bffc6a320294"
+        ],
+        "algebraicConstraints": [
+          "matchingNonnegative1",
+          "matchingWithinSelected1",
+          "selectedShareBoundary1"
+        ],
+        "algebraicGuard": "hasSelectedPairs",
+        "numeratorSymbol": {
+          "symbolId": "selectedMatchingTendency",
+          "indices": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "preserve_finding-6803bd14bffc6a320294",
+        "schemaVersion": "t2-verification-rule-1",
+        "kind": "preserve_finding",
+        "tendencyId": "tendency-70643ed3d83a39051b9d706a9ff873278f83dca58a42d734c072bbbe791d8904",
+        "tendencyVersion": "6ddd6efc39e670c034208cfee8cf34d12bc3751e41e2daed7a48df2ccd0b7e94",
+        "sourceType": "user",
+        "sourceRef": {
+          "locator": "A02 两版定量与分布记录",
+          "uri": "fixture://a02/user/1"
+        },
+        "originalText": "同一病灶呈椭圆形，边界清楚，最大轴位长径以毫米为单位测量。",
+        "adoptedText": "同一病灶呈椭圆形，边界清楚，最大轴位长径以毫米为单位测量。",
+        "valueAuthority": "confirmed_tendency",
+        "tags": [
+          "形态",
+          "大小",
+          "边界"
+        ],
+        "sourceContext": {
+          "status": "provided",
+          "fragments": [],
+          "text": "A02 工程单切片合成描写",
+          "diseaseOrLesion": {
+            "value": "合成结节",
+            "status": "provided",
+            "evidence": []
+          },
+          "modality": {
+            "value": "CT",
+            "status": "provided",
+            "evidence": []
+          },
+          "sequenceOrPhase": {
+            "value": "单张轴位切片",
+            "status": "provided",
+            "evidence": []
+          },
+          "applicability": {
+            "status": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "assertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          }
+        },
+        "sourceApproval": {
+          "medicalQualityApproved": false,
+          "text": "unconfirmed",
+          "image": "unconfirmed",
+          "historicalReviews": []
+        },
+        "rewriteApplied": false,
+        "originalAssertion": {
+          "value": "unknown",
+          "original_wording": "",
+          "evidence": []
+        },
+        "applicability": {
+          "sameLesion": true,
+          "sourceModality": "CT",
+          "sourceDiseaseOrLesion": "合成结节",
+          "sourceSequenceOrPhase": "单张轴位切片",
+          "sourceConditions": {
+            "status": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "referenceIds": [
+            "A02-1"
+          ]
+        },
+        "outcomes": [
+          "pass",
+          "fail",
+          "needs_review"
+        ],
+        "status": "ready_for_independent_review",
+        "baseline": "recognizable_variant_of_source_finding",
+        "review": {
+          "method": "compare_annotated_same_lesion_on_source_and_candidate_under_matched_conditions",
+          "criterion": null,
+          "criterionBasis": "deterministic_observable_finding_subset",
+          "observableChecks": [
+            {
+              "concept": "oval_shape",
+              "criterion": "在同一切片的目标病灶轮廓上判读整体形状及长、短轴，记录是否可辨认椭圆形轮廓。"
+            },
+            {
+              "concept": "clear_margin",
+              "criterion": "沿同一病灶轮廓核对与邻近组织的可辨界面，在原图和候选图上以相同窗设和范围判读边界可见性。"
+            }
+          ],
+          "originalAssertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "sourceLanguage": {
+            "negationPresent": false,
+            "uncertaintyPresent": false,
+            "conditionPresent": false,
+            "alternativePresent": false
+          },
+          "wholeStatement": true,
+          "preserveConjunctionAndAlternatives": true,
+          "preserveNegationAndUncertainty": true,
+          "useOriginalApplicability": true,
+          "qualification": "在同一候选的同一病灶一次核对完整原句及确认表述；按原文核对并列、选择、否定、可能性和适用条件。联合表达全部满足才通过，明确不符排除，无法判读待复核。",
+          "requiredInputs": [
+            "sourceSlice",
+            "sourceLesionAnnotation",
+            "candidateSlice",
+            "candidateLesionAnnotation",
+            "lesionCorrespondence"
+          ]
+        },
+        "diagnostics": []
+      }
+    ],
+    "tendencies": [
+      {
+        "tendencyId": "tendency-70643ed3d83a39051b9d706a9ff873278f83dca58a42d734c072bbbe791d8904",
+        "tendencyVersion": "6ddd6efc39e670c034208cfee8cf34d12bc3751e41e2daed7a48df2ccd0b7e94",
+        "sourceType": "user",
+        "sourceRef": {
+          "locator": "A02 两版定量与分布记录",
+          "uri": "fixture://a02/user/1"
+        },
+        "originalText": "同一病灶呈椭圆形，边界清楚，最大轴位长径以毫米为单位测量。",
+        "adoptedText": "同一病灶呈椭圆形，边界清楚，最大轴位长径以毫米为单位测量。",
+        "rewriteApplied": false,
+        "tags": [
+          "形态",
+          "大小",
+          "边界"
+        ],
+        "status": "rules_available",
+        "capabilityStatus": "pending",
+        "materialStatus": "awaiting_T3_check",
+        "referenceChecks": [
+          {
+            "id": "A02-1",
+            "status": "unverified",
+            "pending": [],
+            "unsupported": []
+          }
+        ],
+        "ruleIds": [
+          "measurement_range-5e0dce3eccfee0829900",
+          "batch_share-d94c5d79049e328049a6",
+          "preserve_finding-6803bd14bffc6a320294"
+        ],
+        "diagnosticCodes": []
+      }
+    ],
+    "diagnostics": [
+      {
+        "code": "t3_capability_unverified",
+        "message": "T3 的参考素材、许可变形参数及当前方法的可行性仍待验证。",
+        "severity": "info"
+      }
+    ],
+    "execution": {
+      "mode": "offline_deterministic",
+      "support": "bounded_request_and_rule_subset",
+      "pi": {
+        "mode": "configured_pi",
+        "status": "not_configured"
+      }
+    },
+    "engineeringOnly": true,
+    "artifact": {
+      "version": "7573160e740f206991e4e62f84a51f8df6f56eee22e4a89999c81b95f1e8cd18",
+      "artifactId": "eeb0b15e59b3280c",
+      "modelHash": "eeb0b15e59b3280c52d97c45261954dbb01283fad89f7f5c500dd7f34f181518",
+      "schemaVersion": "t2-trueopt-archive-v1"
+    }
+  },
+  "generation_ready": false,
+  "bundle_digest": "0d21666a49a13ef976df101fd536c75e1ac54ff04f253303f8387979fd04a1bf"
+}

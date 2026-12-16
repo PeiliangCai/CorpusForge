@@ -1,0 +1,21 @@
+{
+  "schema_version": "t3-example-rules-1",
+  "task_id": "msd-colon-applicability-diameter-control",
+  "target_count": 1,
+  "candidate_limit": 1,
+  "tendencies": [
+    {
+      "id": "example-size",
+      "original_text": "将该轴位 CT 层上已有标注的同一肿瘤最大轴位长径调整到 57.260432402327375–58.760432402327375 毫米。",
+      "interval_mm": [
+        57.260432402327375,
+        58.760432402327375
+      ],
+      "source": {
+        "kind": "engineering_example",
+        "example_id": "example-size",
+        "reference": "RegionAugmentationEngine/code/examples/run_msd_applicability.py::applicability_rules"
+      }
+    }
+  ]
+}

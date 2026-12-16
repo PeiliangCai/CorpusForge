@@ -1,0 +1,16 @@
+{
+  "schema_version": "t3-localization-source-handoff-1",
+  "purpose": "engineering_example",
+  "materials_digest": "9974769587f02c5a0ec53d661e34a8584eb89110953411e43af42cc221c673e8",
+  "automatic_localization": [
+    {
+      "material_id": "colon_143-axial-0044",
+      "status": "skipped",
+      "reason": "automatic_localization_approval_invalid",
+      "source_sha256": "70364079fc4bd8701450ac922830835bd70078b9072a043de43a5f0c0d77e84c",
+      "action": "supply_independent_lesion_annotation_or_skip",
+      "diagnostic": "localization and subsequent augmentation must both pass the independent engineering evaluation"
+    }
+  ],
+  "candidate_count": 0
+}

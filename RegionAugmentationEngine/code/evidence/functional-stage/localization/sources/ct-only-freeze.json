@@ -1,0 +1,32 @@
+{
+  "schema_version": "t3-msd-colon-locator-blindness-1",
+  "reference_directories_absent_at_freeze_confirmation": true,
+  "prediction_started_at_utc": "2026-11-24T03:17:34,415876316+00:00",
+  "prediction_completed_at_utc": "2026-11-24T03:17:46.927217+00:00",
+  "prediction_process_exited_at_utc": "2026-11-24T03:17:46,976853678+00:00",
+  "prediction_freeze_confirmed_at_utc": "2026-11-24T03:18:05.315368+00:00",
+  "input_manifest_sha256": "ddfccf8a7b5577d67d16fae5462259c39e2b1d897059a40f05c11edc32f0e857",
+  "prediction_freeze_sha256": "497d863288dff88196c1d31e4421723edf3caff7806754700e0f7e8f7e5f6128",
+  "model_manifest_sha256": "87ca07853c012fe4558308556cd59a516a955a8c261daf38be0ddabc882401c5",
+  "training_protocol_sha256": "08f73fd5b9a8c818e86a5c8e9401f348e37b472901b6c354f4d0bc802f7c7001",
+  "case_slices_in_frozen_order": {
+    "colon_051": 51,
+    "colon_032": 102,
+    "colon_143": 102
+  },
+  "prediction_statuses": {
+    "predicted": 104,
+    "empty": 151
+  },
+  "prediction_file_access": {
+    "recording": "Linux strace of openat and openat2 including child tasks",
+    "trace_sha256": "af06d432cf29865453128517122b2ef97101408a232418565c1b635efef86db0",
+    "frozen_ct_slice_paths_observed": 255,
+    "observed_reference_or_development_source_paths": 0,
+    "frozen_weight_path_observed": true,
+    "compressed_trace": "prediction-file-access.log.gz"
+  },
+  "reference_manifest_sha256": "6009ff8f7ac12a996ab4ac2a99d15a4fb7ce8d7cef2b37df1052e43b26775fac",
+  "references_released_at_utc": "2026-11-24T03:18:25.072667+00:00",
+  "first_held_out_reference_cache_mtime_utc": "2026-11-24T03:18:06.285480+00:00"
+}

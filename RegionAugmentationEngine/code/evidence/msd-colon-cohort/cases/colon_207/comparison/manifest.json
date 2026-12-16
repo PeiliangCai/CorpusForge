@@ -1,0 +1,4782 @@
+{
+  "schema_version": "t3-candidate-handoff-1",
+  "purpose": "independent_method_comparison",
+  "rule_purpose": "engineering_example",
+  "engineering_only": true,
+  "task_id": "msd-colon-207-single-slice",
+  "binding": {
+    "task_id": "msd-colon-207-single-slice",
+    "config_id": "msd-colon-207-single-slice",
+    "config_revision": 1,
+    "config_digest": "121fef02b1d5c8749b35489d648038943db29effccc8d4171980724af6803d75",
+    "evidence_version": "754fe63506936fbfddd433cba1eba644dd10052ed05a89bea9378fe40239e940",
+    "model_version": "t3-example-rules-1",
+    "rules_version": "751cc96c3a3c91ebbbc31766efdd14cd13f7176b3fa7b42ec9a3ca8d78071467"
+  },
+  "batch_id": null,
+  "round_id": null,
+  "materials_digest": "3deb98f53a2152adef0c6623323758e25dfb0afe936406200241a9276df36865",
+  "tendencies": [
+    {
+      "tendency_id": "example-size",
+      "candidate_count": 5,
+      "reasons": [
+        "budget_without_feasible_candidate"
+      ],
+      "zero_result_reasons": []
+    }
+  ],
+  "target_count": 1,
+  "cumulative_batch_candidate_limit": 9,
+  "candidate_count": 5,
+  "changed_candidate_count": 5,
+  "objective": {
+    "maximize": "negative_absolute_distance_from_interval_midpoint_mm",
+    "violation": "long_diameter_distance_outside_closed_interval_mm",
+    "hard_constraints": [
+      "valid_local_warp",
+      "unchanged_outside_allowed_region",
+      "preserved_other_lesions"
+    ]
+  },
+  "runs": [
+    {
+      "run_id": "a401e1d68bdb595d40470ab9aaa934128dae04d7eb94f3e9391414ce53cb685c",
+      "batch_id": null,
+      "round_id": null,
+      "method": "mhoa",
+      "seed": 11,
+      "material_id": "colon_207-axial-36",
+      "tendency_id": "example-size",
+      "lesion_id": "colon_207-lesion-1",
+      "parameters": {
+        "budget": 60,
+        "population_size": 10,
+        "alpha": 0.001953125,
+        "top_k": 1,
+        "n_controls": 8,
+        "max_displacement_px": 3,
+        "margin_px": 6
+      },
+      "interval_mm": [
+        57.260432402327375,
+        58.760432402327375
+      ],
+      "evaluations": 60,
+      "candidate_count": 0,
+      "changed_candidate_count": 0,
+      "baseline": {
+        "diameter_mm": 56.760432402327375,
+        "area_mm2": 1801.8703899798404,
+        "measurement_satisfies_interval": false,
+        "identity_comparison": true,
+        "changed_image_pixels": 0,
+        "changed_target_mask_pixels": 0,
+        "source_finding_status": "present",
+        "slice": {
+          "path": "assets/source-059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8.npz",
+          "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+        },
+        "overlay": {
+          "path": "assets/source-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875.png",
+          "sha256": "a251459616116e0613f35bf359383e5463d3f3c2ee27768bf03b55d1688c9f8b"
+        },
+        "region_masks": {
+          "path": "assets/region-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875-0bb1468e47b20a9fa008a3a2cd8e734b42f11131cdaf34520dbc3570fe8299f0.npz",
+          "sha256": "b3b918eb636432daaafb30951b8a00c4154a7334e8f5773e66169b3ab1d833fd"
+        },
+        "display_window": [
+          -1024.0,
+          403.570000000007
+        ]
+      },
+      "effective_alpha": 0.001953125,
+      "initial_microscale_radius_rc": null,
+      "search_seconds": 0.2930194320015289,
+      "controls_rc": [
+        [
+          279,
+          213
+        ],
+        [
+          268,
+          141
+        ],
+        [
+          305,
+          171
+        ],
+        [
+          247,
+          181
+        ],
+        [
+          293,
+          148
+        ],
+        [
+          290,
+          191
+        ],
+        [
+          271,
+          176
+        ],
+        [
+          251,
+          158
+        ]
+      ],
+      "control_min_rc": [
+        [
+          276,
+          210
+        ],
+        [
+          265,
+          138
+        ],
+        [
+          302,
+          168
+        ],
+        [
+          244,
+          178
+        ],
+        [
+          290,
+          145
+        ],
+        [
+          287,
+          188
+        ],
+        [
+          268,
+          173
+        ],
+        [
+          248,
+          155
+        ]
+      ],
+      "control_max_rc": [
+        [
+          282,
+          216
+        ],
+        [
+          271,
+          144
+        ],
+        [
+          308,
+          174
+        ],
+        [
+          250,
+          184
+        ],
+        [
+          296,
+          151
+        ],
+        [
+          293,
+          194
+        ],
+        [
+          274,
+          179
+        ],
+        [
+          254,
+          161
+        ]
+      ],
+      "proposal_counts": {
+        "proposals": 60,
+        "invalid_warp": 59,
+        "non_target_abnormal": 0,
+        "measured": 1,
+        "unchanged_image": 1,
+        "numeric_feasible": 0,
+        "target_interval_failed": 1
+      },
+      "invalid_warp_reasons": {
+        "deformation folds or collapses the image grid": 29,
+        "inverse deformation samples a forbidden or protected pixel": 30
+      },
+      "reason": "budget_without_feasible_candidate",
+      "elapsed_seconds": 0.35196821999852546
+    },
+    {
+      "run_id": "bc10df3e2ae3658ca92b4789b71f5668b2162d956c0b22fcc4ab4f88fa4fcb2e",
+      "batch_id": null,
+      "round_id": null,
+      "method": "mhoa",
+      "seed": 23,
+      "material_id": "colon_207-axial-36",
+      "tendency_id": "example-size",
+      "lesion_id": "colon_207-lesion-1",
+      "parameters": {
+        "budget": 60,
+        "population_size": 10,
+        "alpha": 0.001953125,
+        "top_k": 1,
+        "n_controls": 8,
+        "max_displacement_px": 3,
+        "margin_px": 6
+      },
+      "interval_mm": [
+        57.260432402327375,
+        58.760432402327375
+      ],
+      "evaluations": 60,
+      "candidate_count": 0,
+      "changed_candidate_count": 0,
+      "baseline": {
+        "diameter_mm": 56.760432402327375,
+        "area_mm2": 1801.8703899798404,
+        "measurement_satisfies_interval": false,
+        "identity_comparison": true,
+        "changed_image_pixels": 0,
+        "changed_target_mask_pixels": 0,
+        "source_finding_status": "present",
+        "slice": {
+          "path": "assets/source-059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8.npz",
+          "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+        },
+        "overlay": {
+          "path": "assets/source-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875.png",
+          "sha256": "a251459616116e0613f35bf359383e5463d3f3c2ee27768bf03b55d1688c9f8b"
+        },
+        "region_masks": {
+          "path": "assets/region-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875-0bb1468e47b20a9fa008a3a2cd8e734b42f11131cdaf34520dbc3570fe8299f0.npz",
+          "sha256": "b3b918eb636432daaafb30951b8a00c4154a7334e8f5773e66169b3ab1d833fd"
+        },
+        "display_window": [
+          -1024.0,
+          403.570000000007
+        ]
+      },
+      "effective_alpha": 0.001953125,
+      "initial_microscale_radius_rc": null,
+      "search_seconds": 0.2894749370007048,
+      "controls_rc": [
+        [
+          279,
+          213
+        ],
+        [
+          268,
+          141
+        ],
+        [
+          305,
+          171
+        ],
+        [
+          247,
+          181
+        ],
+        [
+          293,
+          148
+        ],
+        [
+          290,
+          191
+        ],
+        [
+          271,
+          176
+        ],
+        [
+          251,
+          158
+        ]
+      ],
+      "control_min_rc": [
+        [
+          276,
+          210
+        ],
+        [
+          265,
+          138
+        ],
+        [
+          302,
+          168
+        ],
+        [
+          244,
+          178
+        ],
+        [
+          290,
+          145
+        ],
+        [
+          287,
+          188
+        ],
+        [
+          268,
+          173
+        ],
+        [
+          248,
+          155
+        ]
+      ],
+      "control_max_rc": [
+        [
+          282,
+          216
+        ],
+        [
+          271,
+          144
+        ],
+        [
+          308,
+          174
+        ],
+        [
+          250,
+          184
+        ],
+        [
+          296,
+          151
+        ],
+        [
+          293,
+          194
+        ],
+        [
+          274,
+          179
+        ],
+        [
+          254,
+          161
+        ]
+      ],
+      "proposal_counts": {
+        "proposals": 60,
+        "invalid_warp": 59,
+        "non_target_abnormal": 0,
+        "measured": 1,
+        "unchanged_image": 1,
+        "numeric_feasible": 0,
+        "target_interval_failed": 1
+      },
+      "invalid_warp_reasons": {
+        "inverse deformation samples a forbidden or protected pixel": 31,
+        "deformation folds or collapses the image grid": 28
+      },
+      "reason": "budget_without_feasible_candidate",
+      "elapsed_seconds": 0.3409772420000081
+    },
+    {
+      "run_id": "9e6d735e885dd6cd79ec95ed2710466966fbff26b2f7eba2643de2f5f49f40ca",
+      "batch_id": null,
+      "round_id": null,
+      "method": "mhoa",
+      "seed": 37,
+      "material_id": "colon_207-axial-36",
+      "tendency_id": "example-size",
+      "lesion_id": "colon_207-lesion-1",
+      "parameters": {
+        "budget": 60,
+        "population_size": 10,
+        "alpha": 0.001953125,
+        "top_k": 1,
+        "n_controls": 8,
+        "max_displacement_px": 3,
+        "margin_px": 6
+      },
+      "interval_mm": [
+        57.260432402327375,
+        58.760432402327375
+      ],
+      "evaluations": 60,
+      "candidate_count": 0,
+      "changed_candidate_count": 0,
+      "baseline": {
+        "diameter_mm": 56.760432402327375,
+        "area_mm2": 1801.8703899798404,
+        "measurement_satisfies_interval": false,
+        "identity_comparison": true,
+        "changed_image_pixels": 0,
+        "changed_target_mask_pixels": 0,
+        "source_finding_status": "present",
+        "slice": {
+          "path": "assets/source-059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8.npz",
+          "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+        },
+        "overlay": {
+          "path": "assets/source-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875.png",
+          "sha256": "a251459616116e0613f35bf359383e5463d3f3c2ee27768bf03b55d1688c9f8b"
+        },
+        "region_masks": {
+          "path": "assets/region-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875-0bb1468e47b20a9fa008a3a2cd8e734b42f11131cdaf34520dbc3570fe8299f0.npz",
+          "sha256": "b3b918eb636432daaafb30951b8a00c4154a7334e8f5773e66169b3ab1d833fd"
+        },
+        "display_window": [
+          -1024.0,
+          403.570000000007
+        ]
+      },
+      "effective_alpha": 0.001953125,
+      "initial_microscale_radius_rc": null,
+      "search_seconds": 0.2979445320015657,
+      "controls_rc": [
+        [
+          279,
+          213
+        ],
+        [
+          268,
+          141
+        ],
+        [
+          305,
+          171
+        ],
+        [
+          247,
+          181
+        ],
+        [
+          293,
+          148
+        ],
+        [
+          290,
+          191
+        ],
+        [
+          271,
+          176
+        ],
+        [
+          251,
+          158
+        ]
+      ],
+      "control_min_rc": [
+        [
+          276,
+          210
+        ],
+        [
+          265,
+          138
+        ],
+        [
+          302,
+          168
+        ],
+        [
+          244,
+          178
+        ],
+        [
+          290,
+          145
+        ],
+        [
+          287,
+          188
+        ],
+        [
+          268,
+          173
+        ],
+        [
+          248,
+          155
+        ]
+      ],
+      "control_max_rc": [
+        [
+          282,
+          216
+        ],
+        [
+          271,
+          144
+        ],
+        [
+          308,
+          174
+        ],
+        [
+          250,
+          184
+        ],
+        [
+          296,
+          151
+        ],
+        [
+          293,
+          194
+        ],
+        [
+          274,
+          179
+        ],
+        [
+          254,
+          161
+        ]
+      ],
+      "proposal_counts": {
+        "proposals": 60,
+        "invalid_warp": 58,
+        "non_target_abnormal": 0,
+        "measured": 2,
+        "unchanged_image": 1,
+        "numeric_feasible": 0,
+        "target_interval_failed": 2
+      },
+      "invalid_warp_reasons": {
+        "deformation folds or collapses the image grid": 34,
+        "inverse deformation samples a forbidden or protected pixel": 24
+      },
+      "reason": "budget_without_feasible_candidate",
+      "elapsed_seconds": 0.3498912360009854
+    },
+    {
+      "run_id": "e038c85e9d791bd9cab2d49b0891bcedb0ee9e18c25870e2f39dc8acfe3edff8",
+      "batch_id": null,
+      "round_id": null,
+      "method": "mscea",
+      "seed": 11,
+      "material_id": "colon_207-axial-36",
+      "tendency_id": "example-size",
+      "lesion_id": "colon_207-lesion-1",
+      "parameters": {
+        "budget": 60,
+        "population_size": 10,
+        "alpha": 0.001953125,
+        "top_k": 1,
+        "n_controls": 8,
+        "max_displacement_px": 3,
+        "margin_px": 6
+      },
+      "interval_mm": [
+        57.260432402327375,
+        58.760432402327375
+      ],
+      "evaluations": 60,
+      "candidate_count": 1,
+      "changed_candidate_count": 1,
+      "baseline": {
+        "diameter_mm": 56.760432402327375,
+        "area_mm2": 1801.8703899798404,
+        "measurement_satisfies_interval": false,
+        "identity_comparison": true,
+        "changed_image_pixels": 0,
+        "changed_target_mask_pixels": 0,
+        "source_finding_status": "present",
+        "slice": {
+          "path": "assets/source-059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8.npz",
+          "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+        },
+        "overlay": {
+          "path": "assets/source-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875.png",
+          "sha256": "a251459616116e0613f35bf359383e5463d3f3c2ee27768bf03b55d1688c9f8b"
+        },
+        "region_masks": {
+          "path": "assets/region-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875-0bb1468e47b20a9fa008a3a2cd8e734b42f11131cdaf34520dbc3570fe8299f0.npz",
+          "sha256": "b3b918eb636432daaafb30951b8a00c4154a7334e8f5773e66169b3ab1d833fd"
+        },
+        "display_window": [
+          -1024.0,
+          403.570000000007
+        ]
+      },
+      "effective_alpha": 0.001953125,
+      "initial_microscale_radius_rc": [
+        1,
+        1
+      ],
+      "search_seconds": 0.3509742289988935,
+      "controls_rc": [
+        [
+          279,
+          213
+        ],
+        [
+          268,
+          141
+        ],
+        [
+          305,
+          171
+        ],
+        [
+          247,
+          181
+        ],
+        [
+          293,
+          148
+        ],
+        [
+          290,
+          191
+        ],
+        [
+          271,
+          176
+        ],
+        [
+          251,
+          158
+        ]
+      ],
+      "control_min_rc": [
+        [
+          276,
+          210
+        ],
+        [
+          265,
+          138
+        ],
+        [
+          302,
+          168
+        ],
+        [
+          244,
+          178
+        ],
+        [
+          290,
+          145
+        ],
+        [
+          287,
+          188
+        ],
+        [
+          268,
+          173
+        ],
+        [
+          248,
+          155
+        ]
+      ],
+      "control_max_rc": [
+        [
+          282,
+          216
+        ],
+        [
+          271,
+          144
+        ],
+        [
+          308,
+          174
+        ],
+        [
+          250,
+          184
+        ],
+        [
+          296,
+          151
+        ],
+        [
+          293,
+          194
+        ],
+        [
+          274,
+          179
+        ],
+        [
+          254,
+          161
+        ]
+      ],
+      "proposal_counts": {
+        "proposals": 60,
+        "invalid_warp": 12,
+        "non_target_abnormal": 0,
+        "measured": 48,
+        "unchanged_image": 1,
+        "numeric_feasible": 25,
+        "target_interval_failed": 23
+      },
+      "invalid_warp_reasons": {
+        "deformation folds or collapses the image grid": 12
+      },
+      "elapsed_seconds": 0.5420052579993353
+    },
+    {
+      "run_id": "902ebe61583fd75b96fc1a7083cbcd8bb3c1cd0ade96b700b71f3f1533a2e5e7",
+      "batch_id": null,
+      "round_id": null,
+      "method": "mscea",
+      "seed": 23,
+      "material_id": "colon_207-axial-36",
+      "tendency_id": "example-size",
+      "lesion_id": "colon_207-lesion-1",
+      "parameters": {
+        "budget": 60,
+        "population_size": 10,
+        "alpha": 0.001953125,
+        "top_k": 1,
+        "n_controls": 8,
+        "max_displacement_px": 3,
+        "margin_px": 6
+      },
+      "interval_mm": [
+        57.260432402327375,
+        58.760432402327375
+      ],
+      "evaluations": 60,
+      "candidate_count": 1,
+      "changed_candidate_count": 1,
+      "baseline": {
+        "diameter_mm": 56.760432402327375,
+        "area_mm2": 1801.8703899798404,
+        "measurement_satisfies_interval": false,
+        "identity_comparison": true,
+        "changed_image_pixels": 0,
+        "changed_target_mask_pixels": 0,
+        "source_finding_status": "present",
+        "slice": {
+          "path": "assets/source-059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8.npz",
+          "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+        },
+        "overlay": {
+          "path": "assets/source-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875.png",
+          "sha256": "a251459616116e0613f35bf359383e5463d3f3c2ee27768bf03b55d1688c9f8b"
+        },
+        "region_masks": {
+          "path": "assets/region-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875-0bb1468e47b20a9fa008a3a2cd8e734b42f11131cdaf34520dbc3570fe8299f0.npz",
+          "sha256": "b3b918eb636432daaafb30951b8a00c4154a7334e8f5773e66169b3ab1d833fd"
+        },
+        "display_window": [
+          -1024.0,
+          403.570000000007
+        ]
+      },
+      "effective_alpha": 0.001953125,
+      "initial_microscale_radius_rc": [
+        1,
+        1
+      ],
+      "search_seconds": 0.36417740999968373,
+      "controls_rc": [
+        [
+          279,
+          213
+        ],
+        [
+          268,
+          141
+        ],
+        [
+          305,
+          171
+        ],
+        [
+          247,
+          181
+        ],
+        [
+          293,
+          148
+        ],
+        [
+          290,
+          191
+        ],
+        [
+          271,
+          176
+        ],
+        [
+          251,
+          158
+        ]
+      ],
+      "control_min_rc": [
+        [
+          276,
+          210
+        ],
+        [
+          265,
+          138
+        ],
+        [
+          302,
+          168
+        ],
+        [
+          244,
+          178
+        ],
+        [
+          290,
+          145
+        ],
+        [
+          287,
+          188
+        ],
+        [
+          268,
+          173
+        ],
+        [
+          248,
+          155
+        ]
+      ],
+      "control_max_rc": [
+        [
+          282,
+          216
+        ],
+        [
+          271,
+          144
+        ],
+        [
+          308,
+          174
+        ],
+        [
+          250,
+          184
+        ],
+        [
+          296,
+          151
+        ],
+        [
+          293,
+          194
+        ],
+        [
+          274,
+          179
+        ],
+        [
+          254,
+          161
+        ]
+      ],
+      "proposal_counts": {
+        "proposals": 60,
+        "invalid_warp": 10,
+        "non_target_abnormal": 0,
+        "measured": 50,
+        "unchanged_image": 1,
+        "numeric_feasible": 40,
+        "target_interval_failed": 10
+      },
+      "invalid_warp_reasons": {
+        "deformation folds or collapses the image grid": 10
+      },
+      "elapsed_seconds": 0.5577748060004524
+    },
+    {
+      "run_id": "ebe22a3332843398d42644c6e7637a4c44ea0c1411359ba178f3e5cf1cb3b4f1",
+      "batch_id": null,
+      "round_id": null,
+      "method": "mscea",
+      "seed": 37,
+      "material_id": "colon_207-axial-36",
+      "tendency_id": "example-size",
+      "lesion_id": "colon_207-lesion-1",
+      "parameters": {
+        "budget": 60,
+        "population_size": 10,
+        "alpha": 0.001953125,
+        "top_k": 1,
+        "n_controls": 8,
+        "max_displacement_px": 3,
+        "margin_px": 6
+      },
+      "interval_mm": [
+        57.260432402327375,
+        58.760432402327375
+      ],
+      "evaluations": 60,
+      "candidate_count": 1,
+      "changed_candidate_count": 1,
+      "baseline": {
+        "diameter_mm": 56.760432402327375,
+        "area_mm2": 1801.8703899798404,
+        "measurement_satisfies_interval": false,
+        "identity_comparison": true,
+        "changed_image_pixels": 0,
+        "changed_target_mask_pixels": 0,
+        "source_finding_status": "present",
+        "slice": {
+          "path": "assets/source-059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8.npz",
+          "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+        },
+        "overlay": {
+          "path": "assets/source-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875.png",
+          "sha256": "a251459616116e0613f35bf359383e5463d3f3c2ee27768bf03b55d1688c9f8b"
+        },
+        "region_masks": {
+          "path": "assets/region-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875-0bb1468e47b20a9fa008a3a2cd8e734b42f11131cdaf34520dbc3570fe8299f0.npz",
+          "sha256": "b3b918eb636432daaafb30951b8a00c4154a7334e8f5773e66169b3ab1d833fd"
+        },
+        "display_window": [
+          -1024.0,
+          403.570000000007
+        ]
+      },
+      "effective_alpha": 0.001953125,
+      "initial_microscale_radius_rc": [
+        1,
+        1
+      ],
+      "search_seconds": 0.34638515100050427,
+      "controls_rc": [
+        [
+          279,
+          213
+        ],
+        [
+          268,
+          141
+        ],
+        [
+          305,
+          171
+        ],
+        [
+          247,
+          181
+        ],
+        [
+          293,
+          148
+        ],
+        [
+          290,
+          191
+        ],
+        [
+          271,
+          176
+        ],
+        [
+          251,
+          158
+        ]
+      ],
+      "control_min_rc": [
+        [
+          276,
+          210
+        ],
+        [
+          265,
+          138
+        ],
+        [
+          302,
+          168
+        ],
+        [
+          244,
+          178
+        ],
+        [
+          290,
+          145
+        ],
+        [
+          287,
+          188
+        ],
+        [
+          268,
+          173
+        ],
+        [
+          248,
+          155
+        ]
+      ],
+      "control_max_rc": [
+        [
+          282,
+          216
+        ],
+        [
+          271,
+          144
+        ],
+        [
+          308,
+          174
+        ],
+        [
+          250,
+          184
+        ],
+        [
+          296,
+          151
+        ],
+        [
+          293,
+          194
+        ],
+        [
+          274,
+          179
+        ],
+        [
+          254,
+          161
+        ]
+      ],
+      "proposal_counts": {
+        "proposals": 60,
+        "invalid_warp": 15,
+        "non_target_abnormal": 0,
+        "measured": 45,
+        "unchanged_image": 1,
+        "numeric_feasible": 26,
+        "target_interval_failed": 19
+      },
+      "invalid_warp_reasons": {
+        "deformation folds or collapses the image grid": 15
+      },
+      "elapsed_seconds": 0.5437472140001773
+    },
+    {
+      "run_id": "ae92736080a3467f26eeb49241f89e56fcc98a8fb6a79e363e94c7f7b0be5121",
+      "batch_id": null,
+      "round_id": null,
+      "method": "hybrid",
+      "seed": 11,
+      "material_id": "colon_207-axial-36",
+      "tendency_id": "example-size",
+      "lesion_id": "colon_207-lesion-1",
+      "parameters": {
+        "budget": 60,
+        "population_size": 10,
+        "alpha": 0.001953125,
+        "top_k": 1,
+        "n_controls": 8,
+        "max_displacement_px": 3,
+        "margin_px": 6
+      },
+      "interval_mm": [
+        57.260432402327375,
+        58.760432402327375
+      ],
+      "evaluations": 60,
+      "candidate_count": 1,
+      "changed_candidate_count": 1,
+      "baseline": {
+        "diameter_mm": 56.760432402327375,
+        "area_mm2": 1801.8703899798404,
+        "measurement_satisfies_interval": false,
+        "identity_comparison": true,
+        "changed_image_pixels": 0,
+        "changed_target_mask_pixels": 0,
+        "source_finding_status": "present",
+        "slice": {
+          "path": "assets/source-059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8.npz",
+          "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+        },
+        "overlay": {
+          "path": "assets/source-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875.png",
+          "sha256": "a251459616116e0613f35bf359383e5463d3f3c2ee27768bf03b55d1688c9f8b"
+        },
+        "region_masks": {
+          "path": "assets/region-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875-0bb1468e47b20a9fa008a3a2cd8e734b42f11131cdaf34520dbc3570fe8299f0.npz",
+          "sha256": "b3b918eb636432daaafb30951b8a00c4154a7334e8f5773e66169b3ab1d833fd"
+        },
+        "display_window": [
+          -1024.0,
+          403.570000000007
+        ]
+      },
+      "effective_alpha": 0.001953125,
+      "initial_microscale_radius_rc": [
+        1,
+        1
+      ],
+      "search_seconds": 0.30282171400176594,
+      "controls_rc": [
+        [
+          279,
+          213
+        ],
+        [
+          268,
+          141
+        ],
+        [
+          305,
+          171
+        ],
+        [
+          247,
+          181
+        ],
+        [
+          293,
+          148
+        ],
+        [
+          290,
+          191
+        ],
+        [
+          271,
+          176
+        ],
+        [
+          251,
+          158
+        ]
+      ],
+      "control_min_rc": [
+        [
+          276,
+          210
+        ],
+        [
+          265,
+          138
+        ],
+        [
+          302,
+          168
+        ],
+        [
+          244,
+          178
+        ],
+        [
+          290,
+          145
+        ],
+        [
+          287,
+          188
+        ],
+        [
+          268,
+          173
+        ],
+        [
+          248,
+          155
+        ]
+      ],
+      "control_max_rc": [
+        [
+          282,
+          216
+        ],
+        [
+          271,
+          144
+        ],
+        [
+          308,
+          174
+        ],
+        [
+          250,
+          184
+        ],
+        [
+          296,
+          151
+        ],
+        [
+          293,
+          194
+        ],
+        [
+          274,
+          179
+        ],
+        [
+          254,
+          161
+        ]
+      ],
+      "proposal_counts": {
+        "proposals": 60,
+        "invalid_warp": 52,
+        "non_target_abnormal": 0,
+        "measured": 8,
+        "unchanged_image": 1,
+        "numeric_feasible": 2,
+        "target_interval_failed": 6
+      },
+      "invalid_warp_reasons": {
+        "deformation folds or collapses the image grid": 23,
+        "inverse deformation samples a forbidden or protected pixel": 29
+      },
+      "elapsed_seconds": 0.4953672089995962
+    },
+    {
+      "run_id": "00b9f688a2c6b87751cf21be03b7d8312250b926469ba8dea710fb7460be3562",
+      "batch_id": null,
+      "round_id": null,
+      "method": "hybrid",
+      "seed": 23,
+      "material_id": "colon_207-axial-36",
+      "tendency_id": "example-size",
+      "lesion_id": "colon_207-lesion-1",
+      "parameters": {
+        "budget": 60,
+        "population_size": 10,
+        "alpha": 0.001953125,
+        "top_k": 1,
+        "n_controls": 8,
+        "max_displacement_px": 3,
+        "margin_px": 6
+      },
+      "interval_mm": [
+        57.260432402327375,
+        58.760432402327375
+      ],
+      "evaluations": 60,
+      "candidate_count": 0,
+      "changed_candidate_count": 0,
+      "baseline": {
+        "diameter_mm": 56.760432402327375,
+        "area_mm2": 1801.8703899798404,
+        "measurement_satisfies_interval": false,
+        "identity_comparison": true,
+        "changed_image_pixels": 0,
+        "changed_target_mask_pixels": 0,
+        "source_finding_status": "present",
+        "slice": {
+          "path": "assets/source-059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8.npz",
+          "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+        },
+        "overlay": {
+          "path": "assets/source-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875.png",
+          "sha256": "a251459616116e0613f35bf359383e5463d3f3c2ee27768bf03b55d1688c9f8b"
+        },
+        "region_masks": {
+          "path": "assets/region-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875-0bb1468e47b20a9fa008a3a2cd8e734b42f11131cdaf34520dbc3570fe8299f0.npz",
+          "sha256": "b3b918eb636432daaafb30951b8a00c4154a7334e8f5773e66169b3ab1d833fd"
+        },
+        "display_window": [
+          -1024.0,
+          403.570000000007
+        ]
+      },
+      "effective_alpha": 0.001953125,
+      "initial_microscale_radius_rc": [
+        1,
+        1
+      ],
+      "search_seconds": 0.28973787300128606,
+      "controls_rc": [
+        [
+          279,
+          213
+        ],
+        [
+          268,
+          141
+        ],
+        [
+          305,
+          171
+        ],
+        [
+          247,
+          181
+        ],
+        [
+          293,
+          148
+        ],
+        [
+          290,
+          191
+        ],
+        [
+          271,
+          176
+        ],
+        [
+          251,
+          158
+        ]
+      ],
+      "control_min_rc": [
+        [
+          276,
+          210
+        ],
+        [
+          265,
+          138
+        ],
+        [
+          302,
+          168
+        ],
+        [
+          244,
+          178
+        ],
+        [
+          290,
+          145
+        ],
+        [
+          287,
+          188
+        ],
+        [
+          268,
+          173
+        ],
+        [
+          248,
+          155
+        ]
+      ],
+      "control_max_rc": [
+        [
+          282,
+          216
+        ],
+        [
+          271,
+          144
+        ],
+        [
+          308,
+          174
+        ],
+        [
+          250,
+          184
+        ],
+        [
+          296,
+          151
+        ],
+        [
+          293,
+          194
+        ],
+        [
+          274,
+          179
+        ],
+        [
+          254,
+          161
+        ]
+      ],
+      "proposal_counts": {
+        "proposals": 60,
+        "invalid_warp": 58,
+        "non_target_abnormal": 0,
+        "measured": 2,
+        "unchanged_image": 1,
+        "numeric_feasible": 0,
+        "target_interval_failed": 2
+      },
+      "invalid_warp_reasons": {
+        "inverse deformation samples a forbidden or protected pixel": 35,
+        "deformation folds or collapses the image grid": 23
+      },
+      "reason": "budget_without_feasible_candidate",
+      "elapsed_seconds": 0.3400356660004036
+    },
+    {
+      "run_id": "6d3bd2a82f359be9f15bd8c46bd149f55df9e9da47c03ea2b7d18079a0da7be3",
+      "batch_id": null,
+      "round_id": null,
+      "method": "hybrid",
+      "seed": 37,
+      "material_id": "colon_207-axial-36",
+      "tendency_id": "example-size",
+      "lesion_id": "colon_207-lesion-1",
+      "parameters": {
+        "budget": 60,
+        "population_size": 10,
+        "alpha": 0.001953125,
+        "top_k": 1,
+        "n_controls": 8,
+        "max_displacement_px": 3,
+        "margin_px": 6
+      },
+      "interval_mm": [
+        57.260432402327375,
+        58.760432402327375
+      ],
+      "evaluations": 60,
+      "candidate_count": 1,
+      "changed_candidate_count": 1,
+      "baseline": {
+        "diameter_mm": 56.760432402327375,
+        "area_mm2": 1801.8703899798404,
+        "measurement_satisfies_interval": false,
+        "identity_comparison": true,
+        "changed_image_pixels": 0,
+        "changed_target_mask_pixels": 0,
+        "source_finding_status": "present",
+        "slice": {
+          "path": "assets/source-059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8.npz",
+          "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+        },
+        "overlay": {
+          "path": "assets/source-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875.png",
+          "sha256": "a251459616116e0613f35bf359383e5463d3f3c2ee27768bf03b55d1688c9f8b"
+        },
+        "region_masks": {
+          "path": "assets/region-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875-0bb1468e47b20a9fa008a3a2cd8e734b42f11131cdaf34520dbc3570fe8299f0.npz",
+          "sha256": "b3b918eb636432daaafb30951b8a00c4154a7334e8f5773e66169b3ab1d833fd"
+        },
+        "display_window": [
+          -1024.0,
+          403.570000000007
+        ]
+      },
+      "effective_alpha": 0.001953125,
+      "initial_microscale_radius_rc": [
+        1,
+        1
+      ],
+      "search_seconds": 0.3139580160004698,
+      "controls_rc": [
+        [
+          279,
+          213
+        ],
+        [
+          268,
+          141
+        ],
+        [
+          305,
+          171
+        ],
+        [
+          247,
+          181
+        ],
+        [
+          293,
+          148
+        ],
+        [
+          290,
+          191
+        ],
+        [
+          271,
+          176
+        ],
+        [
+          251,
+          158
+        ]
+      ],
+      "control_min_rc": [
+        [
+          276,
+          210
+        ],
+        [
+          265,
+          138
+        ],
+        [
+          302,
+          168
+        ],
+        [
+          244,
+          178
+        ],
+        [
+          290,
+          145
+        ],
+        [
+          287,
+          188
+        ],
+        [
+          268,
+          173
+        ],
+        [
+          248,
+          155
+        ]
+      ],
+      "control_max_rc": [
+        [
+          282,
+          216
+        ],
+        [
+          271,
+          144
+        ],
+        [
+          308,
+          174
+        ],
+        [
+          250,
+          184
+        ],
+        [
+          296,
+          151
+        ],
+        [
+          293,
+          194
+        ],
+        [
+          274,
+          179
+        ],
+        [
+          254,
+          161
+        ]
+      ],
+      "proposal_counts": {
+        "proposals": 60,
+        "invalid_warp": 54,
+        "non_target_abnormal": 0,
+        "measured": 6,
+        "unchanged_image": 1,
+        "numeric_feasible": 1,
+        "target_interval_failed": 5
+      },
+      "invalid_warp_reasons": {
+        "deformation folds or collapses the image grid": 25,
+        "inverse deformation samples a forbidden or protected pixel": 29
+      },
+      "elapsed_seconds": 0.51169116300116
+    }
+  ],
+  "skipped": [],
+  "candidates": [
+    {
+      "candidate_id": "f54577a61b70a2b686e39e4c321b140ffe19a754077820b0424e3e52f09fc3ce",
+      "tendency_id": "example-size",
+      "material_id": "colon_207-axial-36",
+      "tendency": {
+        "id": "example-size",
+        "version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+        "source": {
+          "id": "example-size",
+          "originalText": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+          "provenance": {
+            "kind": "engineering_example",
+            "reference": "T3 多病例工程对照以同层目标分量原样长径加 0.5–2.0 mm 固定闭区间"
+          }
+        },
+        "original_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+        "adopted_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+        "rules": [
+          {
+            "id": "example-size-diameter",
+            "kind": "measurement_range",
+            "metric": "max_axial_diameter",
+            "interval": {
+              "lower": 57.260432402327375,
+              "upper": 58.760432402327375,
+              "unit": "mm",
+              "closed": true
+            },
+            "tendencyId": "example-size",
+            "tendencyVersion": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+            "schemaVersion": "t3-example-rules-1",
+            "engineeringOnly": true
+          }
+        ],
+        "t4_review_rule_ids": []
+      },
+      "binding": {
+        "task_id": "msd-colon-207-single-slice",
+        "config_id": "msd-colon-207-single-slice",
+        "config_revision": 1,
+        "config_digest": "121fef02b1d5c8749b35489d648038943db29effccc8d4171980724af6803d75",
+        "evidence_version": "754fe63506936fbfddd433cba1eba644dd10052ed05a89bea9378fe40239e940",
+        "model_version": "t3-example-rules-1",
+        "rules_version": "751cc96c3a3c91ebbbc31766efdd14cd13f7176b3fa7b42ec9a3ca8d78071467"
+      },
+      "engineering_only": true,
+      "batch_id": null,
+      "round_id": null,
+      "run_id": "e038c85e9d791bd9cab2d49b0891bcedb0ee9e18c25870e2f39dc8acfe3edff8",
+      "original": {
+        "slice": {
+          "path": "assets/source-059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8.npz",
+          "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+        },
+        "overlay": {
+          "path": "assets/source-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875.png",
+          "sha256": "a251459616116e0613f35bf359383e5463d3f3c2ee27768bf03b55d1688c9f8b"
+        },
+        "description": null,
+        "material_kind": "annotated_axial_ct",
+        "provenance": {
+          "dataset": "Medical Segmentation Decathlon, Task10_Colon",
+          "provider": "Memorial Sloan Kettering Cancer Center",
+          "official_release": "1.0 06/08/2018",
+          "official_registry": "https://registry.opendata.aws/msd/",
+          "citation": "Antonelli et al. The Medical Segmentation Decathlon. Nature Communications 13, 4128 (2022).",
+          "citation_url": "https://doi.org/10.1038/s41467-022-30695-9",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modifications": "从同网格体数据抽取一个轴位平面，CT 和标注同步转置及翻转。CT 保留输入强度精度。原二值分割转为连通分量编号，目标为 1。该切片派生数据沿用 CC BY-SA 4.0。",
+          "archive": {
+            "url": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task10_Colon.tar",
+            "etag": "\"6b639adce21b4e4fffc3b61ee5682559-745\"",
+            "version_id": "ex4QMP5cErA.m.bE_IPN8xacTja3qjd3",
+            "size_bytes": 6242760704,
+            "members": {
+              "dataset": {
+                "local_name": "dataset.json",
+                "member_name": "Task10_Colon/dataset.json",
+                "inclusive_byte_range": [
+                  7680,
+                  19804
+                ],
+                "size_bytes": 12125,
+                "sha256": "bd77b3c4c07e149b194f9ea969c7ba07a13cbaecd483b2bbb72b185799e3ff54",
+                "tar_header_byte_offset": 7168
+              },
+              "image": {
+                "local_name": "image-colon_207.nii.gz",
+                "member_name": "Task10_Colon/imagesTr/colon_207.nii.gz",
+                "inclusive_byte_range": [
+                  2074280448,
+                  2101747739
+                ],
+                "size_bytes": 27467292,
+                "sha256": "5118581f34a0ef784ffd4a7ef14ef167c4e0dd24c219c8ccd9602a6e31677fd5",
+                "tar_header_byte_offset": 2074279936
+              },
+              "label": {
+                "local_name": "label-colon_207.nii.gz",
+                "member_name": "Task10_Colon/labelsTr/colon_207.nii.gz",
+                "inclusive_byte_range": [
+                  6228659200,
+                  6228748082
+                ],
+                "size_bytes": 88883,
+                "sha256": "551a4c5283ffe2d2f1373f5030c64ce730ac52cd14d0c9ff45f1e6943950f336",
+                "tar_header_byte_offset": 6228658688
+              }
+            }
+          },
+          "case_id": "colon_207",
+          "case_number": 207,
+          "training_entry_zero_based_index": 1,
+          "training_entry": {
+            "image": "./imagesTr/colon_207.nii.gz",
+            "label": "./labelsTr/colon_207.nii.gz"
+          },
+          "slice": {
+            "path": "slice.npz",
+            "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8",
+            "selection": "比较所有轴位层的正标注面积，取最大值，平局取 RAS 体素层索引较低者。选中层内取最大 8 连通分量，平局取输出行优先扫描较早者。",
+            "axial_index_zero_based": 36,
+            "maximum_area_tied_indices_zero_based": [
+              36
+            ],
+            "annotated_pixels": 2967,
+            "annotated_area_mm2": 1801.8703899798404,
+            "component_sizes_in_label_order": [
+              2967
+            ],
+            "target_label": 1,
+            "protected_labels": [],
+            "source_shape_ijk": [
+              512,
+              512,
+              84
+            ],
+            "shape_rc": [
+              512,
+              512
+            ],
+            "nifti_xyz_unit": "mm",
+            "original_axis_codes_ijk": [
+              "R",
+              "A",
+              "S"
+            ],
+            "canonical_axis_codes_ijk": [
+              "R",
+              "A",
+              "S"
+            ],
+            "display_axis_codes_rck": [
+              "P",
+              "L",
+              "S"
+            ],
+            "source_spacing_mm_ijk": [
+              0.7792969942092896,
+              0.7792969942092896,
+              5.0
+            ],
+            "spacing_mm_rc": [
+              0.7792969942092896,
+              0.7792969942092896
+            ],
+            "source_image_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "source_label_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "source_affine_max_abs_difference": 0.0,
+            "source_transform_codes_qform_sform": {
+              "image": [
+                1,
+                1
+              ],
+              "label": [
+                1,
+                1
+              ]
+            },
+            "canonical_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_rck_to_original_ijk": [
+              [
+                0.0,
+                -1.0,
+                0.0,
+                511.0
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0,
+                511.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_rck_to_ras_mm": [
+              [
+                0.0,
+                -0.7792969942092896,
+                0.0,
+                203.11000049114227
+              ],
+              [
+                -0.7792969942092896,
+                0.0,
+                0.0,
+                385.6099852323532
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "axial_position_ras_s_mm": 974.5,
+            "image_dtype": "float32",
+            "source_image_nifti_scaling": [
+              1.0,
+              0.0
+            ],
+            "image_intensity_range": [
+              -1024.0,
+              1190.0
+            ]
+          },
+          "baseline_measurement": {
+            "definition": "同一标注病灶二维外轮廓上任意两前景像素中心的最大欧氏距离，行列分别按毫米间距换算。",
+            "diameter_mm": 56.760432402327375,
+            "independent_method": "提取四邻域像素轮廓，穷举所有点对后以实际 RAS 毫米坐标复核最长点对。",
+            "independent_diameter_mm": 56.760432402327375,
+            "endpoint_world_distance_mm": 56.760432402327375,
+            "contour_pixels": 194,
+            "endpoints_rc": [
+              [
+                268,
+                141
+              ],
+              [
+                279,
+                213
+              ]
+            ],
+            "endpoints_original_ijk": [
+              [
+                370,
+                243,
+                36
+              ],
+              [
+                298,
+                232,
+                36
+              ]
+            ],
+            "endpoints_ras_mm": [
+              [
+                93.22912430763245,
+                176.7583907842636,
+                974.5
+              ],
+              [
+                37.1197407245636,
+                168.18612384796143,
+                974.5
+              ]
+            ]
+          },
+          "prespecified_comparison": {
+            "purpose": "固定真实病例轴位层的三法工程对照。区间和搜索参数在运行搜索前设定。",
+            "closed_interval_mm": [
+              57.260432402327375,
+              58.760432402327375
+            ],
+            "interval_from_baseline_increment_mm": [
+              0.5,
+              2.0
+            ],
+            "methods": [
+              "mhoa",
+              "mscea",
+              "hybrid"
+            ],
+            "includes_identity_control": true,
+            "evaluations_per_method_seed": 60,
+            "population_size": 10,
+            "top_k_per_method_seed": 1,
+            "seeds": [
+              11,
+              23,
+              37
+            ],
+            "n_controls": 8,
+            "max_displacement_px_per_axis": 3,
+            "margin_px": 6,
+            "mscea_hybrid_initial_radius_px": 1,
+            "mscea_hybrid_alpha": 0.001953125,
+            "alpha_normalization_canvas_px_rc": [
+              512,
+              512
+            ],
+            "alpha_reason": "沿用首例预设 α=1/512，512×512 输入的两轴初始半径均为 1 像素，每轴硬界为 3 像素。",
+            "numeric_threads": {
+              "OPENBLAS_NUM_THREADS": 1,
+              "OMP_NUM_THREADS": 1
+            }
+          },
+          "case_key": "colon_207"
+        },
+        "t2_reference": null,
+        "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+      },
+      "candidate": {
+        "slice": {
+          "path": "assets/f54577a61b70a2b686e39e4c321b140ffe19a754077820b0424e3e52f09fc3ce.npz",
+          "sha256": "e5280e867349ce573de14f9d57efb4a8fbb55616039c148243b8420adaa87dc7"
+        },
+        "overlay": {
+          "path": "assets/f54577a61b70a2b686e39e4c321b140ffe19a754077820b0424e3e52f09fc3ce.png",
+          "sha256": "3d48c1d641359b2fe97500f2f9fb17cf883ee5c48ab510a65e5632d3420c5658"
+        },
+        "content_sha256": "73a93cbd5417294b2fcc642cca28e47115d2a904e99061318980043df9011d53"
+      },
+      "allowed_region": {
+        "path": "assets/region-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875-0bb1468e47b20a9fa008a3a2cd8e734b42f11131cdaf34520dbc3570fe8299f0.npz",
+        "sha256": "b3b918eb636432daaafb30951b8a00c4154a7334e8f5773e66169b3ab1d833fd"
+      },
+      "display_window": [
+        -1024.0,
+        403.570000000007
+      ],
+      "lesion": {
+        "id": "colon_207-lesion-1",
+        "source_label": 1,
+        "candidate_label": 1,
+        "localization_source": "MSD Task10_Colon",
+        "source_finding": {
+          "status": "present",
+          "basis": "MSD Task10_Colon 训练标注在该轴位切片上的最大二维 8 连通分量"
+        },
+        "spacing_mm": [
+          0.7792969942092896,
+          0.7792969942092896
+        ],
+        "source_diameter_mm": 56.760432402327375,
+        "candidate_diameter_mm": 58.00399193777381,
+        "source_area_mm2": 1801.8703899798404,
+        "candidate_area_mm2": 1833.4501878493895
+      },
+      "method": {
+        "name": "mscea",
+        "parameters": {
+          "budget": 60,
+          "population_size": 10,
+          "alpha": 0.001953125,
+          "top_k": 1,
+          "n_controls": 8,
+          "max_displacement_px": 3,
+          "margin_px": 6
+        },
+        "seed": 11,
+        "effective_alpha": 0.001953125,
+        "initial_microscale_radius_rc": [
+          1,
+          1
+        ],
+        "controls_rc": [
+          [
+            279,
+            213
+          ],
+          [
+            268,
+            141
+          ],
+          [
+            305,
+            171
+          ],
+          [
+            247,
+            181
+          ],
+          [
+            293,
+            148
+          ],
+          [
+            290,
+            191
+          ],
+          [
+            271,
+            176
+          ],
+          [
+            251,
+            158
+          ]
+        ],
+        "candidate_controls_rc": [
+          [
+            278,
+            214
+          ],
+          [
+            270,
+            140
+          ],
+          [
+            306,
+            171
+          ],
+          [
+            247,
+            180
+          ],
+          [
+            294,
+            148
+          ],
+          [
+            290,
+            190
+          ],
+          [
+            270,
+            176
+          ],
+          [
+            251,
+            158
+          ]
+        ],
+        "control_min_rc": [
+          [
+            276,
+            210
+          ],
+          [
+            265,
+            138
+          ],
+          [
+            302,
+            168
+          ],
+          [
+            244,
+            178
+          ],
+          [
+            290,
+            145
+          ],
+          [
+            287,
+            188
+          ],
+          [
+            268,
+            173
+          ],
+          [
+            248,
+            155
+          ]
+        ],
+        "control_max_rc": [
+          [
+            282,
+            216
+          ],
+          [
+            271,
+            144
+          ],
+          [
+            308,
+            174
+          ],
+          [
+            250,
+            184
+          ],
+          [
+            296,
+            151
+          ],
+          [
+            293,
+            194
+          ],
+          [
+            274,
+            179
+          ],
+          [
+            254,
+            161
+          ]
+        ],
+        "objective": -0.006440464553563174,
+        "violation": 0.0,
+        "evaluations": 60
+      },
+      "changes": {
+        "changed_image_pixels": 4406,
+        "changed_target_mask_pixels": 106,
+        "outside_allowed_image_pixels": 0,
+        "outside_allowed_mask_pixels": 0,
+        "protected_image_pixels": 0,
+        "target_overlap_protected_pixels": 0,
+        "long_diameter_delta_mm": 1.2435595354464368
+      },
+      "counts": {
+        "candidates": 1,
+        "changed_candidates": 1
+      },
+      "unchanged": false,
+      "qualification": {
+        "quantitative": "pass",
+        "independent_review": "pending",
+        "unverified_qualitative_or_batch_rules": []
+      }
+    },
+    {
+      "candidate_id": "719acd5c9c7c77883134cdfd83f81d6120eb63b95fc452b04e8d759cff920e26",
+      "tendency_id": "example-size",
+      "material_id": "colon_207-axial-36",
+      "tendency": {
+        "id": "example-size",
+        "version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+        "source": {
+          "id": "example-size",
+          "originalText": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+          "provenance": {
+            "kind": "engineering_example",
+            "reference": "T3 多病例工程对照以同层目标分量原样长径加 0.5–2.0 mm 固定闭区间"
+          }
+        },
+        "original_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+        "adopted_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+        "rules": [
+          {
+            "id": "example-size-diameter",
+            "kind": "measurement_range",
+            "metric": "max_axial_diameter",
+            "interval": {
+              "lower": 57.260432402327375,
+              "upper": 58.760432402327375,
+              "unit": "mm",
+              "closed": true
+            },
+            "tendencyId": "example-size",
+            "tendencyVersion": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+            "schemaVersion": "t3-example-rules-1",
+            "engineeringOnly": true
+          }
+        ],
+        "t4_review_rule_ids": []
+      },
+      "binding": {
+        "task_id": "msd-colon-207-single-slice",
+        "config_id": "msd-colon-207-single-slice",
+        "config_revision": 1,
+        "config_digest": "121fef02b1d5c8749b35489d648038943db29effccc8d4171980724af6803d75",
+        "evidence_version": "754fe63506936fbfddd433cba1eba644dd10052ed05a89bea9378fe40239e940",
+        "model_version": "t3-example-rules-1",
+        "rules_version": "751cc96c3a3c91ebbbc31766efdd14cd13f7176b3fa7b42ec9a3ca8d78071467"
+      },
+      "engineering_only": true,
+      "batch_id": null,
+      "round_id": null,
+      "run_id": "902ebe61583fd75b96fc1a7083cbcd8bb3c1cd0ade96b700b71f3f1533a2e5e7",
+      "original": {
+        "slice": {
+          "path": "assets/source-059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8.npz",
+          "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+        },
+        "overlay": {
+          "path": "assets/source-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875.png",
+          "sha256": "a251459616116e0613f35bf359383e5463d3f3c2ee27768bf03b55d1688c9f8b"
+        },
+        "description": null,
+        "material_kind": "annotated_axial_ct",
+        "provenance": {
+          "dataset": "Medical Segmentation Decathlon, Task10_Colon",
+          "provider": "Memorial Sloan Kettering Cancer Center",
+          "official_release": "1.0 06/08/2018",
+          "official_registry": "https://registry.opendata.aws/msd/",
+          "citation": "Antonelli et al. The Medical Segmentation Decathlon. Nature Communications 13, 4128 (2022).",
+          "citation_url": "https://doi.org/10.1038/s41467-022-30695-9",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modifications": "从同网格体数据抽取一个轴位平面，CT 和标注同步转置及翻转。CT 保留输入强度精度。原二值分割转为连通分量编号，目标为 1。该切片派生数据沿用 CC BY-SA 4.0。",
+          "archive": {
+            "url": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task10_Colon.tar",
+            "etag": "\"6b639adce21b4e4fffc3b61ee5682559-745\"",
+            "version_id": "ex4QMP5cErA.m.bE_IPN8xacTja3qjd3",
+            "size_bytes": 6242760704,
+            "members": {
+              "dataset": {
+                "local_name": "dataset.json",
+                "member_name": "Task10_Colon/dataset.json",
+                "inclusive_byte_range": [
+                  7680,
+                  19804
+                ],
+                "size_bytes": 12125,
+                "sha256": "bd77b3c4c07e149b194f9ea969c7ba07a13cbaecd483b2bbb72b185799e3ff54",
+                "tar_header_byte_offset": 7168
+              },
+              "image": {
+                "local_name": "image-colon_207.nii.gz",
+                "member_name": "Task10_Colon/imagesTr/colon_207.nii.gz",
+                "inclusive_byte_range": [
+                  2074280448,
+                  2101747739
+                ],
+                "size_bytes": 27467292,
+                "sha256": "5118581f34a0ef784ffd4a7ef14ef167c4e0dd24c219c8ccd9602a6e31677fd5",
+                "tar_header_byte_offset": 2074279936
+              },
+              "label": {
+                "local_name": "label-colon_207.nii.gz",
+                "member_name": "Task10_Colon/labelsTr/colon_207.nii.gz",
+                "inclusive_byte_range": [
+                  6228659200,
+                  6228748082
+                ],
+                "size_bytes": 88883,
+                "sha256": "551a4c5283ffe2d2f1373f5030c64ce730ac52cd14d0c9ff45f1e6943950f336",
+                "tar_header_byte_offset": 6228658688
+              }
+            }
+          },
+          "case_id": "colon_207",
+          "case_number": 207,
+          "training_entry_zero_based_index": 1,
+          "training_entry": {
+            "image": "./imagesTr/colon_207.nii.gz",
+            "label": "./labelsTr/colon_207.nii.gz"
+          },
+          "slice": {
+            "path": "slice.npz",
+            "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8",
+            "selection": "比较所有轴位层的正标注面积，取最大值，平局取 RAS 体素层索引较低者。选中层内取最大 8 连通分量，平局取输出行优先扫描较早者。",
+            "axial_index_zero_based": 36,
+            "maximum_area_tied_indices_zero_based": [
+              36
+            ],
+            "annotated_pixels": 2967,
+            "annotated_area_mm2": 1801.8703899798404,
+            "component_sizes_in_label_order": [
+              2967
+            ],
+            "target_label": 1,
+            "protected_labels": [],
+            "source_shape_ijk": [
+              512,
+              512,
+              84
+            ],
+            "shape_rc": [
+              512,
+              512
+            ],
+            "nifti_xyz_unit": "mm",
+            "original_axis_codes_ijk": [
+              "R",
+              "A",
+              "S"
+            ],
+            "canonical_axis_codes_ijk": [
+              "R",
+              "A",
+              "S"
+            ],
+            "display_axis_codes_rck": [
+              "P",
+              "L",
+              "S"
+            ],
+            "source_spacing_mm_ijk": [
+              0.7792969942092896,
+              0.7792969942092896,
+              5.0
+            ],
+            "spacing_mm_rc": [
+              0.7792969942092896,
+              0.7792969942092896
+            ],
+            "source_image_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "source_label_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "source_affine_max_abs_difference": 0.0,
+            "source_transform_codes_qform_sform": {
+              "image": [
+                1,
+                1
+              ],
+              "label": [
+                1,
+                1
+              ]
+            },
+            "canonical_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_rck_to_original_ijk": [
+              [
+                0.0,
+                -1.0,
+                0.0,
+                511.0
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0,
+                511.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_rck_to_ras_mm": [
+              [
+                0.0,
+                -0.7792969942092896,
+                0.0,
+                203.11000049114227
+              ],
+              [
+                -0.7792969942092896,
+                0.0,
+                0.0,
+                385.6099852323532
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "axial_position_ras_s_mm": 974.5,
+            "image_dtype": "float32",
+            "source_image_nifti_scaling": [
+              1.0,
+              0.0
+            ],
+            "image_intensity_range": [
+              -1024.0,
+              1190.0
+            ]
+          },
+          "baseline_measurement": {
+            "definition": "同一标注病灶二维外轮廓上任意两前景像素中心的最大欧氏距离，行列分别按毫米间距换算。",
+            "diameter_mm": 56.760432402327375,
+            "independent_method": "提取四邻域像素轮廓，穷举所有点对后以实际 RAS 毫米坐标复核最长点对。",
+            "independent_diameter_mm": 56.760432402327375,
+            "endpoint_world_distance_mm": 56.760432402327375,
+            "contour_pixels": 194,
+            "endpoints_rc": [
+              [
+                268,
+                141
+              ],
+              [
+                279,
+                213
+              ]
+            ],
+            "endpoints_original_ijk": [
+              [
+                370,
+                243,
+                36
+              ],
+              [
+                298,
+                232,
+                36
+              ]
+            ],
+            "endpoints_ras_mm": [
+              [
+                93.22912430763245,
+                176.7583907842636,
+                974.5
+              ],
+              [
+                37.1197407245636,
+                168.18612384796143,
+                974.5
+              ]
+            ]
+          },
+          "prespecified_comparison": {
+            "purpose": "固定真实病例轴位层的三法工程对照。区间和搜索参数在运行搜索前设定。",
+            "closed_interval_mm": [
+              57.260432402327375,
+              58.760432402327375
+            ],
+            "interval_from_baseline_increment_mm": [
+              0.5,
+              2.0
+            ],
+            "methods": [
+              "mhoa",
+              "mscea",
+              "hybrid"
+            ],
+            "includes_identity_control": true,
+            "evaluations_per_method_seed": 60,
+            "population_size": 10,
+            "top_k_per_method_seed": 1,
+            "seeds": [
+              11,
+              23,
+              37
+            ],
+            "n_controls": 8,
+            "max_displacement_px_per_axis": 3,
+            "margin_px": 6,
+            "mscea_hybrid_initial_radius_px": 1,
+            "mscea_hybrid_alpha": 0.001953125,
+            "alpha_normalization_canvas_px_rc": [
+              512,
+              512
+            ],
+            "alpha_reason": "沿用首例预设 α=1/512，512×512 输入的两轴初始半径均为 1 像素，每轴硬界为 3 像素。",
+            "numeric_threads": {
+              "OPENBLAS_NUM_THREADS": 1,
+              "OMP_NUM_THREADS": 1
+            }
+          },
+          "case_key": "colon_207"
+        },
+        "t2_reference": null,
+        "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+      },
+      "candidate": {
+        "slice": {
+          "path": "assets/719acd5c9c7c77883134cdfd83f81d6120eb63b95fc452b04e8d759cff920e26.npz",
+          "sha256": "705ffab5d5d3331a13ddccc9164cc5c362e13774f2e0696521e4a1f0d564d131"
+        },
+        "overlay": {
+          "path": "assets/719acd5c9c7c77883134cdfd83f81d6120eb63b95fc452b04e8d759cff920e26.png",
+          "sha256": "560e91ab7d103e864bdd58890fa01323d4216987cfbb38afc6492bb665ea01ab"
+        },
+        "content_sha256": "dfafc32527bde710280bff366a5e95c0feb23b6e4e2b7d84225dd09f70231edc"
+      },
+      "allowed_region": {
+        "path": "assets/region-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875-0bb1468e47b20a9fa008a3a2cd8e734b42f11131cdaf34520dbc3570fe8299f0.npz",
+        "sha256": "b3b918eb636432daaafb30951b8a00c4154a7334e8f5773e66169b3ab1d833fd"
+      },
+      "display_window": [
+        -1024.0,
+        403.570000000007
+      ],
+      "lesion": {
+        "id": "colon_207-lesion-1",
+        "source_label": 1,
+        "candidate_label": 1,
+        "localization_source": "MSD Task10_Colon",
+        "source_finding": {
+          "status": "present",
+          "basis": "MSD Task10_Colon 训练标注在该轴位切片上的最大二维 8 连通分量"
+        },
+        "spacing_mm": [
+          0.7792969942092896,
+          0.7792969942092896
+        ],
+        "source_diameter_mm": 56.760432402327375,
+        "candidate_diameter_mm": 58.00399193777381,
+        "source_area_mm2": 1801.8703899798404,
+        "candidate_area_mm2": 1830.4136688234712
+      },
+      "method": {
+        "name": "mscea",
+        "parameters": {
+          "budget": 60,
+          "population_size": 10,
+          "alpha": 0.001953125,
+          "top_k": 1,
+          "n_controls": 8,
+          "max_displacement_px": 3,
+          "margin_px": 6
+        },
+        "seed": 23,
+        "effective_alpha": 0.001953125,
+        "initial_microscale_radius_rc": [
+          1,
+          1
+        ],
+        "controls_rc": [
+          [
+            279,
+            213
+          ],
+          [
+            268,
+            141
+          ],
+          [
+            305,
+            171
+          ],
+          [
+            247,
+            181
+          ],
+          [
+            293,
+            148
+          ],
+          [
+            290,
+            191
+          ],
+          [
+            271,
+            176
+          ],
+          [
+            251,
+            158
+          ]
+        ],
+        "candidate_controls_rc": [
+          [
+            278,
+            214
+          ],
+          [
+            270,
+            140
+          ],
+          [
+            306,
+            172
+          ],
+          [
+            248,
+            181
+          ],
+          [
+            293,
+            149
+          ],
+          [
+            290,
+            192
+          ],
+          [
+            270,
+            176
+          ],
+          [
+            250,
+            159
+          ]
+        ],
+        "control_min_rc": [
+          [
+            276,
+            210
+          ],
+          [
+            265,
+            138
+          ],
+          [
+            302,
+            168
+          ],
+          [
+            244,
+            178
+          ],
+          [
+            290,
+            145
+          ],
+          [
+            287,
+            188
+          ],
+          [
+            268,
+            173
+          ],
+          [
+            248,
+            155
+          ]
+        ],
+        "control_max_rc": [
+          [
+            282,
+            216
+          ],
+          [
+            271,
+            144
+          ],
+          [
+            308,
+            174
+          ],
+          [
+            250,
+            184
+          ],
+          [
+            296,
+            151
+          ],
+          [
+            293,
+            194
+          ],
+          [
+            274,
+            179
+          ],
+          [
+            254,
+            161
+          ]
+        ],
+        "objective": -0.006440464553563174,
+        "violation": 0.0,
+        "evaluations": 60
+      },
+      "changes": {
+        "changed_image_pixels": 4407,
+        "changed_target_mask_pixels": 143,
+        "outside_allowed_image_pixels": 0,
+        "outside_allowed_mask_pixels": 0,
+        "protected_image_pixels": 0,
+        "target_overlap_protected_pixels": 0,
+        "long_diameter_delta_mm": 1.2435595354464368
+      },
+      "counts": {
+        "candidates": 1,
+        "changed_candidates": 1
+      },
+      "unchanged": false,
+      "qualification": {
+        "quantitative": "pass",
+        "independent_review": "pending",
+        "unverified_qualitative_or_batch_rules": []
+      }
+    },
+    {
+      "candidate_id": "f5bc769d9b5bb47ff2628e144d12fbcb1d8a6ed3426eca46bb7bb5e071567908",
+      "tendency_id": "example-size",
+      "material_id": "colon_207-axial-36",
+      "tendency": {
+        "id": "example-size",
+        "version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+        "source": {
+          "id": "example-size",
+          "originalText": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+          "provenance": {
+            "kind": "engineering_example",
+            "reference": "T3 多病例工程对照以同层目标分量原样长径加 0.5–2.0 mm 固定闭区间"
+          }
+        },
+        "original_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+        "adopted_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+        "rules": [
+          {
+            "id": "example-size-diameter",
+            "kind": "measurement_range",
+            "metric": "max_axial_diameter",
+            "interval": {
+              "lower": 57.260432402327375,
+              "upper": 58.760432402327375,
+              "unit": "mm",
+              "closed": true
+            },
+            "tendencyId": "example-size",
+            "tendencyVersion": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+            "schemaVersion": "t3-example-rules-1",
+            "engineeringOnly": true
+          }
+        ],
+        "t4_review_rule_ids": []
+      },
+      "binding": {
+        "task_id": "msd-colon-207-single-slice",
+        "config_id": "msd-colon-207-single-slice",
+        "config_revision": 1,
+        "config_digest": "121fef02b1d5c8749b35489d648038943db29effccc8d4171980724af6803d75",
+        "evidence_version": "754fe63506936fbfddd433cba1eba644dd10052ed05a89bea9378fe40239e940",
+        "model_version": "t3-example-rules-1",
+        "rules_version": "751cc96c3a3c91ebbbc31766efdd14cd13f7176b3fa7b42ec9a3ca8d78071467"
+      },
+      "engineering_only": true,
+      "batch_id": null,
+      "round_id": null,
+      "run_id": "ebe22a3332843398d42644c6e7637a4c44ea0c1411359ba178f3e5cf1cb3b4f1",
+      "original": {
+        "slice": {
+          "path": "assets/source-059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8.npz",
+          "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+        },
+        "overlay": {
+          "path": "assets/source-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875.png",
+          "sha256": "a251459616116e0613f35bf359383e5463d3f3c2ee27768bf03b55d1688c9f8b"
+        },
+        "description": null,
+        "material_kind": "annotated_axial_ct",
+        "provenance": {
+          "dataset": "Medical Segmentation Decathlon, Task10_Colon",
+          "provider": "Memorial Sloan Kettering Cancer Center",
+          "official_release": "1.0 06/08/2018",
+          "official_registry": "https://registry.opendata.aws/msd/",
+          "citation": "Antonelli et al. The Medical Segmentation Decathlon. Nature Communications 13, 4128 (2022).",
+          "citation_url": "https://doi.org/10.1038/s41467-022-30695-9",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modifications": "从同网格体数据抽取一个轴位平面，CT 和标注同步转置及翻转。CT 保留输入强度精度。原二值分割转为连通分量编号，目标为 1。该切片派生数据沿用 CC BY-SA 4.0。",
+          "archive": {
+            "url": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task10_Colon.tar",
+            "etag": "\"6b639adce21b4e4fffc3b61ee5682559-745\"",
+            "version_id": "ex4QMP5cErA.m.bE_IPN8xacTja3qjd3",
+            "size_bytes": 6242760704,
+            "members": {
+              "dataset": {
+                "local_name": "dataset.json",
+                "member_name": "Task10_Colon/dataset.json",
+                "inclusive_byte_range": [
+                  7680,
+                  19804
+                ],
+                "size_bytes": 12125,
+                "sha256": "bd77b3c4c07e149b194f9ea969c7ba07a13cbaecd483b2bbb72b185799e3ff54",
+                "tar_header_byte_offset": 7168
+              },
+              "image": {
+                "local_name": "image-colon_207.nii.gz",
+                "member_name": "Task10_Colon/imagesTr/colon_207.nii.gz",
+                "inclusive_byte_range": [
+                  2074280448,
+                  2101747739
+                ],
+                "size_bytes": 27467292,
+                "sha256": "5118581f34a0ef784ffd4a7ef14ef167c4e0dd24c219c8ccd9602a6e31677fd5",
+                "tar_header_byte_offset": 2074279936
+              },
+              "label": {
+                "local_name": "label-colon_207.nii.gz",
+                "member_name": "Task10_Colon/labelsTr/colon_207.nii.gz",
+                "inclusive_byte_range": [
+                  6228659200,
+                  6228748082
+                ],
+                "size_bytes": 88883,
+                "sha256": "551a4c5283ffe2d2f1373f5030c64ce730ac52cd14d0c9ff45f1e6943950f336",
+                "tar_header_byte_offset": 6228658688
+              }
+            }
+          },
+          "case_id": "colon_207",
+          "case_number": 207,
+          "training_entry_zero_based_index": 1,
+          "training_entry": {
+            "image": "./imagesTr/colon_207.nii.gz",
+            "label": "./labelsTr/colon_207.nii.gz"
+          },
+          "slice": {
+            "path": "slice.npz",
+            "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8",
+            "selection": "比较所有轴位层的正标注面积，取最大值，平局取 RAS 体素层索引较低者。选中层内取最大 8 连通分量，平局取输出行优先扫描较早者。",
+            "axial_index_zero_based": 36,
+            "maximum_area_tied_indices_zero_based": [
+              36
+            ],
+            "annotated_pixels": 2967,
+            "annotated_area_mm2": 1801.8703899798404,
+            "component_sizes_in_label_order": [
+              2967
+            ],
+            "target_label": 1,
+            "protected_labels": [],
+            "source_shape_ijk": [
+              512,
+              512,
+              84
+            ],
+            "shape_rc": [
+              512,
+              512
+            ],
+            "nifti_xyz_unit": "mm",
+            "original_axis_codes_ijk": [
+              "R",
+              "A",
+              "S"
+            ],
+            "canonical_axis_codes_ijk": [
+              "R",
+              "A",
+              "S"
+            ],
+            "display_axis_codes_rck": [
+              "P",
+              "L",
+              "S"
+            ],
+            "source_spacing_mm_ijk": [
+              0.7792969942092896,
+              0.7792969942092896,
+              5.0
+            ],
+            "spacing_mm_rc": [
+              0.7792969942092896,
+              0.7792969942092896
+            ],
+            "source_image_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "source_label_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "source_affine_max_abs_difference": 0.0,
+            "source_transform_codes_qform_sform": {
+              "image": [
+                1,
+                1
+              ],
+              "label": [
+                1,
+                1
+              ]
+            },
+            "canonical_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_rck_to_original_ijk": [
+              [
+                0.0,
+                -1.0,
+                0.0,
+                511.0
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0,
+                511.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_rck_to_ras_mm": [
+              [
+                0.0,
+                -0.7792969942092896,
+                0.0,
+                203.11000049114227
+              ],
+              [
+                -0.7792969942092896,
+                0.0,
+                0.0,
+                385.6099852323532
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "axial_position_ras_s_mm": 974.5,
+            "image_dtype": "float32",
+            "source_image_nifti_scaling": [
+              1.0,
+              0.0
+            ],
+            "image_intensity_range": [
+              -1024.0,
+              1190.0
+            ]
+          },
+          "baseline_measurement": {
+            "definition": "同一标注病灶二维外轮廓上任意两前景像素中心的最大欧氏距离，行列分别按毫米间距换算。",
+            "diameter_mm": 56.760432402327375,
+            "independent_method": "提取四邻域像素轮廓，穷举所有点对后以实际 RAS 毫米坐标复核最长点对。",
+            "independent_diameter_mm": 56.760432402327375,
+            "endpoint_world_distance_mm": 56.760432402327375,
+            "contour_pixels": 194,
+            "endpoints_rc": [
+              [
+                268,
+                141
+              ],
+              [
+                279,
+                213
+              ]
+            ],
+            "endpoints_original_ijk": [
+              [
+                370,
+                243,
+                36
+              ],
+              [
+                298,
+                232,
+                36
+              ]
+            ],
+            "endpoints_ras_mm": [
+              [
+                93.22912430763245,
+                176.7583907842636,
+                974.5
+              ],
+              [
+                37.1197407245636,
+                168.18612384796143,
+                974.5
+              ]
+            ]
+          },
+          "prespecified_comparison": {
+            "purpose": "固定真实病例轴位层的三法工程对照。区间和搜索参数在运行搜索前设定。",
+            "closed_interval_mm": [
+              57.260432402327375,
+              58.760432402327375
+            ],
+            "interval_from_baseline_increment_mm": [
+              0.5,
+              2.0
+            ],
+            "methods": [
+              "mhoa",
+              "mscea",
+              "hybrid"
+            ],
+            "includes_identity_control": true,
+            "evaluations_per_method_seed": 60,
+            "population_size": 10,
+            "top_k_per_method_seed": 1,
+            "seeds": [
+              11,
+              23,
+              37
+            ],
+            "n_controls": 8,
+            "max_displacement_px_per_axis": 3,
+            "margin_px": 6,
+            "mscea_hybrid_initial_radius_px": 1,
+            "mscea_hybrid_alpha": 0.001953125,
+            "alpha_normalization_canvas_px_rc": [
+              512,
+              512
+            ],
+            "alpha_reason": "沿用首例预设 α=1/512，512×512 输入的两轴初始半径均为 1 像素，每轴硬界为 3 像素。",
+            "numeric_threads": {
+              "OPENBLAS_NUM_THREADS": 1,
+              "OMP_NUM_THREADS": 1
+            }
+          },
+          "case_key": "colon_207"
+        },
+        "t2_reference": null,
+        "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+      },
+      "candidate": {
+        "slice": {
+          "path": "assets/f5bc769d9b5bb47ff2628e144d12fbcb1d8a6ed3426eca46bb7bb5e071567908.npz",
+          "sha256": "1340d5adc217ecdedd0d79cc3aaa796f3c2c4974aabc511a40402d8176552465"
+        },
+        "overlay": {
+          "path": "assets/f5bc769d9b5bb47ff2628e144d12fbcb1d8a6ed3426eca46bb7bb5e071567908.png",
+          "sha256": "0866248ac28f615d4a87f3151c89fced6a1250a4b4326d749c8ad22316cfa438"
+        },
+        "content_sha256": "291aff43fe39dd376aef3c53c976abece00b9dc6b3f74304d753b3723d93380a"
+      },
+      "allowed_region": {
+        "path": "assets/region-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875-0bb1468e47b20a9fa008a3a2cd8e734b42f11131cdaf34520dbc3570fe8299f0.npz",
+        "sha256": "b3b918eb636432daaafb30951b8a00c4154a7334e8f5773e66169b3ab1d833fd"
+      },
+      "display_window": [
+        -1024.0,
+        403.570000000007
+      ],
+      "lesion": {
+        "id": "colon_207-lesion-1",
+        "source_label": 1,
+        "candidate_label": 1,
+        "localization_source": "MSD Task10_Colon",
+        "source_finding": {
+          "status": "present",
+          "basis": "MSD Task10_Colon 训练标注在该轴位切片上的最大二维 8 连通分量"
+        },
+        "spacing_mm": [
+          0.7792969942092896,
+          0.7792969942092896
+        ],
+        "source_diameter_mm": 56.760432402327375,
+        "candidate_diameter_mm": 58.00399193777381,
+        "source_area_mm2": 1801.8703899798404,
+        "candidate_area_mm2": 1899.0389988092218
+      },
+      "method": {
+        "name": "mscea",
+        "parameters": {
+          "budget": 60,
+          "population_size": 10,
+          "alpha": 0.001953125,
+          "top_k": 1,
+          "n_controls": 8,
+          "max_displacement_px": 3,
+          "margin_px": 6
+        },
+        "seed": 37,
+        "effective_alpha": 0.001953125,
+        "initial_microscale_radius_rc": [
+          1,
+          1
+        ],
+        "controls_rc": [
+          [
+            279,
+            213
+          ],
+          [
+            268,
+            141
+          ],
+          [
+            305,
+            171
+          ],
+          [
+            247,
+            181
+          ],
+          [
+            293,
+            148
+          ],
+          [
+            290,
+            191
+          ],
+          [
+            271,
+            176
+          ],
+          [
+            251,
+            158
+          ]
+        ],
+        "candidate_controls_rc": [
+          [
+            277,
+            214
+          ],
+          [
+            269,
+            140
+          ],
+          [
+            304,
+            170
+          ],
+          [
+            246,
+            184
+          ],
+          [
+            294,
+            148
+          ],
+          [
+            293,
+            192
+          ],
+          [
+            272,
+            178
+          ],
+          [
+            251,
+            157
+          ]
+        ],
+        "control_min_rc": [
+          [
+            276,
+            210
+          ],
+          [
+            265,
+            138
+          ],
+          [
+            302,
+            168
+          ],
+          [
+            244,
+            178
+          ],
+          [
+            290,
+            145
+          ],
+          [
+            287,
+            188
+          ],
+          [
+            268,
+            173
+          ],
+          [
+            248,
+            155
+          ]
+        ],
+        "control_max_rc": [
+          [
+            282,
+            216
+          ],
+          [
+            271,
+            144
+          ],
+          [
+            308,
+            174
+          ],
+          [
+            250,
+            184
+          ],
+          [
+            296,
+            151
+          ],
+          [
+            293,
+            194
+          ],
+          [
+            274,
+            179
+          ],
+          [
+            254,
+            161
+          ]
+        ],
+        "objective": -0.006440464553563174,
+        "violation": 0.0,
+        "evaluations": 60
+      },
+      "changes": {
+        "changed_image_pixels": 4407,
+        "changed_target_mask_pixels": 216,
+        "outside_allowed_image_pixels": 0,
+        "outside_allowed_mask_pixels": 0,
+        "protected_image_pixels": 0,
+        "target_overlap_protected_pixels": 0,
+        "long_diameter_delta_mm": 1.2435595354464368
+      },
+      "counts": {
+        "candidates": 1,
+        "changed_candidates": 1
+      },
+      "unchanged": false,
+      "qualification": {
+        "quantitative": "pass",
+        "independent_review": "pending",
+        "unverified_qualitative_or_batch_rules": []
+      }
+    },
+    {
+      "candidate_id": "f4bec4226f3ff75bae4ad2645aeda6692dc9a360c07fc4e07a702c5b8697b63a",
+      "tendency_id": "example-size",
+      "material_id": "colon_207-axial-36",
+      "tendency": {
+        "id": "example-size",
+        "version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+        "source": {
+          "id": "example-size",
+          "originalText": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+          "provenance": {
+            "kind": "engineering_example",
+            "reference": "T3 多病例工程对照以同层目标分量原样长径加 0.5–2.0 mm 固定闭区间"
+          }
+        },
+        "original_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+        "adopted_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+        "rules": [
+          {
+            "id": "example-size-diameter",
+            "kind": "measurement_range",
+            "metric": "max_axial_diameter",
+            "interval": {
+              "lower": 57.260432402327375,
+              "upper": 58.760432402327375,
+              "unit": "mm",
+              "closed": true
+            },
+            "tendencyId": "example-size",
+            "tendencyVersion": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+            "schemaVersion": "t3-example-rules-1",
+            "engineeringOnly": true
+          }
+        ],
+        "t4_review_rule_ids": []
+      },
+      "binding": {
+        "task_id": "msd-colon-207-single-slice",
+        "config_id": "msd-colon-207-single-slice",
+        "config_revision": 1,
+        "config_digest": "121fef02b1d5c8749b35489d648038943db29effccc8d4171980724af6803d75",
+        "evidence_version": "754fe63506936fbfddd433cba1eba644dd10052ed05a89bea9378fe40239e940",
+        "model_version": "t3-example-rules-1",
+        "rules_version": "751cc96c3a3c91ebbbc31766efdd14cd13f7176b3fa7b42ec9a3ca8d78071467"
+      },
+      "engineering_only": true,
+      "batch_id": null,
+      "round_id": null,
+      "run_id": "ae92736080a3467f26eeb49241f89e56fcc98a8fb6a79e363e94c7f7b0be5121",
+      "original": {
+        "slice": {
+          "path": "assets/source-059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8.npz",
+          "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+        },
+        "overlay": {
+          "path": "assets/source-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875.png",
+          "sha256": "a251459616116e0613f35bf359383e5463d3f3c2ee27768bf03b55d1688c9f8b"
+        },
+        "description": null,
+        "material_kind": "annotated_axial_ct",
+        "provenance": {
+          "dataset": "Medical Segmentation Decathlon, Task10_Colon",
+          "provider": "Memorial Sloan Kettering Cancer Center",
+          "official_release": "1.0 06/08/2018",
+          "official_registry": "https://registry.opendata.aws/msd/",
+          "citation": "Antonelli et al. The Medical Segmentation Decathlon. Nature Communications 13, 4128 (2022).",
+          "citation_url": "https://doi.org/10.1038/s41467-022-30695-9",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modifications": "从同网格体数据抽取一个轴位平面，CT 和标注同步转置及翻转。CT 保留输入强度精度。原二值分割转为连通分量编号，目标为 1。该切片派生数据沿用 CC BY-SA 4.0。",
+          "archive": {
+            "url": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task10_Colon.tar",
+            "etag": "\"6b639adce21b4e4fffc3b61ee5682559-745\"",
+            "version_id": "ex4QMP5cErA.m.bE_IPN8xacTja3qjd3",
+            "size_bytes": 6242760704,
+            "members": {
+              "dataset": {
+                "local_name": "dataset.json",
+                "member_name": "Task10_Colon/dataset.json",
+                "inclusive_byte_range": [
+                  7680,
+                  19804
+                ],
+                "size_bytes": 12125,
+                "sha256": "bd77b3c4c07e149b194f9ea969c7ba07a13cbaecd483b2bbb72b185799e3ff54",
+                "tar_header_byte_offset": 7168
+              },
+              "image": {
+                "local_name": "image-colon_207.nii.gz",
+                "member_name": "Task10_Colon/imagesTr/colon_207.nii.gz",
+                "inclusive_byte_range": [
+                  2074280448,
+                  2101747739
+                ],
+                "size_bytes": 27467292,
+                "sha256": "5118581f34a0ef784ffd4a7ef14ef167c4e0dd24c219c8ccd9602a6e31677fd5",
+                "tar_header_byte_offset": 2074279936
+              },
+              "label": {
+                "local_name": "label-colon_207.nii.gz",
+                "member_name": "Task10_Colon/labelsTr/colon_207.nii.gz",
+                "inclusive_byte_range": [
+                  6228659200,
+                  6228748082
+                ],
+                "size_bytes": 88883,
+                "sha256": "551a4c5283ffe2d2f1373f5030c64ce730ac52cd14d0c9ff45f1e6943950f336",
+                "tar_header_byte_offset": 6228658688
+              }
+            }
+          },
+          "case_id": "colon_207",
+          "case_number": 207,
+          "training_entry_zero_based_index": 1,
+          "training_entry": {
+            "image": "./imagesTr/colon_207.nii.gz",
+            "label": "./labelsTr/colon_207.nii.gz"
+          },
+          "slice": {
+            "path": "slice.npz",
+            "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8",
+            "selection": "比较所有轴位层的正标注面积，取最大值，平局取 RAS 体素层索引较低者。选中层内取最大 8 连通分量，平局取输出行优先扫描较早者。",
+            "axial_index_zero_based": 36,
+            "maximum_area_tied_indices_zero_based": [
+              36
+            ],
+            "annotated_pixels": 2967,
+            "annotated_area_mm2": 1801.8703899798404,
+            "component_sizes_in_label_order": [
+              2967
+            ],
+            "target_label": 1,
+            "protected_labels": [],
+            "source_shape_ijk": [
+              512,
+              512,
+              84
+            ],
+            "shape_rc": [
+              512,
+              512
+            ],
+            "nifti_xyz_unit": "mm",
+            "original_axis_codes_ijk": [
+              "R",
+              "A",
+              "S"
+            ],
+            "canonical_axis_codes_ijk": [
+              "R",
+              "A",
+              "S"
+            ],
+            "display_axis_codes_rck": [
+              "P",
+              "L",
+              "S"
+            ],
+            "source_spacing_mm_ijk": [
+              0.7792969942092896,
+              0.7792969942092896,
+              5.0
+            ],
+            "spacing_mm_rc": [
+              0.7792969942092896,
+              0.7792969942092896
+            ],
+            "source_image_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "source_label_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "source_affine_max_abs_difference": 0.0,
+            "source_transform_codes_qform_sform": {
+              "image": [
+                1,
+                1
+              ],
+              "label": [
+                1,
+                1
+              ]
+            },
+            "canonical_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_rck_to_original_ijk": [
+              [
+                0.0,
+                -1.0,
+                0.0,
+                511.0
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0,
+                511.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_rck_to_ras_mm": [
+              [
+                0.0,
+                -0.7792969942092896,
+                0.0,
+                203.11000049114227
+              ],
+              [
+                -0.7792969942092896,
+                0.0,
+                0.0,
+                385.6099852323532
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "axial_position_ras_s_mm": 974.5,
+            "image_dtype": "float32",
+            "source_image_nifti_scaling": [
+              1.0,
+              0.0
+            ],
+            "image_intensity_range": [
+              -1024.0,
+              1190.0
+            ]
+          },
+          "baseline_measurement": {
+            "definition": "同一标注病灶二维外轮廓上任意两前景像素中心的最大欧氏距离，行列分别按毫米间距换算。",
+            "diameter_mm": 56.760432402327375,
+            "independent_method": "提取四邻域像素轮廓，穷举所有点对后以实际 RAS 毫米坐标复核最长点对。",
+            "independent_diameter_mm": 56.760432402327375,
+            "endpoint_world_distance_mm": 56.760432402327375,
+            "contour_pixels": 194,
+            "endpoints_rc": [
+              [
+                268,
+                141
+              ],
+              [
+                279,
+                213
+              ]
+            ],
+            "endpoints_original_ijk": [
+              [
+                370,
+                243,
+                36
+              ],
+              [
+                298,
+                232,
+                36
+              ]
+            ],
+            "endpoints_ras_mm": [
+              [
+                93.22912430763245,
+                176.7583907842636,
+                974.5
+              ],
+              [
+                37.1197407245636,
+                168.18612384796143,
+                974.5
+              ]
+            ]
+          },
+          "prespecified_comparison": {
+            "purpose": "固定真实病例轴位层的三法工程对照。区间和搜索参数在运行搜索前设定。",
+            "closed_interval_mm": [
+              57.260432402327375,
+              58.760432402327375
+            ],
+            "interval_from_baseline_increment_mm": [
+              0.5,
+              2.0
+            ],
+            "methods": [
+              "mhoa",
+              "mscea",
+              "hybrid"
+            ],
+            "includes_identity_control": true,
+            "evaluations_per_method_seed": 60,
+            "population_size": 10,
+            "top_k_per_method_seed": 1,
+            "seeds": [
+              11,
+              23,
+              37
+            ],
+            "n_controls": 8,
+            "max_displacement_px_per_axis": 3,
+            "margin_px": 6,
+            "mscea_hybrid_initial_radius_px": 1,
+            "mscea_hybrid_alpha": 0.001953125,
+            "alpha_normalization_canvas_px_rc": [
+              512,
+              512
+            ],
+            "alpha_reason": "沿用首例预设 α=1/512，512×512 输入的两轴初始半径均为 1 像素，每轴硬界为 3 像素。",
+            "numeric_threads": {
+              "OPENBLAS_NUM_THREADS": 1,
+              "OMP_NUM_THREADS": 1
+            }
+          },
+          "case_key": "colon_207"
+        },
+        "t2_reference": null,
+        "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+      },
+      "candidate": {
+        "slice": {
+          "path": "assets/f4bec4226f3ff75bae4ad2645aeda6692dc9a360c07fc4e07a702c5b8697b63a.npz",
+          "sha256": "ed46878d44d5307dba7e09171b1b4b9408ca68aa5763a2adff396d1a3dc7ae84"
+        },
+        "overlay": {
+          "path": "assets/f4bec4226f3ff75bae4ad2645aeda6692dc9a360c07fc4e07a702c5b8697b63a.png",
+          "sha256": "441a858f579adae06e0c2f6f8b4f54a2efad5c9056029c93b6ac68ab9c364720"
+        },
+        "content_sha256": "31748ddd133f04921ca9b68fba015fb6ea8a5a96f868c39e41ef3dd3045b7671"
+      },
+      "allowed_region": {
+        "path": "assets/region-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875-0bb1468e47b20a9fa008a3a2cd8e734b42f11131cdaf34520dbc3570fe8299f0.npz",
+        "sha256": "b3b918eb636432daaafb30951b8a00c4154a7334e8f5773e66169b3ab1d833fd"
+      },
+      "display_window": [
+        -1024.0,
+        403.570000000007
+      ],
+      "lesion": {
+        "id": "colon_207-lesion-1",
+        "source_label": 1,
+        "candidate_label": 1,
+        "localization_source": "MSD Task10_Colon",
+        "source_finding": {
+          "status": "present",
+          "basis": "MSD Task10_Colon 训练标注在该轴位切片上的最大二维 8 连通分量"
+        },
+        "spacing_mm": [
+          0.7792969942092896,
+          0.7792969942092896
+        ],
+        "source_diameter_mm": 56.760432402327375,
+        "candidate_diameter_mm": 57.78370290055507,
+        "source_area_mm2": 1801.8703899798404,
+        "candidate_area_mm2": 1913.0069863284455
+      },
+      "method": {
+        "name": "hybrid",
+        "parameters": {
+          "budget": 60,
+          "population_size": 10,
+          "alpha": 0.001953125,
+          "top_k": 1,
+          "n_controls": 8,
+          "max_displacement_px": 3,
+          "margin_px": 6
+        },
+        "seed": 11,
+        "effective_alpha": 0.001953125,
+        "initial_microscale_radius_rc": [
+          1,
+          1
+        ],
+        "controls_rc": [
+          [
+            279,
+            213
+          ],
+          [
+            268,
+            141
+          ],
+          [
+            305,
+            171
+          ],
+          [
+            247,
+            181
+          ],
+          [
+            293,
+            148
+          ],
+          [
+            290,
+            191
+          ],
+          [
+            271,
+            176
+          ],
+          [
+            251,
+            158
+          ]
+        ],
+        "candidate_controls_rc": [
+          [
+            280,
+            214
+          ],
+          [
+            267,
+            141
+          ],
+          [
+            307,
+            169
+          ],
+          [
+            248,
+            184
+          ],
+          [
+            294,
+            148
+          ],
+          [
+            293,
+            190
+          ],
+          [
+            274,
+            174
+          ],
+          [
+            249,
+            155
+          ]
+        ],
+        "control_min_rc": [
+          [
+            276,
+            210
+          ],
+          [
+            265,
+            138
+          ],
+          [
+            302,
+            168
+          ],
+          [
+            244,
+            178
+          ],
+          [
+            290,
+            145
+          ],
+          [
+            287,
+            188
+          ],
+          [
+            268,
+            173
+          ],
+          [
+            248,
+            155
+          ]
+        ],
+        "control_max_rc": [
+          [
+            282,
+            216
+          ],
+          [
+            271,
+            144
+          ],
+          [
+            308,
+            174
+          ],
+          [
+            250,
+            184
+          ],
+          [
+            296,
+            151
+          ],
+          [
+            293,
+            194
+          ],
+          [
+            274,
+            179
+          ],
+          [
+            254,
+            161
+          ]
+        ],
+        "objective": -0.22672950177230433,
+        "violation": 0.0,
+        "evaluations": 60
+      },
+      "changes": {
+        "changed_image_pixels": 4407,
+        "changed_target_mask_pixels": 201,
+        "outside_allowed_image_pixels": 0,
+        "outside_allowed_mask_pixels": 0,
+        "protected_image_pixels": 0,
+        "target_overlap_protected_pixels": 0,
+        "long_diameter_delta_mm": 1.0232704982276957
+      },
+      "counts": {
+        "candidates": 1,
+        "changed_candidates": 1
+      },
+      "unchanged": false,
+      "qualification": {
+        "quantitative": "pass",
+        "independent_review": "pending",
+        "unverified_qualitative_or_batch_rules": []
+      }
+    },
+    {
+      "candidate_id": "987edbaf6b670c537c3bbdc51772bf3bb9a58f2d6c3e0a309e1f6e82ee699b4a",
+      "tendency_id": "example-size",
+      "material_id": "colon_207-axial-36",
+      "tendency": {
+        "id": "example-size",
+        "version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+        "source": {
+          "id": "example-size",
+          "originalText": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+          "provenance": {
+            "kind": "engineering_example",
+            "reference": "T3 多病例工程对照以同层目标分量原样长径加 0.5–2.0 mm 固定闭区间"
+          }
+        },
+        "original_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+        "adopted_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+        "rules": [
+          {
+            "id": "example-size-diameter",
+            "kind": "measurement_range",
+            "metric": "max_axial_diameter",
+            "interval": {
+              "lower": 57.260432402327375,
+              "upper": 58.760432402327375,
+              "unit": "mm",
+              "closed": true
+            },
+            "tendencyId": "example-size",
+            "tendencyVersion": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+            "schemaVersion": "t3-example-rules-1",
+            "engineeringOnly": true
+          }
+        ],
+        "t4_review_rule_ids": []
+      },
+      "binding": {
+        "task_id": "msd-colon-207-single-slice",
+        "config_id": "msd-colon-207-single-slice",
+        "config_revision": 1,
+        "config_digest": "121fef02b1d5c8749b35489d648038943db29effccc8d4171980724af6803d75",
+        "evidence_version": "754fe63506936fbfddd433cba1eba644dd10052ed05a89bea9378fe40239e940",
+        "model_version": "t3-example-rules-1",
+        "rules_version": "751cc96c3a3c91ebbbc31766efdd14cd13f7176b3fa7b42ec9a3ca8d78071467"
+      },
+      "engineering_only": true,
+      "batch_id": null,
+      "round_id": null,
+      "run_id": "6d3bd2a82f359be9f15bd8c46bd149f55df9e9da47c03ea2b7d18079a0da7be3",
+      "original": {
+        "slice": {
+          "path": "assets/source-059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8.npz",
+          "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+        },
+        "overlay": {
+          "path": "assets/source-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875.png",
+          "sha256": "a251459616116e0613f35bf359383e5463d3f3c2ee27768bf03b55d1688c9f8b"
+        },
+        "description": null,
+        "material_kind": "annotated_axial_ct",
+        "provenance": {
+          "dataset": "Medical Segmentation Decathlon, Task10_Colon",
+          "provider": "Memorial Sloan Kettering Cancer Center",
+          "official_release": "1.0 06/08/2018",
+          "official_registry": "https://registry.opendata.aws/msd/",
+          "citation": "Antonelli et al. The Medical Segmentation Decathlon. Nature Communications 13, 4128 (2022).",
+          "citation_url": "https://doi.org/10.1038/s41467-022-30695-9",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modifications": "从同网格体数据抽取一个轴位平面，CT 和标注同步转置及翻转。CT 保留输入强度精度。原二值分割转为连通分量编号，目标为 1。该切片派生数据沿用 CC BY-SA 4.0。",
+          "archive": {
+            "url": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task10_Colon.tar",
+            "etag": "\"6b639adce21b4e4fffc3b61ee5682559-745\"",
+            "version_id": "ex4QMP5cErA.m.bE_IPN8xacTja3qjd3",
+            "size_bytes": 6242760704,
+            "members": {
+              "dataset": {
+                "local_name": "dataset.json",
+                "member_name": "Task10_Colon/dataset.json",
+                "inclusive_byte_range": [
+                  7680,
+                  19804
+                ],
+                "size_bytes": 12125,
+                "sha256": "bd77b3c4c07e149b194f9ea969c7ba07a13cbaecd483b2bbb72b185799e3ff54",
+                "tar_header_byte_offset": 7168
+              },
+              "image": {
+                "local_name": "image-colon_207.nii.gz",
+                "member_name": "Task10_Colon/imagesTr/colon_207.nii.gz",
+                "inclusive_byte_range": [
+                  2074280448,
+                  2101747739
+                ],
+                "size_bytes": 27467292,
+                "sha256": "5118581f34a0ef784ffd4a7ef14ef167c4e0dd24c219c8ccd9602a6e31677fd5",
+                "tar_header_byte_offset": 2074279936
+              },
+              "label": {
+                "local_name": "label-colon_207.nii.gz",
+                "member_name": "Task10_Colon/labelsTr/colon_207.nii.gz",
+                "inclusive_byte_range": [
+                  6228659200,
+                  6228748082
+                ],
+                "size_bytes": 88883,
+                "sha256": "551a4c5283ffe2d2f1373f5030c64ce730ac52cd14d0c9ff45f1e6943950f336",
+                "tar_header_byte_offset": 6228658688
+              }
+            }
+          },
+          "case_id": "colon_207",
+          "case_number": 207,
+          "training_entry_zero_based_index": 1,
+          "training_entry": {
+            "image": "./imagesTr/colon_207.nii.gz",
+            "label": "./labelsTr/colon_207.nii.gz"
+          },
+          "slice": {
+            "path": "slice.npz",
+            "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8",
+            "selection": "比较所有轴位层的正标注面积，取最大值，平局取 RAS 体素层索引较低者。选中层内取最大 8 连通分量，平局取输出行优先扫描较早者。",
+            "axial_index_zero_based": 36,
+            "maximum_area_tied_indices_zero_based": [
+              36
+            ],
+            "annotated_pixels": 2967,
+            "annotated_area_mm2": 1801.8703899798404,
+            "component_sizes_in_label_order": [
+              2967
+            ],
+            "target_label": 1,
+            "protected_labels": [],
+            "source_shape_ijk": [
+              512,
+              512,
+              84
+            ],
+            "shape_rc": [
+              512,
+              512
+            ],
+            "nifti_xyz_unit": "mm",
+            "original_axis_codes_ijk": [
+              "R",
+              "A",
+              "S"
+            ],
+            "canonical_axis_codes_ijk": [
+              "R",
+              "A",
+              "S"
+            ],
+            "display_axis_codes_rck": [
+              "P",
+              "L",
+              "S"
+            ],
+            "source_spacing_mm_ijk": [
+              0.7792969942092896,
+              0.7792969942092896,
+              5.0
+            ],
+            "spacing_mm_rc": [
+              0.7792969942092896,
+              0.7792969942092896
+            ],
+            "source_image_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "source_label_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "source_affine_max_abs_difference": 0.0,
+            "source_transform_codes_qform_sform": {
+              "image": [
+                1,
+                1
+              ],
+              "label": [
+                1,
+                1
+              ]
+            },
+            "canonical_voxel_to_ras_mm": [
+              [
+                0.7792969942092896,
+                0.0,
+                0.0,
+                -195.1107635498047
+              ],
+              [
+                0.0,
+                0.7792969942092896,
+                0.0,
+                -12.61077880859375
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_rck_to_original_ijk": [
+              [
+                0.0,
+                -1.0,
+                0.0,
+                511.0
+              ],
+              [
+                -1.0,
+                0.0,
+                0.0,
+                511.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "display_rck_to_ras_mm": [
+              [
+                0.0,
+                -0.7792969942092896,
+                0.0,
+                203.11000049114227
+              ],
+              [
+                -0.7792969942092896,
+                0.0,
+                0.0,
+                385.6099852323532
+              ],
+              [
+                0.0,
+                0.0,
+                5.0,
+                794.5
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "axial_position_ras_s_mm": 974.5,
+            "image_dtype": "float32",
+            "source_image_nifti_scaling": [
+              1.0,
+              0.0
+            ],
+            "image_intensity_range": [
+              -1024.0,
+              1190.0
+            ]
+          },
+          "baseline_measurement": {
+            "definition": "同一标注病灶二维外轮廓上任意两前景像素中心的最大欧氏距离，行列分别按毫米间距换算。",
+            "diameter_mm": 56.760432402327375,
+            "independent_method": "提取四邻域像素轮廓，穷举所有点对后以实际 RAS 毫米坐标复核最长点对。",
+            "independent_diameter_mm": 56.760432402327375,
+            "endpoint_world_distance_mm": 56.760432402327375,
+            "contour_pixels": 194,
+            "endpoints_rc": [
+              [
+                268,
+                141
+              ],
+              [
+                279,
+                213
+              ]
+            ],
+            "endpoints_original_ijk": [
+              [
+                370,
+                243,
+                36
+              ],
+              [
+                298,
+                232,
+                36
+              ]
+            ],
+            "endpoints_ras_mm": [
+              [
+                93.22912430763245,
+                176.7583907842636,
+                974.5
+              ],
+              [
+                37.1197407245636,
+                168.18612384796143,
+                974.5
+              ]
+            ]
+          },
+          "prespecified_comparison": {
+            "purpose": "固定真实病例轴位层的三法工程对照。区间和搜索参数在运行搜索前设定。",
+            "closed_interval_mm": [
+              57.260432402327375,
+              58.760432402327375
+            ],
+            "interval_from_baseline_increment_mm": [
+              0.5,
+              2.0
+            ],
+            "methods": [
+              "mhoa",
+              "mscea",
+              "hybrid"
+            ],
+            "includes_identity_control": true,
+            "evaluations_per_method_seed": 60,
+            "population_size": 10,
+            "top_k_per_method_seed": 1,
+            "seeds": [
+              11,
+              23,
+              37
+            ],
+            "n_controls": 8,
+            "max_displacement_px_per_axis": 3,
+            "margin_px": 6,
+            "mscea_hybrid_initial_radius_px": 1,
+            "mscea_hybrid_alpha": 0.001953125,
+            "alpha_normalization_canvas_px_rc": [
+              512,
+              512
+            ],
+            "alpha_reason": "沿用首例预设 α=1/512，512×512 输入的两轴初始半径均为 1 像素，每轴硬界为 3 像素。",
+            "numeric_threads": {
+              "OPENBLAS_NUM_THREADS": 1,
+              "OMP_NUM_THREADS": 1
+            }
+          },
+          "case_key": "colon_207"
+        },
+        "t2_reference": null,
+        "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+      },
+      "candidate": {
+        "slice": {
+          "path": "assets/987edbaf6b670c537c3bbdc51772bf3bb9a58f2d6c3e0a309e1f6e82ee699b4a.npz",
+          "sha256": "a9097b9a0957f2bd1cd760d3bd5fc592aab5aae1364588efb43d214109dc35f5"
+        },
+        "overlay": {
+          "path": "assets/987edbaf6b670c537c3bbdc51772bf3bb9a58f2d6c3e0a309e1f6e82ee699b4a.png",
+          "sha256": "5f2aea4dd80ac8c804801ee041a83493bb85494f3bccc757320e059b53c3d12f"
+        },
+        "content_sha256": "93928b423c8e6a494f4d0348d20b6ad213be03e4eb443bb92507bfde51fba7f3"
+      },
+      "allowed_region": {
+        "path": "assets/region-f68f0d0dc6570879d7cda0462cc870ef3c20c06eeb0f07bfbe262cb4ef6b1875-0bb1468e47b20a9fa008a3a2cd8e734b42f11131cdaf34520dbc3570fe8299f0.npz",
+        "sha256": "b3b918eb636432daaafb30951b8a00c4154a7334e8f5773e66169b3ab1d833fd"
+      },
+      "display_window": [
+        -1024.0,
+        403.570000000007
+      ],
+      "lesion": {
+        "id": "colon_207-lesion-1",
+        "source_label": 1,
+        "candidate_label": 1,
+        "localization_source": "MSD Task10_Colon",
+        "source_finding": {
+          "status": "present",
+          "basis": "MSD Task10_Colon 训练标注在该轴位切片上的最大二维 8 连通分量"
+        },
+        "spacing_mm": [
+          0.7792969942092896,
+          0.7792969942092896
+        ],
+        "source_diameter_mm": 56.760432402327375,
+        "candidate_diameter_mm": 58.192147388663535,
+        "source_area_mm2": 1801.8703899798404,
+        "candidate_area_mm2": 1821.9114155509005
+      },
+      "method": {
+        "name": "hybrid",
+        "parameters": {
+          "budget": 60,
+          "population_size": 10,
+          "alpha": 0.001953125,
+          "top_k": 1,
+          "n_controls": 8,
+          "max_displacement_px": 3,
+          "margin_px": 6
+        },
+        "seed": 37,
+        "effective_alpha": 0.001953125,
+        "initial_microscale_radius_rc": [
+          1,
+          1
+        ],
+        "controls_rc": [
+          [
+            279,
+            213
+          ],
+          [
+            268,
+            141
+          ],
+          [
+            305,
+            171
+          ],
+          [
+            247,
+            181
+          ],
+          [
+            293,
+            148
+          ],
+          [
+            290,
+            191
+          ],
+          [
+            271,
+            176
+          ],
+          [
+            251,
+            158
+          ]
+        ],
+        "candidate_controls_rc": [
+          [
+            278,
+            214
+          ],
+          [
+            268,
+            140
+          ],
+          [
+            304,
+            172
+          ],
+          [
+            248,
+            180
+          ],
+          [
+            292,
+            146
+          ],
+          [
+            290,
+            191
+          ],
+          [
+            271,
+            176
+          ],
+          [
+            250,
+            158
+          ]
+        ],
+        "control_min_rc": [
+          [
+            276,
+            210
+          ],
+          [
+            265,
+            138
+          ],
+          [
+            302,
+            168
+          ],
+          [
+            244,
+            178
+          ],
+          [
+            290,
+            145
+          ],
+          [
+            287,
+            188
+          ],
+          [
+            268,
+            173
+          ],
+          [
+            248,
+            155
+          ]
+        ],
+        "control_max_rc": [
+          [
+            282,
+            216
+          ],
+          [
+            271,
+            144
+          ],
+          [
+            308,
+            174
+          ],
+          [
+            250,
+            184
+          ],
+          [
+            296,
+            151
+          ],
+          [
+            293,
+            194
+          ],
+          [
+            274,
+            179
+          ],
+          [
+            254,
+            161
+          ]
+        ],
+        "objective": -0.18171498633616068,
+        "violation": 0.0,
+        "evaluations": 60
+      },
+      "changes": {
+        "changed_image_pixels": 4405,
+        "changed_target_mask_pixels": 137,
+        "outside_allowed_image_pixels": 0,
+        "outside_allowed_mask_pixels": 0,
+        "protected_image_pixels": 0,
+        "target_overlap_protected_pixels": 0,
+        "long_diameter_delta_mm": 1.4317149863361607
+      },
+      "counts": {
+        "candidates": 1,
+        "changed_candidates": 1
+      },
+      "unchanged": false,
+      "qualification": {
+        "quantitative": "pass",
+        "independent_review": "pending",
+        "unverified_qualitative_or_batch_rules": []
+      }
+    }
+  ],
+  "rule_source": {
+    "path": "rules/engineering_example-32dc97251a748e76d2bcbc8cfb7544383e95fa099d41222a7b7b95e0411e0f4a.json",
+    "sha256": "32dc97251a748e76d2bcbc8cfb7544383e95fa099d41222a7b7b95e0411e0f4a"
+  },
+  "trial_settings": {
+    "methods": [
+      "mhoa",
+      "mscea",
+      "hybrid"
+    ],
+    "seeds": [
+      11,
+      23,
+      37
+    ],
+    "settings": {
+      "budget": 60,
+      "population_size": 10,
+      "alpha": 0.001953125,
+      "top_k": 1,
+      "n_controls": 8,
+      "max_displacement_px": 3,
+      "margin_px": 6
+    },
+    "uses_batch_candidate_quota": false
+  },
+  "comparisons": {
+    "mhoa": {
+      "candidate_producing_runs": {
+        "numerator": 0,
+        "denominator": 3
+      },
+      "numeric_feasibility_in_proposals": {
+        "numerator": 0,
+        "denominator": 180
+      },
+      "non_target_abnormal_proposals": {
+        "numerator": 0,
+        "denominator": 180
+      },
+      "unchanged_candidate_images": {
+        "numerator": 0,
+        "denominator": 0
+      },
+      "complete_tendency_review": "pending_independent_review",
+      "evaluations": 180,
+      "search_seconds": 0.8804389010037994
+    },
+    "mscea": {
+      "candidate_producing_runs": {
+        "numerator": 3,
+        "denominator": 3
+      },
+      "numeric_feasibility_in_proposals": {
+        "numerator": 91,
+        "denominator": 180
+      },
+      "non_target_abnormal_proposals": {
+        "numerator": 0,
+        "denominator": 180
+      },
+      "unchanged_candidate_images": {
+        "numerator": 0,
+        "denominator": 3
+      },
+      "complete_tendency_review": "pending_independent_review",
+      "evaluations": 180,
+      "search_seconds": 1.0615367899990815
+    },
+    "hybrid": {
+      "candidate_producing_runs": {
+        "numerator": 2,
+        "denominator": 3
+      },
+      "numeric_feasibility_in_proposals": {
+        "numerator": 3,
+        "denominator": 180
+      },
+      "non_target_abnormal_proposals": {
+        "numerator": 0,
+        "denominator": 180
+      },
+      "unchanged_candidate_images": {
+        "numerator": 0,
+        "denominator": 2
+      },
+      "complete_tendency_review": "pending_independent_review",
+      "evaluations": 180,
+      "search_seconds": 0.9065176030035218
+    }
+  }
+}

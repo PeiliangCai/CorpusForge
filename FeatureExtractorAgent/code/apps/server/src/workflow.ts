@@ -13,7 +13,7 @@ import { ExtractionStore, assertParsedDocument, createConfiguredPdfParserAdapter
 import type { WorkbenchCapabilities, WorkbenchEvent, WorkbenchExportKind, WorkbenchLabels, WorkbenchOutput, WorkbenchPaper,
   WorkbenchPaperDetail, WorkbenchRecord, WorkbenchRevisionInput, WorkbenchReviewInput, WorkbenchRun, WorkbenchSourceUnit, WorkbenchFigureCheckInput,
   WorkbenchRetention, WorkbenchRetentionInput, WorkbenchSubmission, WorkbenchModelProfile } from '../../../packages/contracts/src/workbench.js';
-import { WorkbenchSources, type Artifact } from './workbench.js';
+import { locatedSourceExcerpt, sourceExcerptSelection, sourceLines, WorkbenchSources, type Artifact } from './workbench.js';
 import { readingPassages } from './reading-passages.js';
 import { WorkbenchModelsStore } from './workbench-models.js';
 import { workbenchRunProgress, type ProgressCoverage } from './workbench-progress.js';
@@ -77,6 +77,7 @@ export interface WorkflowRunner {
 }
 export interface WorkflowOptions {
   codeRoot?: string; directory?: string; sources?: WorkbenchSources | false; catalog?: EvidenceCatalog; catalogProvider?: () => EvidenceCatalog; runner?: WorkflowRunner;
+  modelUnavailableReason?: string;
   parse?: (input: RunInput, fileReference: string, directory: string, signal: AbortSignal) => Promise<ExtractionDocument>;
   /** Internal fixture may shorten the clock; production gets 30 min after taking an execution slot. */
   runTimeoutMs?: number;
@@ -215,13 +216,15 @@ export class WorkbenchWorkflow {
   }
   capabilities(): WorkbenchCapabilities {
     const runtime = this.options.runner?.controlled ? undefined : this.options.runner?.public_runtime;
+    const extractionStart = Boolean(this.options.runner && (this.options.runner.available?.() ?? true));
     return { schema_version: 't1-workbench-capabilities-1', read_only: false, paper_upload: true,
-      extraction_start: Boolean(this.options.runner && (this.options.runner.available?.() ?? true)), persisted_review: true, approved_export: true, persisted_retention: true, retained_export: true,
+      extraction_start: extractionStart, persisted_review: true, approved_export: true, persisted_retention: true, retained_export: true,
       backend_pi_sdk: '1.4.0', controlled_fixture: this.options.runner?.controlled ?? false, max_concurrent_runs: this.maxConcurrentRuns, model_selection: Boolean(this.modelProfiles),
       max_pdf_bytes: MAX_PDF_BYTES, ...(runtime ? { model_runtime: { provider: runtime.provider, model_id: runtime.model_id,
         reasoning_effort: runtime.reasoning_effort, limits: { requests: runtime.limits.requests, input_tokens: runtime.limits.input_tokens,
           output_tokens: runtime.limits.output_tokens, execution_seconds: Math.min(runtime.limits.execution_seconds, (this.options.runTimeoutMs ?? 1800_000) / 1000) } } } : {}),
-      ...(!this.options.runner ? { extraction_unavailable_reason: 'server_model_not_enabled' } : {}) };
+      ...(!this.options.runner ? { extraction_unavailable_reason: this.options.modelUnavailableReason ?? 'server_model_not_enabled' }
+        : !extractionStart ? { extraction_unavailable_reason: 'run_start_allowance_closed' } : {}) };
   }
   models() { return this.modelProfiles?.list() ?? { provider: '', default_profile_id: null, profiles: [] }; }
   addModel(value: unknown) {
@@ -548,6 +551,31 @@ export class WorkbenchWorkflow {
       figures: (catalog?.figures ?? []).map(f => ({ id: f.figure_id, number: f.figure_number, verification: f.verification.status, caption: f.caption_segments, caption_passages: readingPassages(source!.document, f.caption_segments, this.units(source!.document)), human_approved: false,
         assets: f.regions.map(a => ({ id: a.asset_id, url: `/api/t1/workbench/papers/${id}/figures/${a.asset_id}`, sha256: a.sha256, page: a.physical_page, width: a.width_px, height: a.height_px })) })),
       outputs: await Promise.all(this.runRows().filter(r => r.paper_id === id).map(async r => ({ ...await this.output(r), task_completion: (await this.runs(r.id))[0]?.task_completion }))) };
+  }
+  private async excerptSource(id: string, sources: WorkbenchSources, textVersion?: string) {
+    await this.initialize();
+    const paper = this.paper(id);
+    const source = textVersion && paper.latest_source?.document.text_version !== textVersion
+      ? this.runRows().find(row => row.paper_id === id && row.source?.document.text_version === textVersion)?.source
+      : paper.latest_source;
+    if (!source) throw new ContractError(textVersion ? 'source_excerpt_version_or_page_mismatch' : 'parsed_source_required');
+    await this.readPinned(paper.pdf);
+    const stored = JSON.parse((await this.readPinned(source.ir)).toString());
+    const document = stored.document ?? stored;
+    assertParsedDocument(document);
+    if (document.document_id !== id || document.file_sha256 !== paper.pdf.sha256 || document.text_version !== source.document.text_version) {
+      throw new ContractError('source_document_binding_mismatch');
+    }
+    return { paper, source, document, citation: await sources.citation(id, paper.pdf.sha256) };
+  }
+  async sourceLines(id: string, physicalPage: number, sources: WorkbenchSources, textVersion?: string) {
+    const { document, citation } = await this.excerptSource(id, sources, textVersion);
+    return sourceLines(document, physicalPage, citation);
+  }
+  async sourceExcerpt(id: string, input: unknown, sources: WorkbenchSources) {
+    const selection = sourceExcerptSelection(input);
+    const { paper, source, document, citation } = await this.excerptSource(id, sources, selection.text_version);
+    return locatedSourceExcerpt(document, selection, { title: paper.title, citation, ir: source.ir });
   }
   async runDetail(id: string) { await this.initialize(); const row = this.run(id), paper = this.paper(row.paper_id), source = row.source, issues = await this.sourceIssues(paper, source), catalog = source ? await this.availableCatalog(source) : undefined;
     const rawOutput = await this.output(row), currentRun = (await this.runs(id))[0]!;

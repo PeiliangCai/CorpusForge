@@ -3,23 +3,90 @@ import { readFile, realpath } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { relative, resolve } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
-import { ContractError, type EvidenceVersion, type FigureAssetCatalog } from '@t1/contracts';
-import { assertParsedDocument } from '../../../packages/agent/src/parser.js';
+import { Type } from 'typebox';
+import { assertSchema, ContractError, EvidenceFragmentSchema, type EvidenceVersion, type FigureAssetCatalog } from '@t1/contracts';
+import { assertParsedDocument, auditLegacySourceGlyphs } from '../../../packages/agent/src/parser.js';
+import { locateEvidenceFragment } from '../../../packages/agent/src/evidence-validation.js';
 import { allDeliveredRecords, assertFigureCatalog, buildEvidenceDelivery } from '../../../packages/agent/src/evidence-delivery.js';
 import type { ExtractionDocument } from '../../../packages/agent/src/article-scope.js';
-import { buildSourceEvidenceUnits } from '../../../packages/agent/src/source-evidence-units.js';
+import { buildSourceEvidenceUnits, sourceGlyphCheckStatus } from '../../../packages/agent/src/source-evidence-units.js';
 import type { WorkbenchCapabilities, WorkbenchFigure, WorkbenchPaper, WorkbenchPaperDetail } from '../../../packages/contracts/src/workbench.js';
 import { readingPassages } from './reading-passages.js';
 
 export interface Artifact { path: string; sha256: string }
+type SourceCitation = { uri: string; doi: string; credit: string; license: string; license_url: string };
 export interface RegisteredPaper {
   id: string; pdf: Artifact; ir: Artifact; catalog: Artifact;
   metadata: { title: string; language: string; pages: number; note: string };
+  citation?: SourceCitation;
   assets: Array<Artifact & { asset_id: string }>;
   outputs: Array<{ id: string; strategy: string; result: Artifact; delivery: Artifact }>;
 }
 interface Registry { schema_version: string; papers: RegisteredPaper[] }
 const sha256 = (bytes: Uint8Array) => createHash('sha256').update(bytes).digest('hex');
+const SourceExcerptSelection = Type.Object({
+  text_version: Type.String({ minLength: 1, maxLength: 160 }),
+  physical_page: Type.Integer({ minimum: 1 }),
+  fragments: Type.Array(EvidenceFragmentSchema, { minItems: 1, maxItems: 16 }),
+}, { additionalProperties: false });
+
+export function sourceExcerptSelection(selection: unknown) {
+  assertSchema(SourceExcerptSelection, selection);
+  return selection;
+}
+
+function excerptPage(document: ExtractionDocument, physicalPage: number) {
+  const page = document.pages.find(item => item.physical_page === physicalPage);
+  if (document.fixture || !page?.text_layer_present || page.status === 'failed') {
+    throw new ContractError('source_excerpt_version_or_page_mismatch');
+  }
+  return page;
+}
+
+export function sourceLines(document: ExtractionDocument, physicalPage: number, citation: SourceCitation | null) {
+  const page = excerptPage(document, physicalPage);
+  return { paper_id: document.document_id, text_version: document.text_version, physical_page: physicalPage,
+    physical_page_count: document.pages.length, printed_page: page.printed_label, citation,
+    lines: document.blocks.filter(block => block.page === physicalPage && block.text.trim())
+      .sort((a, b) => a.reading_order - b.reading_order)
+      .map(block => ({ block_id: block.block_id, exact_quote: block.text, occurrence: 0, physical_page: physicalPage,
+        text_version: document.text_version, reading_order: block.reading_order })) };
+}
+
+/** Export only explicit source selections. A PDF without a registered citation keeps that status. */
+export async function locatedSourceExcerpt(document: ExtractionDocument, selection: ReturnType<typeof sourceExcerptSelection>,
+  { title, citation, ir }: { title: string; citation: SourceCitation | null; ir: Artifact }) {
+  const page = excerptPage(document, selection.physical_page);
+  if (document.text_version !== selection.text_version) throw new ContractError('source_excerpt_version_or_page_mismatch');
+  if (sourceGlyphCheckStatus(document) === 'legacy_not_checked') {
+    try { document = (await auditLegacySourceGlyphs(document)).document; }
+    catch { throw new ContractError('source_glyph_check_missing_reparse_required'); }
+  }
+  const fragments = selection.fragments.map(fragment => {
+    try { return locateEvidenceFragment(document, fragment); }
+    catch (error) { throw new ContractError(error instanceof Error ? error.message : 'source_location_failed'); }
+  });
+  const order = new Map(document.blocks.map(block => [block.block_id, block.reading_order]));
+  for (const [index, fragment] of fragments.entries()) {
+    const previous = fragments[index - 1];
+    if (fragment.physical_page !== page.physical_page || previous && (
+      order.get(fragment.block_id)! < order.get(previous.block_id)!
+      || fragment.block_id === previous.block_id && fragment.start < previous.end)) {
+      throw new ContractError('source_excerpt_location_mismatch');
+    }
+  }
+  const joiner = '\n';
+  return {
+    schema_version: 't1-source-excerpt-1', kind: 'located_source_excerpt',
+    document_id: document.document_id, title, citation, ...(citation ? {} : { citation_status: 'not_registered' }),
+    file_sha256: document.file_sha256, source_ir_sha256: ir.sha256, text_version: document.text_version,
+    physical_page: page.physical_page, physical_page_count: document.pages.length,
+    source_glyph_check: sourceGlyphCheckStatus(document),
+    coverage: { scope: 'specified_fragments', full_recall_claimed: false },
+    joiner, fragments, original_text: fragments.map(fragment => fragment.exact_quote).join(joiner),
+    model_extraction_performed: false, medical_quality_approved: false,
+  };
+}
 /** Three later, read-only group fields were absent from the pinned legacy delivery. All original bytes/fields still must match. */
 function assertHistoricalDeliveryCompatible(current: ReturnType<typeof buildEvidenceDelivery>, recorded: Record<string, unknown>) {
   const comparable = { ...current } as Record<string, unknown>;
@@ -37,7 +104,8 @@ export const WORKBENCH_CAPABILITIES: WorkbenchCapabilities = {
 /** Fixed retained sources, not an arbitrary file API. Every read rechecks the pinned bytes. */
 export class WorkbenchSources {
   constructor(readonly codeRoot = fileURLToPath(new URL('../../../', import.meta.url)),
-    readonly registryPath = 'config/pi-web-workbench.json') {}
+    readonly registryPath = 'config/pi-web-workbench.json',
+    private readonly options: { allowMissingHistoricalOutputs?: boolean } = {}) {}
 
   private async readPinned(artifact: Artifact): Promise<Buffer> {
     const root = await realpath(this.codeRoot);
@@ -73,9 +141,13 @@ export class WorkbenchSources {
       assertFigureCatalog(parsed.document, catalog);
       const outputs = [];
       for (const output of row.outputs) {
-        const result = JSON.parse((await this.readPinned(output.result)).toString()) as { state: string; run_id?: string; records: EvidenceVersion[]; versions?: EvidenceVersion[]; coverage?: unknown; scope?: import('@t1/contracts').Scope; summary?: string };
-        assertHistoricalDeliveryCompatible(buildEvidenceDelivery(parsed.document, result.records, catalog), JSON.parse((await this.readPinned(output.delivery)).toString()));
-        outputs.push({ ...output, result });
+        try {
+          const result = JSON.parse((await this.readPinned(output.result)).toString()) as { state: string; run_id?: string; records: EvidenceVersion[]; versions?: EvidenceVersion[]; coverage?: unknown; scope?: import('@t1/contracts').Scope; summary?: string };
+          assertHistoricalDeliveryCompatible(buildEvidenceDelivery(parsed.document, result.records, catalog), JSON.parse((await this.readPinned(output.delivery)).toString()));
+          outputs.push({ ...output, result });
+        } catch (error) {
+          if (!this.options.allowMissingHistoricalOutputs || !(error instanceof ContractError) || error.code !== 'workbench_source_unavailable') throw error;
+        }
       }
       values.push({ row, document: parsed.document, catalog, outputs });
     }
@@ -114,12 +186,17 @@ export class WorkbenchSources {
     return values;
   }
 
-  private async source(row: RegisteredPaper) {
+  private async sourceDocument(row: RegisteredPaper) {
     await this.readPinned(row.pdf);
     const parsed = JSON.parse((await this.readPinned(row.ir)).toString()) as { document: ExtractionDocument };
     const document = parsed.document;
     assertParsedDocument(document);
     if (document.document_id !== row.id || document.file_sha256 !== row.pdf.sha256 || document.fixture) throw new ContractError('workbench_ir_binding_mismatch');
+    return document;
+  }
+
+  private async source(row: RegisteredPaper) {
+    const document = await this.sourceDocument(row);
     const catalog = JSON.parse((await this.readPinned(row.catalog)).toString()) as FigureAssetCatalog;
     assertFigureCatalog(document, catalog);
     for (const figure of catalog.figures) for (const asset of figure.regions) {
@@ -128,6 +205,21 @@ export class WorkbenchSources {
       await this.readPinned(pinned);
     }
     return { document, catalog };
+  }
+
+  async citation(id: string, pdfSha256: string) {
+    const row = (await this.registry()).papers.find(paper => paper.id === id && paper.pdf.sha256 === pdfSha256);
+    return row?.citation ?? null;
+  }
+  async sourceLines(id: string, physicalPage: number, textVersion?: string) {
+    const row = await this.registered(id), document = await this.sourceDocument(row);
+    if (textVersion && document.text_version !== textVersion) throw new ContractError('source_excerpt_version_or_page_mismatch');
+    return sourceLines(document, physicalPage, row.citation ?? null);
+  }
+  async sourceExcerpt(id: string, selection: unknown) {
+    const checked = sourceExcerptSelection(selection), row = await this.registered(id);
+    return locatedSourceExcerpt(await this.sourceDocument(row), checked,
+      { title: row.metadata.title, citation: row.citation ?? null, ir: row.ir });
   }
 
   async detail(id: string): Promise<WorkbenchPaperDetail> {

@@ -1,0 +1,54 @@
+{
+  "schema_version": "t3-msd-public-model-review-1",
+  "inspected_on": "2026-11-24",
+  "model": "nnU-Net v1 Task010_Colon, Division of Medical Image Computing, DKFZ",
+  "dataset": "Medical Segmentation Decathlon Task10_Colon, Memorial Sloan Kettering Cancer Center",
+  "download_registry": "https://github.com/MIC-DKFZ/nnUNet/blob/nnunetv1/nnunet/inference/pretrained_models/download_pretrained_model.py",
+  "record": "https://zenodo.org/records/4003545",
+  "download": "https://zenodo.org/records/4003545/files/Task010_Colon.zip?download=1",
+  "published_archive_md5": "ffa6a2ee13a41cdbde3addc151d3c773",
+  "zip_tail_probe": {
+    "http_status": 206,
+    "content_range": "bytes 5003846387-5003911922/5003911923",
+    "tail_sha256": "0779e5a82007cac240bb15f8d641f32b68bb7c79d475c33016084c1313e54bbf",
+    "central_directory_offset": 5003897928,
+    "central_directory_bytes": 13897,
+    "entries": 97,
+    "confirmed_configuration_folds": {
+      "2d": [0, 1, 2, 3, 4],
+      "3d_lowres": [0, 1, 2, 3, 4],
+      "3d_fullres": [0, 1, 2, 3, 4],
+      "3d_cascade_fullres": [0, 1, 2, 3, 4]
+    },
+    "present": ["plans.pkl", "per-fold final checkpoints and debug metadata", "aggregate model summary and postprocessing metadata"],
+    "absent": ["splits_final.pkl", "per-fold training or validation key logs", "per-patient validation outputs"]
+  },
+  "inspected_members": {
+    "2d": {
+      "path": "2d/Task010_Colon/nnUNetTrainerV2__nnUNetPlansv2.1/plans.pkl",
+      "zip_local_header_offset": 3459816723,
+      "compressed_bytes": 31684,
+      "sha256": "fb035ba46ba88ce19658347a9530acf7fdbe4b5fe596efd3e9a05fd8eb35feac",
+      "intensity_statistics_local_props_patient_count": 126,
+      "study_patient_ids_present": ["colon_051", "colon_032", "colon_143"],
+      "inspection_method": "Disassembled the plans pickle with Python pickletools and compared the 126 patient IDs under local_props with the versioned public training list. No pickle object was executed."
+    },
+    "fold_debug": {
+      "inspection": "Read all five 2D debug JSON members and spot-checked the 3D low-resolution and cascade debug JSON. They identify fold and trainer settings without patient memberships.",
+      "fold_0_2d_debug_sha256": "702066a7018e3c593030274f06efb2b6e21916169072a0fa11037ba0a35332fc"
+    }
+  },
+  "split_reconstruction": {
+    "algorithm": "Apply the public default five-fold shuffled split with seed 12345 to lexically sorted training case IDs. The trainer can read a preexisting split file instead.",
+    "algorithm_source": "https://github.com/MIC-DKFZ/nnUNet/blob/nnunetv1/nnunet/training/network_training/network_trainer.py#L134-L157",
+    "inferred_validation_fold_by_patient": {"colon_051": 4, "colon_032": 2, "colon_143": 1},
+    "actual_released_fold_membership_verified": false
+  },
+  "independence_decision": {
+    "use_for_this_study": false,
+    "reason": "The published archive establishes checkpoints by fold but does not establish the fitted patient membership. The 2D plans contain annotated-foreground statistics for all 126 public development volumes, including the three study patients. This is incompatible with independent assessment using the released model and its original CT normalization. The all-fold ensemble also spans the public development set.",
+    "foreground_statistics_source": "https://github.com/MIC-DKFZ/nnUNet/blob/nnunetv1/nnunet/experiment_planning/DatasetAnalyzer.py#L145-L195",
+    "normalization_source": "https://github.com/MIC-DKFZ/nnUNet/blob/nnunetv1/nnunet/preprocessing/preprocessing.py#L594-L605"
+  },
+  "transfer_scope": "Captured the ZIP64 directory tail and selected small members with HTTP range requests. Checkpoints were not downloaded or run. The full archive MD5 is the Zenodo catalog value."
+}

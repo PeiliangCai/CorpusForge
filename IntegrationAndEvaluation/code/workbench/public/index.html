@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141a2e">
+  <meta name="description" content="CorpusForge 医学影像图文对研究工作台">
+  <title>CorpusForge · 研究工作台</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#stage">跳到当前阶段</a>
+  <div class="workspace">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <div><strong>CorpusForge</strong><span>医学影像数据增广</span></div>
+      </div>
+      <nav class="workflow" aria-label="工作流程" id="workflow"></nav>
+      <div class="sidebar-footer">
+        <button class="sidebar-button" type="button" data-action="tasks"><span class="history-icon" aria-hidden="true"></span>任务记录</button>
+      </div>
+    </aside>
+    <div class="workspace-main">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><strong>CorpusForge</strong></div>
+        <div id="breadcrumb" class="breadcrumb">研究工作台</div>
+        <div class="topbar-actions">
+          <button class="button mobile-history" type="button" data-action="tasks">任务记录</button>
+          <button class="button primary" type="button" data-action="new"><span class="plus" aria-hidden="true">+</span>新建任务</button>
+        </div>
+      </header>
+      <main class="main">
+        <div id="overview"></div>
+        <nav id="mobile-workflow" class="mobile-workflow" aria-label="工作流程"></nav>
+        <div id="notice" class="notice-shell" aria-live="polite"></div>
+        <section id="stage" tabindex="-1" aria-labelledby="stage-title">
+          <div class="loading" role="status">正在读取任务和资料库…</div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <noscript>请启用 JavaScript 以操作 CorpusForge 研究工作台。</noscript>
+</body>
+</html>

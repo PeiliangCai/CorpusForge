@@ -1,0 +1,1331 @@
+{
+  "schema_version": "t3-t2-preflight-1",
+  "engineering_only": true,
+  "official_reader_consumers": [
+    "T3",
+    "T4"
+  ],
+  "binding": {
+    "task_id": "794f777c-bb54-4087-bddc-fd352099f2c9",
+    "config_id": "c25c7c86-c6df-45d5-8046-bd2380f58ecf",
+    "config_revision": 6,
+    "config_digest": "ed78bb15af83ea29798b8a56b9dcc2e534e044b08939826bcac666cfe2b2a6f4",
+    "run_id": "90cddc02-7d93-4df4-a45a-6e7392f44297",
+    "evidence_version": "58a5d4b171d74ace389004d2c003ffa680a710a7e05f173110712ca83165f8af",
+    "model_version": "2b40950290f5bd5fd757a1152af818a03ab787f7931b43eab918c428c04ba1be",
+    "rules_version": "c78b261490a2e70939f54781c4d3c54bb5fb09c432c4fb53a06fd573549dcd35",
+    "bundle_digest": "25be1e76d2b35801948fb4e423a5ed278f374b73aa769a5718aefff3018b08fa"
+  },
+  "generation_ready": false,
+  "model_valid": true,
+  "t2_capability_status": "pending",
+  "diagnostics": [
+    {
+      "code": "t3_capability_unverified",
+      "message": "T3 的参考素材、许可变形参数及当前方法的可行性仍待验证。",
+      "severity": "info"
+    }
+  ],
+  "target_count": 3,
+  "candidate_limit": 6,
+  "tendencies": [
+    {
+      "id": "tendency-bc2921f5268f57e8c58eb77a42f186eb406627351cf788c4332c41477ab38877",
+      "version": "7f3f900f725383fc97135db98d58130d134ecdd57a8afcbea6fd2ea93295f7dd",
+      "source": {
+        "id": "tendency-bc2921f5268f57e8c58eb77a42f186eb406627351cf788c4332c41477ab38877",
+        "sourceType": "user",
+        "sourceRef": {
+          "locator": "T3 受控征象测试 preserve",
+          "uri": null
+        },
+        "originalText": "本合成病例的同一病灶呈椭圆形，边界清楚，未见毛刺，可能分叶。",
+        "context": {
+          "status": "not_provided",
+          "fragments": [],
+          "diseaseOrLesion": {
+            "value": "合成结节",
+            "status": "provided",
+            "evidence": []
+          },
+          "modality": {
+            "value": "CT",
+            "status": "provided",
+            "evidence": []
+          },
+          "sequenceOrPhase": {
+            "value": "单张轴位切片",
+            "status": "provided",
+            "evidence": []
+          },
+          "applicability": {
+            "status": "specified",
+            "original_wording": "单张轴位 CT 合成切片左半区上标注的同一病灶。",
+            "evidence": []
+          },
+          "assertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          }
+        },
+        "tags": [
+          "形态",
+          "边界"
+        ],
+        "role": "primary_candidate",
+        "provenance": {
+          "origin": "manual_entry",
+          "fixture": true,
+          "controlledFixture": false,
+          "engineeringOnly": true,
+          "coverageStatus": null
+        },
+        "approval": {
+          "medicalQualityApproved": false,
+          "text": "unconfirmed",
+          "image": "unconfirmed",
+          "historicalReviews": []
+        },
+        "figures": {
+          "status": "not_checked",
+          "declaredStatus": "not_checked",
+          "paired": [],
+          "proposedFigureIds": []
+        },
+        "locationSuggestion": null
+      },
+      "original_text": "本合成病例的同一病灶呈椭圆形，边界清楚，未见毛刺，可能分叶。",
+      "adopted_text": "本合成病例的同一病灶呈椭圆形，边界清楚，未见毛刺，可能分叶。",
+      "rules": [
+        {
+          "id": "preserve_finding-98645f028cd034631f5c",
+          "schemaVersion": "t2-verification-rule-1",
+          "kind": "preserve_finding",
+          "tendencyId": "tendency-bc2921f5268f57e8c58eb77a42f186eb406627351cf788c4332c41477ab38877",
+          "tendencyVersion": "7f3f900f725383fc97135db98d58130d134ecdd57a8afcbea6fd2ea93295f7dd",
+          "sourceType": "user",
+          "sourceRef": {
+            "locator": "T3 受控征象测试 preserve",
+            "uri": null
+          },
+          "originalText": "本合成病例的同一病灶呈椭圆形，边界清楚，未见毛刺，可能分叶。",
+          "adoptedText": "本合成病例的同一病灶呈椭圆形，边界清楚，未见毛刺，可能分叶。",
+          "valueAuthority": "confirmed_tendency",
+          "tags": [
+            "形态",
+            "边界"
+          ],
+          "sourceContext": {
+            "status": "not_provided",
+            "fragments": [],
+            "diseaseOrLesion": {
+              "value": "合成结节",
+              "status": "provided",
+              "evidence": []
+            },
+            "modality": {
+              "value": "CT",
+              "status": "provided",
+              "evidence": []
+            },
+            "sequenceOrPhase": {
+              "value": "单张轴位切片",
+              "status": "provided",
+              "evidence": []
+            },
+            "applicability": {
+              "status": "specified",
+              "original_wording": "单张轴位 CT 合成切片左半区上标注的同一病灶。",
+              "evidence": []
+            },
+            "assertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            }
+          },
+          "sourceApproval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "rewriteApplied": false,
+          "originalAssertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "applicability": {
+            "sameLesion": true,
+            "sourceModality": "CT",
+            "sourceDiseaseOrLesion": "合成结节",
+            "sourceSequenceOrPhase": "单张轴位切片",
+            "sourceConditions": {
+              "status": "specified",
+              "original_wording": "单张轴位 CT 合成切片左半区上标注的同一病灶。",
+              "evidence": []
+            },
+            "referenceIds": [
+              "preserve",
+              "source-absent",
+              "source-unverified"
+            ]
+          },
+          "outcomes": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "status": "ready_for_independent_review",
+          "baseline": "recognizable_variant_of_source_finding",
+          "review": {
+            "method": "compare_annotated_same_lesion_on_source_and_candidate_under_matched_conditions",
+            "criterion": null,
+            "criterionBasis": "deterministic_observable_finding_subset",
+            "observableChecks": [
+              {
+                "concept": "oval_shape",
+                "criterion": "在同一切片的目标病灶轮廓上判读整体形状及长、短轴，记录是否可辨认椭圆形轮廓。"
+              },
+              {
+                "concept": "clear_margin",
+                "criterion": "沿同一病灶轮廓核对与邻近组织的可辨界面，在原图和候选图上以相同窗设和范围判读边界可见性。"
+              },
+              {
+                "concept": "lobulation",
+                "criterion": "沿同一病灶轮廓核对可辨认的分叶轮廓，并保持原文的存在、否定或不确定性。"
+              },
+              {
+                "concept": "spiculation",
+                "criterion": "在可判读的同一病灶边缘核对放射状细线样延伸，并保持原文的存在、否定或不确定性。"
+              }
+            ],
+            "originalAssertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "sourceLanguage": {
+              "negationPresent": true,
+              "uncertaintyPresent": true,
+              "conditionPresent": false,
+              "alternativePresent": false
+            },
+            "wholeStatement": true,
+            "preserveConjunctionAndAlternatives": true,
+            "preserveNegationAndUncertainty": true,
+            "useOriginalApplicability": true,
+            "qualification": "在同一候选的同一病灶一次核对完整原句及确认表述；按原文核对并列、选择、否定、可能性和适用条件。联合表达全部满足才通过，明确不符排除，无法判读待复核。",
+            "requiredInputs": [
+              "sourceSlice",
+              "sourceLesionAnnotation",
+              "candidateSlice",
+              "candidateLesionAnnotation",
+              "lesionCorrespondence"
+            ]
+          },
+          "diagnostics": []
+        }
+      ],
+      "t4_review_rule_ids": [
+        "preserve_finding-98645f028cd034631f5c"
+      ],
+      "blocking_reasons": [],
+      "candidate_diameter_interval_mm": null
+    },
+    {
+      "id": "tendency-767476826a7b7f73460dd329d3c4fb9d0d338c1c71f15009212108bda9b17b34",
+      "version": "94b79d0927d408847c647b0082a3c2d1105f53730044e6cb8c7c54dbafb35a84",
+      "source": {
+        "id": "tendency-767476826a7b7f73460dd329d3c4fb9d0d338c1c71f15009212108bda9b17b34",
+        "sourceType": "user",
+        "sourceRef": {
+          "locator": "T3 受控征象测试 compound",
+          "uri": null
+        },
+        "originalText": "仅在合成轴位 CT 切片左半区内，同一病灶呈椭圆形或分叶状，边界清楚，未见毛刺，可能分叶。",
+        "context": {
+          "status": "not_provided",
+          "fragments": [],
+          "diseaseOrLesion": {
+            "value": "合成结节",
+            "status": "provided",
+            "evidence": []
+          },
+          "modality": {
+            "value": "CT",
+            "status": "provided",
+            "evidence": []
+          },
+          "sequenceOrPhase": {
+            "value": "单张轴位切片",
+            "status": "provided",
+            "evidence": []
+          },
+          "applicability": {
+            "status": "specified",
+            "original_wording": "同一合成切片的左半区，原图与候选采用相同窗设。",
+            "evidence": []
+          },
+          "assertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          }
+        },
+        "tags": [
+          "形态",
+          "边界"
+        ],
+        "role": "primary_candidate",
+        "provenance": {
+          "origin": "manual_entry",
+          "fixture": true,
+          "controlledFixture": false,
+          "engineeringOnly": true,
+          "coverageStatus": null
+        },
+        "approval": {
+          "medicalQualityApproved": false,
+          "text": "unconfirmed",
+          "image": "unconfirmed",
+          "historicalReviews": []
+        },
+        "figures": {
+          "status": "not_checked",
+          "declaredStatus": "not_checked",
+          "paired": [],
+          "proposedFigureIds": []
+        },
+        "locationSuggestion": null
+      },
+      "original_text": "仅在合成轴位 CT 切片左半区内，同一病灶呈椭圆形或分叶状，边界清楚，未见毛刺，可能分叶。",
+      "adopted_text": "仅在合成轴位 CT 切片左半区内，同一病灶呈椭圆形或分叶状，边界清楚，未见毛刺，可能分叶。",
+      "rules": [
+        {
+          "id": "measurement_range-8bc0dda94f6a09b5cea8",
+          "schemaVersion": "t2-verification-rule-1",
+          "kind": "measurement_range",
+          "tendencyId": "tendency-767476826a7b7f73460dd329d3c4fb9d0d338c1c71f15009212108bda9b17b34",
+          "tendencyVersion": "94b79d0927d408847c647b0082a3c2d1105f53730044e6cb8c7c54dbafb35a84",
+          "requirementId": "compound-diameter",
+          "confirmedRequirement": {
+            "id": "compound-diameter",
+            "kind": "measurement_range",
+            "label": "已确认的工程长径区间",
+            "tendencyId": "tendency-767476826a7b7f73460dd329d3c4fb9d0d338c1c71f15009212108bda9b17b34",
+            "metric": "max_axial_diameter",
+            "lower": 17.6,
+            "upper": 19,
+            "unit": "mm"
+          },
+          "sourceType": "user",
+          "sourceRef": {
+            "locator": "T3 受控征象测试 compound",
+            "uri": null
+          },
+          "originalText": "仅在合成轴位 CT 切片左半区内，同一病灶呈椭圆形或分叶状，边界清楚，未见毛刺，可能分叶。",
+          "adoptedText": "仅在合成轴位 CT 切片左半区内，同一病灶呈椭圆形或分叶状，边界清楚，未见毛刺，可能分叶。",
+          "valueAuthority": "confirmed_requirement",
+          "tags": [
+            "形态",
+            "边界"
+          ],
+          "sourceContext": {
+            "status": "not_provided",
+            "fragments": [],
+            "diseaseOrLesion": {
+              "value": "合成结节",
+              "status": "provided",
+              "evidence": []
+            },
+            "modality": {
+              "value": "CT",
+              "status": "provided",
+              "evidence": []
+            },
+            "sequenceOrPhase": {
+              "value": "单张轴位切片",
+              "status": "provided",
+              "evidence": []
+            },
+            "applicability": {
+              "status": "specified",
+              "original_wording": "同一合成切片的左半区，原图与候选采用相同窗设。",
+              "evidence": []
+            },
+            "assertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            }
+          },
+          "sourceApproval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "rewriteApplied": false,
+          "originalAssertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "applicability": {
+            "sameLesion": true,
+            "sourceModality": "CT",
+            "sourceDiseaseOrLesion": "合成结节",
+            "sourceSequenceOrPhase": "单张轴位切片",
+            "sourceConditions": {
+              "status": "specified",
+              "original_wording": "同一合成切片的左半区，原图与候选采用相同窗设。",
+              "evidence": []
+            },
+            "referenceIds": [
+              "compound"
+            ]
+          },
+          "outcomes": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "metric": "max_axial_diameter",
+          "interval": {
+            "lower": 17.6,
+            "upper": 19,
+            "unit": "mm",
+            "closed": true
+          },
+          "observation": {
+            "type": "external_candidate_measurement",
+            "scope": "single_axial_slice",
+            "unit": "mm",
+            "method": "以候选侧同一病灶更新后的标注外轮廓为准，按候选切片二维物理像素间距转换轮廓点坐标，实测两点间最大欧氏距离。",
+            "requiredInputs": [
+              "sourceLesionAnnotation",
+              "candidateLesionAnnotation",
+              "lesionCorrespondence",
+              "candidateAxialSlice",
+              "candidatePixelSpacingMm"
+            ],
+            "sourceImageUse": "verify_source_lesion_and_augmentation_eligibility",
+            "sourceMustMeetTargetRange": false,
+            "missingObservationOutcome": "needs_review",
+            "symbolId": "observedAxialDiameter",
+            "indices": [
+              1
+            ]
+          },
+          "algebraicConstraints": [
+            "diameterLowerBound1",
+            "diameterUpperBound1"
+          ]
+        },
+        {
+          "id": "batch_share-52f09de2489436ca1968",
+          "schemaVersion": "t2-verification-rule-1",
+          "kind": "batch_share",
+          "tendencyId": "tendency-767476826a7b7f73460dd329d3c4fb9d0d338c1c71f15009212108bda9b17b34",
+          "tendencyVersion": "94b79d0927d408847c647b0082a3c2d1105f53730044e6cb8c7c54dbafb35a84",
+          "requirementId": "compound-share",
+          "confirmedRequirement": {
+            "id": "compound-share",
+            "kind": "batch_share",
+            "label": "最终入选复合征象的工程占比",
+            "tendencyId": "tendency-767476826a7b7f73460dd329d3c4fb9d0d338c1c71f15009212108bda9b17b34",
+            "targetShare": 0.5,
+            "comparator": "ge",
+            "unit": "fraction"
+          },
+          "sourceType": "user",
+          "sourceRef": {
+            "locator": "T3 受控征象测试 compound",
+            "uri": null
+          },
+          "originalText": "仅在合成轴位 CT 切片左半区内，同一病灶呈椭圆形或分叶状，边界清楚，未见毛刺，可能分叶。",
+          "adoptedText": "仅在合成轴位 CT 切片左半区内，同一病灶呈椭圆形或分叶状，边界清楚，未见毛刺，可能分叶。",
+          "valueAuthority": "confirmed_requirement",
+          "tags": [
+            "形态",
+            "边界"
+          ],
+          "sourceContext": {
+            "status": "not_provided",
+            "fragments": [],
+            "diseaseOrLesion": {
+              "value": "合成结节",
+              "status": "provided",
+              "evidence": []
+            },
+            "modality": {
+              "value": "CT",
+              "status": "provided",
+              "evidence": []
+            },
+            "sequenceOrPhase": {
+              "value": "单张轴位切片",
+              "status": "provided",
+              "evidence": []
+            },
+            "applicability": {
+              "status": "specified",
+              "original_wording": "同一合成切片的左半区，原图与候选采用相同窗设。",
+              "evidence": []
+            },
+            "assertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            }
+          },
+          "sourceApproval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "rewriteApplied": false,
+          "originalAssertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "applicability": {
+            "sameLesion": true,
+            "sourceModality": "CT",
+            "sourceDiseaseOrLesion": "合成结节",
+            "sourceSequenceOrPhase": "单张轴位切片",
+            "sourceConditions": {
+              "status": "specified",
+              "original_wording": "同一合成切片的左半区，原图与候选采用相同窗设。",
+              "evidence": []
+            },
+            "referenceIds": [
+              "compound"
+            ]
+          },
+          "outcomes": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "targetShare": 0.5,
+          "comparator": "ge",
+          "tolerance": 0,
+          "unit": "fraction",
+          "numerator": "unique_selected_pairs_verified_to_match_this_complete_tendency",
+          "denominator": "all_unique_selected_pairs",
+          "emptySet": "undefined",
+          "unresolvedMembership": "needs_review",
+          "aggregateAcrossRounds": true,
+          "membershipRuleIds": [
+            "measurement_range-8bc0dda94f6a09b5cea8",
+            "preserve_finding-33a32857c4caf01b45bc"
+          ],
+          "algebraicConstraints": [
+            "matchingNonnegative1",
+            "matchingWithinSelected1",
+            "selectedShareBoundary1"
+          ],
+          "algebraicGuard": "hasSelectedPairs",
+          "numeratorSymbol": {
+            "symbolId": "selectedMatchingTendency",
+            "indices": [
+              1
+            ]
+          }
+        },
+        {
+          "id": "preserve_finding-33a32857c4caf01b45bc",
+          "schemaVersion": "t2-verification-rule-1",
+          "kind": "preserve_finding",
+          "tendencyId": "tendency-767476826a7b7f73460dd329d3c4fb9d0d338c1c71f15009212108bda9b17b34",
+          "tendencyVersion": "94b79d0927d408847c647b0082a3c2d1105f53730044e6cb8c7c54dbafb35a84",
+          "requirementId": "compound-finding",
+          "confirmedRequirement": {
+            "id": "compound-finding",
+            "kind": "preserve_finding",
+            "label": "复合征象整句判读",
+            "tendencyId": "tendency-767476826a7b7f73460dd329d3c4fb9d0d338c1c71f15009212108bda9b17b34",
+            "criterion": "先按原标注确认左半区的同一目标，再在相同窗设核对椭圆形或分叶状、清楚边界、无毛刺及分叶可能性。"
+          },
+          "sourceType": "user",
+          "sourceRef": {
+            "locator": "T3 受控征象测试 compound",
+            "uri": null
+          },
+          "originalText": "仅在合成轴位 CT 切片左半区内，同一病灶呈椭圆形或分叶状，边界清楚，未见毛刺，可能分叶。",
+          "adoptedText": "仅在合成轴位 CT 切片左半区内，同一病灶呈椭圆形或分叶状，边界清楚，未见毛刺，可能分叶。",
+          "valueAuthority": "confirmed_requirement",
+          "tags": [
+            "形态",
+            "边界"
+          ],
+          "sourceContext": {
+            "status": "not_provided",
+            "fragments": [],
+            "diseaseOrLesion": {
+              "value": "合成结节",
+              "status": "provided",
+              "evidence": []
+            },
+            "modality": {
+              "value": "CT",
+              "status": "provided",
+              "evidence": []
+            },
+            "sequenceOrPhase": {
+              "value": "单张轴位切片",
+              "status": "provided",
+              "evidence": []
+            },
+            "applicability": {
+              "status": "specified",
+              "original_wording": "同一合成切片的左半区，原图与候选采用相同窗设。",
+              "evidence": []
+            },
+            "assertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            }
+          },
+          "sourceApproval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "rewriteApplied": false,
+          "originalAssertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "applicability": {
+            "sameLesion": true,
+            "sourceModality": "CT",
+            "sourceDiseaseOrLesion": "合成结节",
+            "sourceSequenceOrPhase": "单张轴位切片",
+            "sourceConditions": {
+              "status": "specified",
+              "original_wording": "同一合成切片的左半区，原图与候选采用相同窗设。",
+              "evidence": []
+            },
+            "referenceIds": [
+              "compound"
+            ]
+          },
+          "outcomes": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "status": "ready_for_independent_review",
+          "baseline": "recognizable_variant_of_source_finding",
+          "review": {
+            "method": "compare_annotated_same_lesion_on_source_and_candidate_under_matched_conditions",
+            "criterion": "先按原标注确认左半区的同一目标，再在相同窗设核对椭圆形或分叶状、清楚边界、无毛刺及分叶可能性。",
+            "criterionBasis": "confirmed_criterion",
+            "observableChecks": [
+              {
+                "concept": "oval_shape",
+                "criterion": "在同一切片的目标病灶轮廓上判读整体形状及长、短轴，记录是否可辨认椭圆形轮廓。"
+              },
+              {
+                "concept": "clear_margin",
+                "criterion": "沿同一病灶轮廓核对与邻近组织的可辨界面，在原图和候选图上以相同窗设和范围判读边界可见性。"
+              },
+              {
+                "concept": "lobulation",
+                "criterion": "沿同一病灶轮廓核对可辨认的分叶轮廓，并保持原文的存在、否定或不确定性。"
+              },
+              {
+                "concept": "spiculation",
+                "criterion": "在可判读的同一病灶边缘核对放射状细线样延伸，并保持原文的存在、否定或不确定性。"
+              }
+            ],
+            "originalAssertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "sourceLanguage": {
+              "negationPresent": true,
+              "uncertaintyPresent": true,
+              "conditionPresent": true,
+              "alternativePresent": true
+            },
+            "wholeStatement": true,
+            "preserveConjunctionAndAlternatives": true,
+            "preserveNegationAndUncertainty": true,
+            "useOriginalApplicability": true,
+            "qualification": "在同一候选的同一病灶一次核对完整原句及确认表述；按原文核对并列、选择、否定、可能性和适用条件。联合表达全部满足才通过，明确不符排除，无法判读待复核。",
+            "requiredInputs": [
+              "sourceSlice",
+              "sourceLesionAnnotation",
+              "candidateSlice",
+              "candidateLesionAnnotation",
+              "lesionCorrespondence"
+            ]
+          },
+          "diagnostics": []
+        }
+      ],
+      "t4_review_rule_ids": [
+        "batch_share-52f09de2489436ca1968",
+        "preserve_finding-33a32857c4caf01b45bc"
+      ],
+      "blocking_reasons": [],
+      "candidate_diameter_interval_mm": [
+        17.6,
+        19.0
+      ]
+    },
+    {
+      "id": "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c",
+      "version": "8f29830f6146d63aaf7e7e4deb98787240287dc92ab98f680ac53605f67b3b65",
+      "source": {
+        "id": "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c",
+        "sourceType": "user",
+        "sourceRef": {
+          "locator": "T3 受控征象测试 strengthen",
+          "uri": null
+        },
+        "originalText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+        "context": {
+          "status": "not_provided",
+          "fragments": [],
+          "diseaseOrLesion": {
+            "value": "合成结节",
+            "status": "provided",
+            "evidence": []
+          },
+          "modality": {
+            "value": "CT",
+            "status": "provided",
+            "evidence": []
+          },
+          "sequenceOrPhase": {
+            "value": "单张轴位切片",
+            "status": "provided",
+            "evidence": []
+          },
+          "applicability": {
+            "status": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "assertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          }
+        },
+        "tags": [
+          "形态",
+          "边界"
+        ],
+        "role": "primary_candidate",
+        "provenance": {
+          "origin": "manual_entry",
+          "fixture": true,
+          "controlledFixture": false,
+          "engineeringOnly": true,
+          "coverageStatus": null
+        },
+        "approval": {
+          "medicalQualityApproved": false,
+          "text": "unconfirmed",
+          "image": "unconfirmed",
+          "historicalReviews": []
+        },
+        "figures": {
+          "status": "not_checked",
+          "declaredStatus": "not_checked",
+          "paired": [],
+          "proposedFigureIds": []
+        },
+        "locationSuggestion": null
+      },
+      "original_text": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+      "adopted_text": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+      "rules": [
+        {
+          "id": "preserve_finding-1e2e58540fa734188552",
+          "schemaVersion": "t2-verification-rule-1",
+          "kind": "preserve_finding",
+          "tendencyId": "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c",
+          "tendencyVersion": "8f29830f6146d63aaf7e7e4deb98787240287dc92ab98f680ac53605f67b3b65",
+          "sourceType": "user",
+          "sourceRef": {
+            "locator": "T3 受控征象测试 strengthen",
+            "uri": null
+          },
+          "originalText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+          "adoptedText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+          "valueAuthority": "confirmed_tendency",
+          "tags": [
+            "形态",
+            "边界"
+          ],
+          "sourceContext": {
+            "status": "not_provided",
+            "fragments": [],
+            "diseaseOrLesion": {
+              "value": "合成结节",
+              "status": "provided",
+              "evidence": []
+            },
+            "modality": {
+              "value": "CT",
+              "status": "provided",
+              "evidence": []
+            },
+            "sequenceOrPhase": {
+              "value": "单张轴位切片",
+              "status": "provided",
+              "evidence": []
+            },
+            "applicability": {
+              "status": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "assertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            }
+          },
+          "sourceApproval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "rewriteApplied": false,
+          "originalAssertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "applicability": {
+            "sameLesion": true,
+            "sourceModality": "CT",
+            "sourceDiseaseOrLesion": "合成结节",
+            "sourceSequenceOrPhase": "单张轴位切片",
+            "sourceConditions": {
+              "status": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "referenceIds": [
+              "strengthen"
+            ]
+          },
+          "outcomes": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "status": "ready_for_independent_review",
+          "baseline": "recognizable_variant_of_source_finding",
+          "review": {
+            "method": "compare_annotated_same_lesion_on_source_and_candidate_under_matched_conditions",
+            "criterion": null,
+            "criterionBasis": "deterministic_observable_finding_subset",
+            "observableChecks": [
+              {
+                "concept": "oval_shape",
+                "criterion": "在同一切片的目标病灶轮廓上判读整体形状及长、短轴，记录是否可辨认椭圆形轮廓。"
+              },
+              {
+                "concept": "clear_margin",
+                "criterion": "沿同一病灶轮廓核对与邻近组织的可辨界面，在原图和候选图上以相同窗设和范围判读边界可见性。"
+              }
+            ],
+            "originalAssertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "sourceLanguage": {
+              "negationPresent": false,
+              "uncertaintyPresent": false,
+              "conditionPresent": false,
+              "alternativePresent": false
+            },
+            "wholeStatement": true,
+            "preserveConjunctionAndAlternatives": true,
+            "preserveNegationAndUncertainty": true,
+            "useOriginalApplicability": true,
+            "qualification": "在同一候选的同一病灶一次核对完整原句及确认表述；按原文核对并列、选择、否定、可能性和适用条件。联合表达全部满足才通过，明确不符排除，无法判读待复核。",
+            "requiredInputs": [
+              "sourceSlice",
+              "sourceLesionAnnotation",
+              "candidateSlice",
+              "candidateLesionAnnotation",
+              "lesionCorrespondence"
+            ]
+          },
+          "diagnostics": []
+        },
+        {
+          "id": "strengthen_finding-fdd647080aec940b41cf",
+          "schemaVersion": "t2-verification-rule-1",
+          "kind": "strengthen_finding",
+          "tendencyId": "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c",
+          "tendencyVersion": "8f29830f6146d63aaf7e7e4deb98787240287dc92ab98f680ac53605f67b3b65",
+          "requirementId": "strengthen-diameter-delta",
+          "confirmedRequirement": {
+            "id": "strengthen-diameter-delta",
+            "kind": "strengthen_finding",
+            "label": "已确认的同灶长径强化量",
+            "tendencyId": "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c",
+            "criterion": "候选同一病灶的最大轴位长径比原图至少增加 0.5 mm"
+          },
+          "sourceType": "user",
+          "sourceRef": {
+            "locator": "T3 受控征象测试 strengthen",
+            "uri": null
+          },
+          "originalText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+          "adoptedText": "本合成病例的同一病灶呈椭圆形，边界清楚。",
+          "valueAuthority": "confirmed_requirement",
+          "tags": [
+            "形态",
+            "边界"
+          ],
+          "sourceContext": {
+            "status": "not_provided",
+            "fragments": [],
+            "diseaseOrLesion": {
+              "value": "合成结节",
+              "status": "provided",
+              "evidence": []
+            },
+            "modality": {
+              "value": "CT",
+              "status": "provided",
+              "evidence": []
+            },
+            "sequenceOrPhase": {
+              "value": "单张轴位切片",
+              "status": "provided",
+              "evidence": []
+            },
+            "applicability": {
+              "status": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "assertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            }
+          },
+          "sourceApproval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "rewriteApplied": false,
+          "originalAssertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "applicability": {
+            "sameLesion": true,
+            "sourceModality": "CT",
+            "sourceDiseaseOrLesion": "合成结节",
+            "sourceSequenceOrPhase": "单张轴位切片",
+            "sourceConditions": {
+              "status": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "referenceIds": [
+              "strengthen"
+            ]
+          },
+          "outcomes": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "status": "ready_for_independent_review",
+          "baseline": "compare_source_and_candidate_under_same_review_conditions",
+          "review": {
+            "method": "compare_annotated_same_lesion_on_source_and_candidate_under_matched_conditions",
+            "criterion": "候选同一病灶的最大轴位长径比原图至少增加 0.5 mm",
+            "criterionBasis": "confirmed_criterion",
+            "observableChecks": [
+              {
+                "concept": "oval_shape",
+                "criterion": "在同一切片的目标病灶轮廓上判读整体形状及长、短轴，记录是否可辨认椭圆形轮廓。"
+              },
+              {
+                "concept": "clear_margin",
+                "criterion": "沿同一病灶轮廓核对与邻近组织的可辨界面，在原图和候选图上以相同窗设和范围判读边界可见性。"
+              }
+            ],
+            "originalAssertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "sourceLanguage": {
+              "negationPresent": false,
+              "uncertaintyPresent": false,
+              "conditionPresent": false,
+              "alternativePresent": false
+            },
+            "wholeStatement": true,
+            "preserveConjunctionAndAlternatives": true,
+            "preserveNegationAndUncertainty": true,
+            "useOriginalApplicability": true,
+            "qualification": "在同一候选的同一病灶一次核对完整原句及确认表述；按原文核对并列、选择、否定、可能性和适用条件。联合表达全部满足才通过，明确不符排除，无法判读待复核。",
+            "requiredInputs": [
+              "sourceSlice",
+              "sourceLesionAnnotation",
+              "candidateSlice",
+              "candidateLesionAnnotation",
+              "lesionCorrespondence"
+            ]
+          },
+          "diagnostics": []
+        }
+      ],
+      "t4_review_rule_ids": [
+        "preserve_finding-1e2e58540fa734188552",
+        "strengthen_finding-fdd647080aec940b41cf"
+      ],
+      "blocking_reasons": [],
+      "candidate_diameter_interval_mm": null
+    },
+    {
+      "id": "tendency-d8190506d3df1523aecf5552ddb0aaef9a0b711d7c1253fec8354d00df3e6af3",
+      "version": "a3502ac69eb6cd5786e62ebc6e7f9115b2dd85db97d5f7782b5cb07a99a738c4",
+      "source": {
+        "id": "tendency-d8190506d3df1523aecf5552ddb0aaef9a0b711d7c1253fec8354d00df3e6af3",
+        "sourceType": "user",
+        "sourceRef": {
+          "locator": "T3 受控征象测试 strengthen-unavailable",
+          "uri": null
+        },
+        "originalText": "本合成病例的同一病灶边界清楚。",
+        "context": {
+          "status": "not_provided",
+          "fragments": [],
+          "diseaseOrLesion": {
+            "value": "合成结节",
+            "status": "provided",
+            "evidence": []
+          },
+          "modality": {
+            "value": "CT",
+            "status": "provided",
+            "evidence": []
+          },
+          "sequenceOrPhase": {
+            "value": "单张轴位切片",
+            "status": "provided",
+            "evidence": []
+          },
+          "applicability": {
+            "status": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "assertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          }
+        },
+        "tags": [
+          "边界"
+        ],
+        "role": "primary_candidate",
+        "provenance": {
+          "origin": "manual_entry",
+          "fixture": true,
+          "controlledFixture": false,
+          "engineeringOnly": true,
+          "coverageStatus": null
+        },
+        "approval": {
+          "medicalQualityApproved": false,
+          "text": "unconfirmed",
+          "image": "unconfirmed",
+          "historicalReviews": []
+        },
+        "figures": {
+          "status": "not_checked",
+          "declaredStatus": "not_checked",
+          "paired": [],
+          "proposedFigureIds": []
+        },
+        "locationSuggestion": null
+      },
+      "original_text": "本合成病例的同一病灶边界清楚。",
+      "adopted_text": "本合成病例的同一病灶边界清楚。",
+      "rules": [
+        {
+          "id": "preserve_finding-1222dabef7f463afc0ea",
+          "schemaVersion": "t2-verification-rule-1",
+          "kind": "preserve_finding",
+          "tendencyId": "tendency-d8190506d3df1523aecf5552ddb0aaef9a0b711d7c1253fec8354d00df3e6af3",
+          "tendencyVersion": "a3502ac69eb6cd5786e62ebc6e7f9115b2dd85db97d5f7782b5cb07a99a738c4",
+          "sourceType": "user",
+          "sourceRef": {
+            "locator": "T3 受控征象测试 strengthen-unavailable",
+            "uri": null
+          },
+          "originalText": "本合成病例的同一病灶边界清楚。",
+          "adoptedText": "本合成病例的同一病灶边界清楚。",
+          "valueAuthority": "confirmed_tendency",
+          "tags": [
+            "边界"
+          ],
+          "sourceContext": {
+            "status": "not_provided",
+            "fragments": [],
+            "diseaseOrLesion": {
+              "value": "合成结节",
+              "status": "provided",
+              "evidence": []
+            },
+            "modality": {
+              "value": "CT",
+              "status": "provided",
+              "evidence": []
+            },
+            "sequenceOrPhase": {
+              "value": "单张轴位切片",
+              "status": "provided",
+              "evidence": []
+            },
+            "applicability": {
+              "status": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "assertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            }
+          },
+          "sourceApproval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "rewriteApplied": false,
+          "originalAssertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "applicability": {
+            "sameLesion": true,
+            "sourceModality": "CT",
+            "sourceDiseaseOrLesion": "合成结节",
+            "sourceSequenceOrPhase": "单张轴位切片",
+            "sourceConditions": {
+              "status": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "referenceIds": [
+              "strengthen-unavailable"
+            ]
+          },
+          "outcomes": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "status": "ready_for_independent_review",
+          "baseline": "recognizable_variant_of_source_finding",
+          "review": {
+            "method": "compare_annotated_same_lesion_on_source_and_candidate_under_matched_conditions",
+            "criterion": null,
+            "criterionBasis": "deterministic_observable_finding_subset",
+            "observableChecks": [
+              {
+                "concept": "clear_margin",
+                "criterion": "沿同一病灶轮廓核对与邻近组织的可辨界面，在原图和候选图上以相同窗设和范围判读边界可见性。"
+              }
+            ],
+            "originalAssertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "sourceLanguage": {
+              "negationPresent": false,
+              "uncertaintyPresent": false,
+              "conditionPresent": false,
+              "alternativePresent": false
+            },
+            "wholeStatement": true,
+            "preserveConjunctionAndAlternatives": true,
+            "preserveNegationAndUncertainty": true,
+            "useOriginalApplicability": true,
+            "qualification": "在同一候选的同一病灶一次核对完整原句及确认表述；按原文核对并列、选择、否定、可能性和适用条件。联合表达全部满足才通过，明确不符排除，无法判读待复核。",
+            "requiredInputs": [
+              "sourceSlice",
+              "sourceLesionAnnotation",
+              "candidateSlice",
+              "candidateLesionAnnotation",
+              "lesionCorrespondence"
+            ]
+          },
+          "diagnostics": []
+        },
+        {
+          "id": "strengthen_finding-d490ac89151655e6465e",
+          "schemaVersion": "t2-verification-rule-1",
+          "kind": "strengthen_finding",
+          "tendencyId": "tendency-d8190506d3df1523aecf5552ddb0aaef9a0b711d7c1253fec8354d00df3e6af3",
+          "tendencyVersion": "a3502ac69eb6cd5786e62ebc6e7f9115b2dd85db97d5f7782b5cb07a99a738c4",
+          "requirementId": "strengthen-visual-only",
+          "confirmedRequirement": {
+            "id": "strengthen-visual-only",
+            "kind": "strengthen_finding",
+            "label": "同灶可见性主观等级",
+            "tendencyId": "tendency-d8190506d3df1523aecf5552ddb0aaef9a0b711d7c1253fec8354d00df3e6af3",
+            "criterion": "在相同窗设下由独立阅片者比较同一病灶边界可见性，候选应获得更高等级。"
+          },
+          "sourceType": "user",
+          "sourceRef": {
+            "locator": "T3 受控征象测试 strengthen-unavailable",
+            "uri": null
+          },
+          "originalText": "本合成病例的同一病灶边界清楚。",
+          "adoptedText": "本合成病例的同一病灶边界清楚。",
+          "valueAuthority": "confirmed_requirement",
+          "tags": [
+            "边界"
+          ],
+          "sourceContext": {
+            "status": "not_provided",
+            "fragments": [],
+            "diseaseOrLesion": {
+              "value": "合成结节",
+              "status": "provided",
+              "evidence": []
+            },
+            "modality": {
+              "value": "CT",
+              "status": "provided",
+              "evidence": []
+            },
+            "sequenceOrPhase": {
+              "value": "单张轴位切片",
+              "status": "provided",
+              "evidence": []
+            },
+            "applicability": {
+              "status": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "assertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            }
+          },
+          "sourceApproval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "rewriteApplied": false,
+          "originalAssertion": {
+            "value": "unknown",
+            "original_wording": "",
+            "evidence": []
+          },
+          "applicability": {
+            "sameLesion": true,
+            "sourceModality": "CT",
+            "sourceDiseaseOrLesion": "合成结节",
+            "sourceSequenceOrPhase": "单张轴位切片",
+            "sourceConditions": {
+              "status": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "referenceIds": [
+              "strengthen-unavailable"
+            ]
+          },
+          "outcomes": [
+            "pass",
+            "fail",
+            "needs_review"
+          ],
+          "status": "ready_for_independent_review",
+          "baseline": "compare_source_and_candidate_under_same_review_conditions",
+          "review": {
+            "method": "compare_annotated_same_lesion_on_source_and_candidate_under_matched_conditions",
+            "criterion": "在相同窗设下由独立阅片者比较同一病灶边界可见性，候选应获得更高等级。",
+            "criterionBasis": "confirmed_criterion",
+            "observableChecks": [
+              {
+                "concept": "clear_margin",
+                "criterion": "沿同一病灶轮廓核对与邻近组织的可辨界面，在原图和候选图上以相同窗设和范围判读边界可见性。"
+              }
+            ],
+            "originalAssertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "sourceLanguage": {
+              "negationPresent": false,
+              "uncertaintyPresent": false,
+              "conditionPresent": false,
+              "alternativePresent": false
+            },
+            "wholeStatement": true,
+            "preserveConjunctionAndAlternatives": true,
+            "preserveNegationAndUncertainty": true,
+            "useOriginalApplicability": true,
+            "qualification": "在同一候选的同一病灶一次核对完整原句及确认表述；按原文核对并列、选择、否定、可能性和适用条件。联合表达全部满足才通过，明确不符排除，无法判读待复核。",
+            "requiredInputs": [
+              "sourceSlice",
+              "sourceLesionAnnotation",
+              "candidateSlice",
+              "candidateLesionAnnotation",
+              "lesionCorrespondence"
+            ]
+          },
+          "diagnostics": []
+        }
+      ],
+      "t4_review_rule_ids": [
+        "preserve_finding-1222dabef7f463afc0ea",
+        "strengthen_finding-d490ac89151655e6465e"
+      ],
+      "blocking_reasons": [
+        "strengthening_requires_supported_same_lesion_measurement:strengthen_finding-d490ac89151655e6465e"
+      ],
+      "candidate_diameter_interval_mm": null
+    }
+  ]
+}

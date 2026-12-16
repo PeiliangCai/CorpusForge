@@ -1,0 +1,261 @@
+{
+  "dataset": "Medical Segmentation Decathlon, Task10_Colon",
+  "provider": "Memorial Sloan Kettering Cancer Center",
+  "official_release": "1.0 06/08/2018",
+  "official_registry": "https://registry.opendata.aws/msd/",
+  "citation": "Antonelli et al. The Medical Segmentation Decathlon. Nature Communications 13, 4128 (2022).",
+  "citation_url": "https://doi.org/10.1038/s41467-022-30695-9",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modifications": "从同网格体数据抽取一个轴位平面，同步调整 CT 和标注显示方向，保留 CT 原强度精度和全零标注。该切片派生数据沿用 CC BY-SA 4.0。",
+  "archive": {
+    "url": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task10_Colon.tar",
+    "etag": "\"6b639adce21b4e4fffc3b61ee5682559-745\"",
+    "version_id": "ex4QMP5cErA.m.bE_IPN8xacTja3qjd3",
+    "size_bytes": 6242760704,
+    "members": {
+      "dataset": {
+        "local_name": "dataset.json",
+        "member_name": "Task10_Colon/dataset.json",
+        "inclusive_byte_range": [
+          7680,
+          19804
+        ],
+        "size_bytes": 12125,
+        "sha256": "bd77b3c4c07e149b194f9ea969c7ba07a13cbaecd483b2bbb72b185799e3ff54",
+        "tar_header_byte_offset": 7168
+      },
+      "image": {
+        "local_name": "image-colon_207.nii.gz",
+        "member_name": "Task10_Colon/imagesTr/colon_207.nii.gz",
+        "inclusive_byte_range": [
+          2074280448,
+          2101747739
+        ],
+        "size_bytes": 27467292,
+        "sha256": "5118581f34a0ef784ffd4a7ef14ef167c4e0dd24c219c8ccd9602a6e31677fd5",
+        "tar_header_byte_offset": 2074279936
+      },
+      "label": {
+        "local_name": "label-colon_207.nii.gz",
+        "member_name": "Task10_Colon/labelsTr/colon_207.nii.gz",
+        "inclusive_byte_range": [
+          6228659200,
+          6228748082
+        ],
+        "size_bytes": 88883,
+        "sha256": "551a4c5283ffe2d2f1373f5030c64ce730ac52cd14d0c9ff45f1e6943950f336",
+        "tar_header_byte_offset": 6228658688
+      }
+    }
+  },
+  "case_key": "colon_207-no-annotation",
+  "case_id": "colon_207",
+  "training_entry_zero_based_index": 1,
+  "training_entry": {
+    "image": "./imagesTr/colon_207.nii.gz",
+    "label": "./labelsTr/colon_207.nii.gz"
+  },
+  "annotation_scope": "该轴位层的 MSD Task10_Colon 来源标签全部为 0。此记录只描述数据集在这一层的标注范围。",
+  "slice": {
+    "path": "slice.npz",
+    "sha256": "b21cfb013b9dfabdf103a80c7982a9fcd9958674c2bbfe293530a29bc7a96c3b",
+    "selection": "取与首个主病例最大正标注面积层距离最近的全零标注轴位层，平局取 RAS 体素层索引较低者。",
+    "axial_index_zero_based": 43,
+    "reference_max_annotated_axial_index_zero_based": 36,
+    "axial_index_distance": 7,
+    "nearest_unannotated_tied_indices_zero_based": [
+      43
+    ],
+    "annotated_pixels": 0,
+    "annotated_area_mm2": 0.0,
+    "component_sizes_in_label_order": [],
+    "target_label": null,
+    "protected_labels": [],
+    "source_shape_ijk": [
+      512,
+      512,
+      84
+    ],
+    "shape_rc": [
+      512,
+      512
+    ],
+    "nifti_xyz_unit": "mm",
+    "original_axis_codes_ijk": [
+      "R",
+      "A",
+      "S"
+    ],
+    "canonical_axis_codes_ijk": [
+      "R",
+      "A",
+      "S"
+    ],
+    "display_axis_codes_rck": [
+      "P",
+      "L",
+      "S"
+    ],
+    "source_spacing_mm_ijk": [
+      0.7792969942092896,
+      0.7792969942092896,
+      5.0
+    ],
+    "spacing_mm_rc": [
+      0.7792969942092896,
+      0.7792969942092896
+    ],
+    "source_image_voxel_to_ras_mm": [
+      [
+        0.7792969942092896,
+        0.0,
+        0.0,
+        -195.1107635498047
+      ],
+      [
+        0.0,
+        0.7792969942092896,
+        0.0,
+        -12.61077880859375
+      ],
+      [
+        0.0,
+        0.0,
+        5.0,
+        794.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "source_label_voxel_to_ras_mm": [
+      [
+        0.7792969942092896,
+        0.0,
+        0.0,
+        -195.1107635498047
+      ],
+      [
+        0.0,
+        0.7792969942092896,
+        0.0,
+        -12.61077880859375
+      ],
+      [
+        0.0,
+        0.0,
+        5.0,
+        794.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "source_affine_max_abs_difference": 0.0,
+    "source_transform_codes_qform_sform": {
+      "image": [
+        1,
+        1
+      ],
+      "label": [
+        1,
+        1
+      ]
+    },
+    "canonical_voxel_to_ras_mm": [
+      [
+        0.7792969942092896,
+        0.0,
+        0.0,
+        -195.1107635498047
+      ],
+      [
+        0.0,
+        0.7792969942092896,
+        0.0,
+        -12.61077880859375
+      ],
+      [
+        0.0,
+        0.0,
+        5.0,
+        794.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "display_rck_to_original_ijk": [
+      [
+        0.0,
+        -1.0,
+        0.0,
+        511.0
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0,
+        511.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "display_rck_to_ras_mm": [
+      [
+        0.0,
+        -0.7792969942092896,
+        0.0,
+        203.11000049114227
+      ],
+      [
+        -0.7792969942092896,
+        0.0,
+        0.0,
+        385.6099852323532
+      ],
+      [
+        0.0,
+        0.0,
+        5.0,
+        794.5
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "axial_position_ras_s_mm": 1009.5,
+    "image_dtype": "float32",
+    "source_image_nifti_scaling": [
+      1.0,
+      0.0
+    ],
+    "image_intensity_range": [
+      -1024.0,
+      845.0
+    ]
+  }
+}

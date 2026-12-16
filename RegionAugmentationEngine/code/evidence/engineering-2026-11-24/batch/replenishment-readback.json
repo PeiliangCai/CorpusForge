@@ -1,0 +1,117 @@
+{
+  "schema_version": "t3-simulated-t4-readback-1",
+  "purpose": "independent_numeric_and_spatial_readback",
+  "simulated_t4": true,
+  "source_purpose": "batch_round",
+  "binding": {
+    "task_id": "t3-engineering-2026-11-24",
+    "config_id": "t3-engineering-2026-11-24",
+    "config_revision": 1,
+    "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+    "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+    "model_version": "t3-example-rules-1",
+    "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b"
+  },
+  "fully_reviewed_for_clinical_use": false,
+  "reviewed_candidate_count": 3,
+  "assessments": [
+    {
+      "candidate_id": "b5c7d2adfb4266ea01b0426fc73438da16f7810f51620c3d4da570bb61fc07da",
+      "tendency_id": "example-widen",
+      "source_diameter_mm": 16.5,
+      "candidate_diameter_mm": 18.322707223551873,
+      "delta_mm": 1.8227072235518733,
+      "matches_generation_record": true,
+      "passes_numeric_rules": true,
+      "spatial_checks_pass": true,
+      "region_masks_match_independent_reconstruction": true,
+      "other_lesion_label_mismatch_pixels": 0,
+      "other_lesions_are_protected": true,
+      "changed_image_pixels": 770,
+      "changed_target_mask_pixels": 78,
+      "outside_allowed_image_pixels": 0,
+      "outside_allowed_mask_pixels": 0,
+      "protected_image_pixels": 0,
+      "target_overlap_protected_pixels": 0,
+      "unresolved_visual_rule_ids": [],
+      "batch_rule_ids_for_t4": [],
+      "unchanged_image": false,
+      "eligible_for_simulated_selection": true
+    },
+    {
+      "candidate_id": "6d575dd9d31558c4b00b6b82bece59e916ee909f802112c9aa53e1e1ed1095ea",
+      "tendency_id": "example-widen",
+      "source_diameter_mm": 16.5,
+      "candidate_diameter_mm": 18.2246234529002,
+      "delta_mm": 1.7246234529002002,
+      "matches_generation_record": true,
+      "passes_numeric_rules": true,
+      "spatial_checks_pass": true,
+      "region_masks_match_independent_reconstruction": true,
+      "other_lesion_label_mismatch_pixels": 0,
+      "other_lesions_are_protected": true,
+      "changed_image_pixels": 770,
+      "changed_target_mask_pixels": 70,
+      "outside_allowed_image_pixels": 0,
+      "outside_allowed_mask_pixels": 0,
+      "protected_image_pixels": 0,
+      "target_overlap_protected_pixels": 0,
+      "unresolved_visual_rule_ids": [],
+      "batch_rule_ids_for_t4": [],
+      "unchanged_image": false,
+      "eligible_for_simulated_selection": true
+    },
+    {
+      "candidate_id": "a173b3a0948c90329e11e91f7fb37535d25184f0e2ad6acc7eafde51c3d8a5d7",
+      "tendency_id": "example-preserve-size",
+      "source_diameter_mm": 14.22,
+      "candidate_diameter_mm": 14.195946604576955,
+      "delta_mm": -0.024053395423045743,
+      "matches_generation_record": true,
+      "passes_numeric_rules": true,
+      "spatial_checks_pass": true,
+      "region_masks_match_independent_reconstruction": true,
+      "other_lesion_label_mismatch_pixels": 0,
+      "other_lesions_are_protected": true,
+      "changed_image_pixels": 626,
+      "changed_target_mask_pixels": 34,
+      "outside_allowed_image_pixels": 0,
+      "outside_allowed_mask_pixels": 0,
+      "protected_image_pixels": 0,
+      "target_overlap_protected_pixels": 0,
+      "unresolved_visual_rule_ids": [],
+      "batch_rule_ids_for_t4": [],
+      "unchanged_image": false,
+      "eligible_for_simulated_selection": true
+    }
+  ],
+  "feedback": {
+    "schema_version": "t3-t4-feedback-1",
+    "batch_id": "two-round-engineering",
+    "round_id": "replenishment",
+    "binding": {
+      "task_id": "t3-engineering-2026-11-24",
+      "config_id": "t3-engineering-2026-11-24",
+      "config_revision": 1,
+      "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+      "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+      "model_version": "t3-example-rules-1",
+      "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b"
+    },
+    "simulated_t4": true,
+    "selected": [
+      {
+        "candidate_id": "b5c7d2adfb4266ea01b0426fc73438da16f7810f51620c3d4da570bb61fc07da",
+        "pair_id": "40d98cc51cb331ba1d027ce5f7335559cdee29cc7bd53e3ece40d2b18cf32c89"
+      },
+      {
+        "candidate_id": "6d575dd9d31558c4b00b6b82bece59e916ee909f802112c9aa53e1e1ed1095ea",
+        "pair_id": "97af56d8fd34e6a400f510634443e9c74a22ad147a2784556f396457c6e0458e"
+      },
+      {
+        "candidate_id": "a173b3a0948c90329e11e91f7fb37535d25184f0e2ad6acc7eafde51c3d8a5d7",
+        "pair_id": "98b1a68916e9c166c2a0534be6c3896d0427cc22f809acce6a01163698f595e7"
+      }
+    ]
+  }
+}

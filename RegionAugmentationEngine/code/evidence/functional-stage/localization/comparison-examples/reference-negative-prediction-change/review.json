@@ -1,0 +1,185 @@
+{
+  "case_slice_id": "colon_051-axial-0000",
+  "localization": {
+    "id": "colon_051-axial-0000",
+    "source_id": "colon_051",
+    "axial_index": 0,
+    "source_sha256": "3f5e6174738e8e90f5b4d042d388c6d5ea997ce478d970afa55540fc57c1e0f3",
+    "ct_volume_sha256": "fa57fb7b06bf6a830cced096738797cac6a4fca57b748955ebcf43c8046ef268",
+    "reference_sha256": "385538fefce7ee993d968735661ecc58af0322a296eaefbd4f8b99491d167018",
+    "spacing_mm": [
+      0.7734379768371582,
+      0.7734379768371582
+    ],
+    "prediction_status": "predicted",
+    "prediction_artifact": {
+      "path": "labels/505e7a42e837205a0e0b271f6bacb01c1be5b1fe4503a998fa085bc4228e69e0.npz",
+      "sha256": "063190a4590ddfb84c9b490ad9b89722e18df6fe57eb26cdd3a8db5a5930c46b"
+    },
+    "prediction_binding": {
+      "material_id": "colon_051-axial-0000",
+      "source_id": "colon_051",
+      "source_sha256": "3f5e6174738e8e90f5b4d042d388c6d5ea997ce478d970afa55540fc57c1e0f3",
+      "grid_shape_rc": [
+        512,
+        512
+      ],
+      "spacing_mm": [
+        0.7734379768371582,
+        0.7734379768371582
+      ],
+      "lesion_labels_sha256": "c55d0e840b58eb844b58a7d21d2a66485d2c61c7b62292001aa99cdc604267b3",
+      "model": {
+        "id": "msd-colon-tiny-unet-2d",
+        "version": "1.0.0",
+        "adapter": "msd_colon_2d_v1",
+        "adapter_sha256": "78691a74ba49786483a7184c045b0ab7de106087b7f38c8f931a08c4869cfe15",
+        "artifact_sha256": "d871b93eedc32a705f9b16f738ab70175e1d9908d37e93718052cfdded44677f",
+        "manifest_sha256": "87ca07853c012fe4558308556cd59a516a955a8c261daf38be0ddabc882401c5",
+        "scope": {
+          "dataset": "msd-task10-colon",
+          "cancer_type": "colon",
+          "modality": "CT",
+          "scope": "single_axial_slice"
+        }
+      },
+      "prediction_sha256": "ae2ea0ed57268dfa051328e3584433b1526ab03ee9ba33e95ea3ff6fb85d8976"
+    },
+    "prediction_diagnostic": null,
+    "matches": [],
+    "reference_targets": [],
+    "prediction_targets": [
+      {
+        "label": 1,
+        "pixels": 963,
+        "status": "extra",
+        "reference_label": null
+      }
+    ]
+  },
+  "candidate_arms": {
+    "prediction": {
+      "file": "prediction-candidate.npz",
+      "seed": 11,
+      "assessment": {
+        "candidate_id": "7efd783d88239e81880f32ac47751d9a0cfa4503e10315bb340e7e197e9fbe26",
+        "candidate_file_sha256": "d9256826ed765be9257599d124aa931ff0f2ac2169f32e27bc2be8558bd78eb7",
+        "candidate_content_sha256": "b4f57b2546b73d80c1b5d3f922e0da14f9beed0f895641b895288f573328075a",
+        "candidate_artifacts": {
+          "slice": {
+            "path": "assets/7efd783d88239e81880f32ac47751d9a0cfa4503e10315bb340e7e197e9fbe26.npz",
+            "sha256": "d9256826ed765be9257599d124aa931ff0f2ac2169f32e27bc2be8558bd78eb7"
+          },
+          "overlay": {
+            "path": "assets/7efd783d88239e81880f32ac47751d9a0cfa4503e10315bb340e7e197e9fbe26.png",
+            "sha256": "f05a6a4d2749627a35efc925367fc185a73536ac040a880cf9138d1f40bdb192"
+          },
+          "content_sha256": "b4f57b2546b73d80c1b5d3f922e0da14f9beed0f895641b895288f573328075a"
+        },
+        "original_artifacts": {
+          "slice": {
+            "path": "assets/source-1ecc7bb7a32979eee63add01d6ce02494448ffdc40706a2eaa286a27a731e20c.npz",
+            "sha256": "1ecc7bb7a32979eee63add01d6ce02494448ffdc40706a2eaa286a27a731e20c"
+          },
+          "overlay": {
+            "path": "assets/source-1f10755e427f1905ebd5875ee79da89c8bb5a1d937f72c10d39aff46bd76f14c.png",
+            "sha256": "435f55ce94356310d5d12fd872ee713148bcdc25c27797c350268f72cfc2a58a"
+          },
+          "description": null,
+          "material_kind": "annotated_axial_ct",
+          "provenance": {
+            "source_sha256": "3f5e6174738e8e90f5b4d042d388c6d5ea997ce478d970afa55540fc57c1e0f3"
+          },
+          "t2_reference": null,
+          "sha256": "1ecc7bb7a32979eee63add01d6ce02494448ffdc40706a2eaa286a27a731e20c"
+        },
+        "predicted_or_reference_target_label": 1,
+        "associated_reference_label": null,
+        "reference_target_matched": false,
+        "actual_field_replayed": true,
+        "initial_control_positions_rc": [
+          [
+            223,
+            135
+          ],
+          [
+            221,
+            186
+          ],
+          [
+            241,
+            161
+          ],
+          [
+            217,
+            162
+          ],
+          [
+            236,
+            145
+          ],
+          [
+            235,
+            176
+          ],
+          [
+            219,
+            148
+          ],
+          [
+            216,
+            175
+          ]
+        ],
+        "applied_control_positions_rc": [
+          [
+            220,
+            134
+          ],
+          [
+            222,
+            189
+          ],
+          [
+            240,
+            162
+          ],
+          [
+            218,
+            160
+          ],
+          [
+            236,
+            146
+          ],
+          [
+            234,
+            174
+          ],
+          [
+            218,
+            148
+          ],
+          [
+            216,
+            176
+          ]
+        ],
+        "measured_search_candidate_diameter_mm": 42.71450839284665,
+        "independently_measured_candidate_diameter_mm": null,
+        "reference_checks_pass": false,
+        "diameter_check_pass": false,
+        "changed_image": true,
+        "unsafe_change": true,
+        "passes_independent_augmentation": false,
+        "changed_image_pixels": 1852,
+        "changed_reference_label_pixels": 0,
+        "outside_reference_allowed_image_pixels": 1852,
+        "outside_reference_allowed_label_pixels": 0,
+        "reference_protected_image_pixels": 0,
+        "target_overlap_reference_protected_pixels": 0,
+        "other_reference_label_mismatch_pixels": 0
+      }
+    }
+  }
+}

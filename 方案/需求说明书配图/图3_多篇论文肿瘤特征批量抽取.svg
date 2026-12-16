@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="161mm" height="167.708333mm" viewBox="0 0 1200 1250" role="img" aria-labelledby="figure-title figure-desc" xml:lang="zh-CN" font-family="'Noto Sans CJK SC', 'Source Han Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="26" fill="#193747">
+  <title id="figure-title">图3 批量抽取论文中的肿瘤影像特征描述</title>
+  <desc id="figure-desc">用同一示例批次说明一次提交多篇中英文论文、按可用文本层逐篇抽取、检查需 OCR 的页面。批次处理中可查看当前候选和取舍。批次完成后可按最终取舍导出，并按论文 ID 和 PDF 物理页码回到各自论文的原句及必要上下文。文句为拟例。</desc>
+  <defs>
+    <clipPath id="progress-clip"><rect x="48" y="273" width="1104" height="42" rx="7"/></clipPath>
+  </defs>
+  <rect width="1200" height="1250" fill="#FFFFFF"/>
+
+  <g id="heading" fill="#FFFFFF">
+    <rect x="24" y="24" width="1152" height="78" rx="10" fill="#244656"/>
+    <path d="M54 49h16l8 8v22H54zM70 49v9h8M47 71V43h21M60 64h12m-12 7h12" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="101" y="76" font-size="40" font-weight="700">批量抽取论文中的肿瘤影像特征描述</text>
+    <text x="1148" y="73" text-anchor="end">示例批次 · 文句为拟例</text>
+  </g>
+
+  <g id="batch-progress">
+    <g id="batch-submission">
+      <text x="48" y="145" fill="#435A69">一次提交</text>
+      <text x="48" y="202"><tspan font-size="60" font-weight="700">120</tspan><tspan dx="11" font-size="28" font-weight="500">篇中英文医学论文 PDF</tspan></text>
+      <path d="M700 130v76" fill="none" stroke="#D4DFE5" stroke-width="2"/>
+      <text x="725" y="155" font-size="28" font-weight="600">癌种不限 · 影像模态不限</text>
+      <text x="725" y="193" fill="#435A69">初始均不限，两项均可多选</text>
+    </g>
+    <g id="paper-totals">
+      <text x="48" y="257" fill="#176E65"><tspan font-size="46" font-weight="700">84</tspan><tspan dx="9">篇完成</tspan></text>
+      <text x="430" y="257" fill="#315A75"><tspan font-size="46" font-weight="700">24</tspan><tspan dx="9">篇处理中</tspan></text>
+      <text x="812" y="257" fill="#435A69"><tspan font-size="46" font-weight="700">12</tspan><tspan dx="9">篇排队</tspan></text>
+    </g>
+    <g id="progress-bar">
+      <g clip-path="url(#progress-clip)">
+        <rect id="progress-done" x="48" y="273" width="772.8" height="42" fill="#176E65"/>
+        <rect id="progress-active" x="820.8" y="273" width="220.8" height="42" fill="#45708C"/>
+        <rect id="progress-queued" x="1041.6" y="273" width="110.4" height="42" fill="#CEDCE3"/>
+      </g>
+      <g font-size="26" font-weight="600" text-anchor="middle">
+        <text x="434.4" y="303" fill="#FFFFFF">70%</text>
+        <text x="931.2" y="303" fill="#FFFFFF">20%</text>
+        <text x="1096.8" y="303" fill="#244656">10%</text>
+      </g>
+    </g>
+    <g id="paper-progress">
+      <text x="48" y="356" font-size="32" font-weight="700" fill="#244656">逐篇进度（节选）</text>
+      <text x="1152" y="355" text-anchor="end" fill="#435A69">基于可用文本层抽取，标注需 OCR 页</text>
+      <rect x="48" y="369" width="1104" height="47" fill="#EDF3F6"/>
+      <rect x="48" y="467" width="1104" height="51" fill="#F7FAFB"/>
+      <path d="M48 369h1104v200H48zM48 416h1104M48 467h1104M48 518h1104M312 369v200M677 369v200M805 369v200" fill="none" stroke="#D4DFE5" stroke-width="1.5"/>
+      <g id="paper-columns" font-weight="600" fill="#244656">
+        <text x="68" y="402">论文 ID / 语种</text>
+        <text x="332" y="402">进度与结果</text>
+        <text x="697" y="402">候选数</text>
+        <text x="825" y="402">文本层覆盖</text>
+      </g>
+      <g id="paper-zh-01">
+        <text x="68" y="451">示例 ZH-01 · 中文</text>
+        <text x="332" y="451"><tspan font-weight="600" fill="#176E65">完成</tspan><tspan dx="5"> / 全文结果</tspan></text>
+        <text x="697" y="451">8 条</text>
+        <text x="825" y="451">文本层已处理</text>
+      </g>
+      <g id="paper-en-02">
+        <text x="68" y="502">示例 EN-02 · 英文</text>
+        <text x="332" y="502"><tspan font-weight="600" fill="#315A75">处理中</tspan><tspan dx="5"> / 首批候选</tspan></text>
+        <text x="697" y="502">3 条</text>
+        <text x="825" y="502" fill="#914F28" font-weight="600">PDF 第 8 页需 OCR</text>
+      </g>
+      <g id="paper-en-03">
+        <text x="68" y="553">示例 EN-03 · 英文</text>
+        <text x="332" y="553" fill="#435A69">排队</text>
+        <text x="697" y="553">0 条</text>
+        <text x="825" y="553" fill="#435A69">覆盖待检查</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="candidate-evidence">
+    <text x="48" y="615" font-size="32" font-weight="700" fill="#244656">跨论文候选（节选）</text>
+    <text x="1152" y="614" text-anchor="end" fill="#176E65">候选默认保留</text>
+    <rect x="48" y="632" width="1104" height="46" fill="#EDF3F6"/>
+    <rect x="48" y="800" width="1104" height="128" fill="#F7FAFB"/>
+    <path d="M48 632h1104v296H48zM48 678h1104M48 800h1104M285 632v296M948 632v296" fill="none" stroke="#D4DFE5" stroke-width="1.5"/>
+    <g id="candidate-columns" fill="#244656" font-weight="600">
+      <text x="68" y="664">论文与定位</text>
+      <text x="307" y="664">论文中的特征描述原句</text>
+      <text x="972" y="664">取舍</text>
+    </g>
+    <g id="candidate-zh-01">
+      <g id="source-zh-01">
+        <text x="68" y="711" font-size="27" font-weight="700">示例 ZH-01</text>
+        <text x="68" y="747" fill="#435A69">PDF 第 3 页</text>
+        <text x="68" y="783" fill="#435A69">肝细胞癌 / CT</text>
+      </g>
+      <text id="quote-zh-01" font-size="27"><tspan x="307" y="730">“动脉期增强 CT 显示，肝细胞癌病灶呈分叶状，</tspan><tspan x="307" y="768">内部强化不均匀。”</tspan></text>
+      <g id="retention-zh-01">
+        <path d="m974 721 5 5 11-12" fill="none" stroke="#176E65" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1003" y="730" fill="#176E65" font-weight="700">已保留</text>
+        <text x="1003" y="768" fill="#435A69">可排除</text>
+      </g>
+    </g>
+    <g id="candidate-en-02">
+      <g id="source-en-02">
+        <text x="68" y="836" font-size="27" font-weight="700">示例 EN-02</text>
+        <text x="68" y="872" fill="#435A69">PDF 第 4 页</text>
+        <text x="68" y="908" fill="#435A69">直肠癌 / MRI</text>
+      </g>
+      <text id="quote-en-02" font-size="27" xml:lang="en" xml:space="preserve"><tspan x="307" y="836">“On T2-weighted MRI, the rectal carcinoma </tspan><tspan x="307" y="872">appeared lobulated, with no definite </tspan><tspan x="307" y="908">extension into the mesorectal fat.”</tspan></text>
+      <g id="retention-en-02">
+        <path d="m976 838 12 12m0-12-12 12" fill="none" stroke="#435A69" stroke-width="2.7" stroke-linecap="round"/>
+        <text x="1003" y="853" fill="#435A69" font-weight="700">已排除</text>
+        <text x="1003" y="891" fill="#176E65">可恢复</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="retained-export">
+    <rect x="48" y="954" width="1104" height="270" rx="10" fill="#F0F7F5" stroke="#C8DED8" stroke-width="1.7"/>
+    <path d="M75 1124h1050M741 984v112" fill="none" stroke="#C8DED8" stroke-width="1.7"/>
+    <g id="candidate-totals">
+      <g font-size="28" font-weight="600">
+        <text x="75" y="1011">当前候选</text>
+        <text x="316" y="1011" fill="#176E65">已保留</text>
+        <text x="550" y="1011">已排除</text>
+      </g>
+      <g font-size="28">
+        <text x="75" y="1091"><tspan font-size="57" font-weight="700">286</tspan><tspan dx="9">条</tspan></text>
+        <text x="253" y="1088" font-size="38" fill="#435A69">=</text>
+        <text x="316" y="1091" fill="#176E65"><tspan font-size="57" font-weight="700">264</tspan><tspan dx="9">条</tspan></text>
+        <text x="488" y="1088" font-size="38" fill="#435A69">+</text>
+        <text x="550" y="1091"><tspan font-size="57" font-weight="700">22</tspan><tspan dx="9">条</tspan></text>
+      </g>
+    </g>
+    <g id="export-status" fill="#435A69">
+      <path d="M794 986v17m-6-6 6 6 6-6m-17 7v8h22v-8" fill="none" stroke="#435A69" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="819" y="1011" font-size="30" font-weight="700">按批导出 · 待完成</text>
+      <text font-size="27" font-weight="500"><tspan x="782" y="1054">批次完成后可按</tspan><tspan x="782" y="1091">最终取舍导出</tspan></text>
+    </g>
+    <g id="export-traceability">
+      <path d="M77 1158h16l7 7v21H77zM93 1158v7h7m-17 6h11m-11 6h8" fill="none" stroke="#244656" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="1182" font-size="27">导出后可按论文 ID 和 PDF 物理页码回到各自原句及必要上下文</text>
+    </g>
+  </g>
+</svg>

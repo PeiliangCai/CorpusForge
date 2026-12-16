@@ -1,0 +1,703 @@
+{
+  "scope": "真实单片的工程几何回算。临床适用性及独立定性评估待验证。",
+  "original_source": "input/source.json",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Antonelli et al. The Medical Segmentation Decathlon. Nature Communications 13, 4128 (2022).",
+  "source_registry": "https://registry.opendata.aws/msd/",
+  "derivative_modifications": "候选为同一二维切片在标注病灶邻域作 MLS 变形的派生数据。对照图显示局部裁剪和显示窗。",
+  "manifest": "comparison/manifest.json",
+  "manifest_sha256": "2974b4635be1600c27d481173510646464cfa32e22790affaf428eba2950a81c",
+  "independent_measurement": "对标注边界的前景像素中心计算全部物理欧氏点对距离，坐标由切片到 RAS 的变换得到。",
+  "raw_proposal_count_source": "试验分母及未落盘提案分类由 CLI 试验记录调和，返回候选读取逐像素证据独立验证。",
+  "original_diameter_mm": 49.28797010275224,
+  "original_endpoints_rc": [
+    [
+      147,
+      357
+    ],
+    [
+      200,
+      385
+    ]
+  ],
+  "original_endpoints_ras_mm": [
+    [
+      -92.34895920753479,
+      110.72690629959106,
+      -225.5
+    ],
+    [
+      -115.37240672111511,
+      67.14680922031403,
+      -225.5
+    ]
+  ],
+  "original_in_interval": false,
+  "closed_interval_mm": [
+    49.78797010275224,
+    51.28797010275224
+  ],
+  "allowed_pixels": 3106,
+  "protected_pixels": 0,
+  "trials": 9,
+  "total_evaluations": 540,
+  "returned_candidates": 8,
+  "methods": {
+    "mhoa": {
+      "evaluations": 180,
+      "interval_feasible_proposals": {
+        "numerator": 3,
+        "denominator": 180
+      },
+      "geometrically_invalid_proposals": {
+        "numerator": 171,
+        "denominator": 180
+      },
+      "geometric_rejection_reasons": {
+        "deformation folds or collapses the image grid": 153,
+        "inverse deformation samples a forbidden or protected pixel": 18
+      },
+      "non_target_abnormal_proposals": {
+        "numerator": 0,
+        "denominator": 180
+      },
+      "measured_proposals_outside_interval": {
+        "numerator": 6,
+        "denominator": 180
+      },
+      "identity_image_proposals": {
+        "numerator": 3,
+        "denominator": 180
+      },
+      "runs_with_returned_candidates": {
+        "numerator": 2,
+        "denominator": 3
+      },
+      "returned_candidates": 2,
+      "unchanged_returned_candidates": {
+        "numerator": 0,
+        "denominator": 2
+      },
+      "returned_candidate_diameter_range_mm": [
+        50.427099688651644,
+        51.119555974329984
+      ],
+      "search_seconds": 0.6018475429991668,
+      "elapsed_seconds": 0.9797742449991347
+    },
+    "mscea": {
+      "evaluations": 180,
+      "interval_feasible_proposals": {
+        "numerator": 69,
+        "denominator": 180
+      },
+      "geometrically_invalid_proposals": {
+        "numerator": 25,
+        "denominator": 180
+      },
+      "geometric_rejection_reasons": {
+        "deformation folds or collapses the image grid": 25
+      },
+      "non_target_abnormal_proposals": {
+        "numerator": 0,
+        "denominator": 180
+      },
+      "measured_proposals_outside_interval": {
+        "numerator": 86,
+        "denominator": 180
+      },
+      "identity_image_proposals": {
+        "numerator": 3,
+        "denominator": 180
+      },
+      "runs_with_returned_candidates": {
+        "numerator": 3,
+        "denominator": 3
+      },
+      "returned_candidates": 3,
+      "unchanged_returned_candidates": {
+        "numerator": 0,
+        "denominator": 3
+      },
+      "returned_candidate_diameter_range_mm": [
+        50.40027676138756,
+        50.427099688651644
+      ],
+      "search_seconds": 0.782265826001094,
+      "elapsed_seconds": 1.2788725150021492
+    },
+    "hybrid": {
+      "evaluations": 180,
+      "interval_feasible_proposals": {
+        "numerator": 39,
+        "denominator": 180
+      },
+      "geometrically_invalid_proposals": {
+        "numerator": 103,
+        "denominator": 180
+      },
+      "geometric_rejection_reasons": {
+        "deformation folds or collapses the image grid": 92,
+        "inverse deformation samples a forbidden or protected pixel": 11
+      },
+      "non_target_abnormal_proposals": {
+        "numerator": 0,
+        "denominator": 180
+      },
+      "measured_proposals_outside_interval": {
+        "numerator": 38,
+        "denominator": 180
+      },
+      "identity_image_proposals": {
+        "numerator": 3,
+        "denominator": 180
+      },
+      "runs_with_returned_candidates": {
+        "numerator": 3,
+        "denominator": 3
+      },
+      "returned_candidates": 3,
+      "unchanged_returned_candidates": {
+        "numerator": 0,
+        "denominator": 3
+      },
+      "returned_candidate_diameter_range_mm": [
+        50.48739917172297,
+        50.7478689959114
+      ],
+      "search_seconds": 0.6822714330010058,
+      "elapsed_seconds": 1.177562951001164
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "2de1e72c1c12971b7e19a3739fa0f158bc1f98a8df5c25ea3063d75cecfa5ae5",
+      "method": "mhoa",
+      "seed": 23,
+      "run_id": "c2c665811521e818e5522a5d21702dedd1f075efa5ed2b6932ae7eb4758a9708",
+      "material_id": "colon_086-axial-67",
+      "lesion_id": "colon_086-lesion-1",
+      "tendency_id": "example-size",
+      "original_slice": "assets/source-54145429d24a6b5f31fa98bc2fd1441e42a6ebd0c4be5ca2cd1c624855fafff7.npz",
+      "candidate_slice": "assets/2de1e72c1c12971b7e19a3739fa0f158bc1f98a8df5c25ea3063d75cecfa5ae5.npz",
+      "candidate_diameter_mm": 51.119555974329984,
+      "diameter_delta_mm": 1.8315858715777438,
+      "endpoints_rc": [
+        [
+          144,
+          355
+        ],
+        [
+          200,
+          382
+        ]
+      ],
+      "endpoints_ras_mm": [
+        [
+          -90.70442724227905,
+          113.19370424747467,
+          -225.5
+        ],
+        [
+          -112.9056087732315,
+          67.14680922031403,
+          -225.5
+        ]
+      ],
+      "changed_image_pixels": 2855,
+      "changed_target_mask_pixels": 380,
+      "outside_allowed_image_pixels": 0,
+      "outside_allowed_mask_pixels": 0,
+      "protected_image_pixels": 0,
+      "target_overlap_protected_pixels": 0,
+      "other_lesion_label_mismatch_pixels": 0,
+      "same_image_and_labels": false,
+      "correspondence_matches": true,
+      "target_has_single_component": true,
+      "passes_numeric_interval": true,
+      "recorded_diameter_matches": true,
+      "recorded_changes_match": true,
+      "area_masks_match": true,
+      "spatial_checks_pass": true,
+      "check_failures": [],
+      "target_area_pixels": 1624,
+      "target_area_mm2": 1098.0210662076465,
+      "target_contour_pixels": 218,
+      "target_mask_intersection_pixels": 1378,
+      "target_contour_intersection_pixels": 23,
+      "target_mask_dice": 0.8788265306122449,
+      "protected_annotation_pixels": 0,
+      "candidate_array_sha256": "3a337c5d3014a66f70cbe887cd09efa84b07821ff4ecc88bc4c7c404564c8d45",
+      "candidate_archive_sha256": "a81ad2ec4b8a729f9385e4083bed1ff28c95abd029a1bbfb2dcdc6e2dfe70d6f"
+    },
+    {
+      "candidate_id": "5f0eba16ad68911b53a756709f77b295ef87685f94b9324d7acd2a7c805d5077",
+      "method": "mhoa",
+      "seed": 37,
+      "run_id": "564a8cd01ad85a9b08f882097b48b6537cc6b4f123fc54a000a7b265e1774921",
+      "material_id": "colon_086-axial-67",
+      "lesion_id": "colon_086-lesion-1",
+      "tendency_id": "example-size",
+      "original_slice": "assets/source-54145429d24a6b5f31fa98bc2fd1441e42a6ebd0c4be5ca2cd1c624855fafff7.npz",
+      "candidate_slice": "assets/5f0eba16ad68911b53a756709f77b295ef87685f94b9324d7acd2a7c805d5077.npz",
+      "candidate_diameter_mm": 50.427099688651644,
+      "diameter_delta_mm": 1.1391295858994042,
+      "endpoints_rc": [
+        [
+          147,
+          359
+        ],
+        [
+          203,
+          384
+        ]
+      ],
+      "endpoints_ras_mm": [
+        [
+          -93.99349117279053,
+          110.72690629959106,
+          -225.5
+        ],
+        [
+          -114.55014073848724,
+          64.68001127243042,
+          -225.5
+        ]
+      ],
+      "changed_image_pixels": 2855,
+      "changed_target_mask_pixels": 281,
+      "outside_allowed_image_pixels": 0,
+      "outside_allowed_mask_pixels": 0,
+      "protected_image_pixels": 0,
+      "target_overlap_protected_pixels": 0,
+      "other_lesion_label_mismatch_pixels": 0,
+      "same_image_and_labels": false,
+      "correspondence_matches": true,
+      "target_has_single_component": true,
+      "passes_numeric_interval": true,
+      "recorded_diameter_matches": true,
+      "recorded_changes_match": true,
+      "area_masks_match": true,
+      "spatial_checks_pass": true,
+      "check_failures": [],
+      "target_area_pixels": 1633,
+      "target_area_mm2": 1104.1061583233293,
+      "target_contour_pixels": 215,
+      "target_mask_intersection_pixels": 1432,
+      "target_contour_intersection_pixels": 52,
+      "target_mask_dice": 0.9106518282988871,
+      "protected_annotation_pixels": 0,
+      "candidate_array_sha256": "bab872ec35e47f0cb5a09c0270f06e8dcda0756feaab7a9b14b61ed948893119",
+      "candidate_archive_sha256": "f51a69a3988204feea667635b4c07b2e3ac96f55ac7f8872312c6f0440250fad"
+    },
+    {
+      "candidate_id": "9fd25e9ee310faac1004a2278706027cb2169b4be33734760d6d19f0977e4041",
+      "method": "mscea",
+      "seed": 11,
+      "run_id": "17a9f0d69ec70bb4ced681ea89f8af0c3b468e0bfcea613b937ea54a7d50e293",
+      "material_id": "colon_086-axial-67",
+      "lesion_id": "colon_086-lesion-1",
+      "tendency_id": "example-size",
+      "original_slice": "assets/source-54145429d24a6b5f31fa98bc2fd1441e42a6ebd0c4be5ca2cd1c624855fafff7.npz",
+      "candidate_slice": "assets/9fd25e9ee310faac1004a2278706027cb2169b4be33734760d6d19f0977e4041.npz",
+      "candidate_diameter_mm": 50.40027676138756,
+      "diameter_delta_mm": 1.112306658635319,
+      "endpoints_rc": [
+        [
+          147,
+          358
+        ],
+        [
+          201,
+          387
+        ]
+      ],
+      "endpoints_ras_mm": [
+        [
+          -93.17122519016266,
+          110.72690629959106,
+          -225.5
+        ],
+        [
+          -117.01693868637085,
+          66.32454323768616,
+          -225.5
+        ]
+      ],
+      "changed_image_pixels": 2855,
+      "changed_target_mask_pixels": 202,
+      "outside_allowed_image_pixels": 0,
+      "outside_allowed_mask_pixels": 0,
+      "protected_image_pixels": 0,
+      "target_overlap_protected_pixels": 0,
+      "other_lesion_label_mismatch_pixels": 0,
+      "same_image_and_labels": false,
+      "correspondence_matches": true,
+      "target_has_single_component": true,
+      "passes_numeric_interval": true,
+      "recorded_diameter_matches": true,
+      "recorded_changes_match": true,
+      "area_masks_match": true,
+      "spatial_checks_pass": true,
+      "check_failures": [],
+      "target_area_pixels": 1606,
+      "target_area_mm2": 1085.8508819762808,
+      "target_contour_pixels": 210,
+      "target_mask_intersection_pixels": 1458,
+      "target_contour_intersection_pixels": 45,
+      "target_mask_dice": 0.9352148813341886,
+      "protected_annotation_pixels": 0,
+      "candidate_array_sha256": "4695b6f20ab3c06e86c3f8ab88a418a5a601b9300630cc13f3d81a18fbc26720",
+      "candidate_archive_sha256": "c349b8e9e130dd6069d8bea7062cd521570ef08876b9908c36d2fe7a2c7eb0a0"
+    },
+    {
+      "candidate_id": "5162f87437c66e95ddd49e9c60a5ef1881e7bbaf159249e979f740489523a74c",
+      "method": "mscea",
+      "seed": 23,
+      "run_id": "c6415fd15afbb64cecebca96884e2d2884c1f3275e45f187be5941a49b9017d6",
+      "material_id": "colon_086-axial-67",
+      "lesion_id": "colon_086-lesion-1",
+      "tendency_id": "example-size",
+      "original_slice": "assets/source-54145429d24a6b5f31fa98bc2fd1441e42a6ebd0c4be5ca2cd1c624855fafff7.npz",
+      "candidate_slice": "assets/5162f87437c66e95ddd49e9c60a5ef1881e7bbaf159249e979f740489523a74c.npz",
+      "candidate_diameter_mm": 50.427099688651644,
+      "diameter_delta_mm": 1.1391295858994042,
+      "endpoints_rc": [
+        [
+          146,
+          358
+        ],
+        [
+          202,
+          383
+        ]
+      ],
+      "endpoints_ras_mm": [
+        [
+          -93.17122519016266,
+          111.54917228221893,
+          -225.5
+        ],
+        [
+          -113.72787475585938,
+          65.50227725505829,
+          -225.5
+        ]
+      ],
+      "changed_image_pixels": 2854,
+      "changed_target_mask_pixels": 152,
+      "outside_allowed_image_pixels": 0,
+      "outside_allowed_mask_pixels": 0,
+      "protected_image_pixels": 0,
+      "target_overlap_protected_pixels": 0,
+      "other_lesion_label_mismatch_pixels": 0,
+      "same_image_and_labels": false,
+      "correspondence_matches": true,
+      "target_has_single_component": true,
+      "passes_numeric_interval": true,
+      "recorded_diameter_matches": true,
+      "recorded_changes_match": true,
+      "area_masks_match": true,
+      "spatial_checks_pass": true,
+      "check_failures": [],
+      "target_area_pixels": 1464,
+      "target_area_mm2": 989.8416508177305,
+      "target_contour_pixels": 205,
+      "target_mask_intersection_pixels": 1412,
+      "target_contour_intersection_pixels": 79,
+      "target_mask_dice": 0.9489247311827957,
+      "protected_annotation_pixels": 0,
+      "candidate_array_sha256": "623962f26c0fbeb0bcc8b2f1aab2844dc9f11cb82a04c74f62552e26c05450da",
+      "candidate_archive_sha256": "f4260845fff46bee0a7d41a79374348a420df5caf96b46a1d3ef9a6cc9e5d747"
+    },
+    {
+      "candidate_id": "7c36bb7e87092fd74785de4f4560ab0832049daef262aae3d05ba35fff4e80bc",
+      "method": "mscea",
+      "seed": 37,
+      "run_id": "bcab917a7a86aef24097ad2370520f6bca8513ef0cfe7833687b171e2a14f40c",
+      "material_id": "colon_086-axial-67",
+      "lesion_id": "colon_086-lesion-1",
+      "tendency_id": "example-size",
+      "original_slice": "assets/source-54145429d24a6b5f31fa98bc2fd1441e42a6ebd0c4be5ca2cd1c624855fafff7.npz",
+      "candidate_slice": "assets/7c36bb7e87092fd74785de4f4560ab0832049daef262aae3d05ba35fff4e80bc.npz",
+      "candidate_diameter_mm": 50.40027676138756,
+      "diameter_delta_mm": 1.112306658635319,
+      "endpoints_rc": [
+        [
+          146,
+          356
+        ],
+        [
+          200,
+          385
+        ]
+      ],
+      "endpoints_ras_mm": [
+        [
+          -91.52669322490692,
+          111.54917228221893,
+          -225.5
+        ],
+        [
+          -115.37240672111511,
+          67.14680922031403,
+          -225.5
+        ]
+      ],
+      "changed_image_pixels": 2853,
+      "changed_target_mask_pixels": 90,
+      "outside_allowed_image_pixels": 0,
+      "outside_allowed_mask_pixels": 0,
+      "protected_image_pixels": 0,
+      "target_overlap_protected_pixels": 0,
+      "other_lesion_label_mismatch_pixels": 0,
+      "same_image_and_labels": false,
+      "correspondence_matches": true,
+      "target_has_single_component": true,
+      "passes_numeric_interval": true,
+      "recorded_diameter_matches": true,
+      "recorded_changes_match": true,
+      "area_masks_match": true,
+      "spatial_checks_pass": true,
+      "check_failures": [],
+      "target_area_pixels": 1538,
+      "target_area_mm2": 1039.8746304355666,
+      "target_contour_pixels": 204,
+      "target_mask_intersection_pixels": 1480,
+      "target_contour_intersection_pixels": 117,
+      "target_mask_dice": 0.9704918032786886,
+      "protected_annotation_pixels": 0,
+      "candidate_array_sha256": "059715f9aacc76b2a2c76052a19d06e8ac330787fe5a2d4eb6773d9dde2bb40f",
+      "candidate_archive_sha256": "92894e82546e073213c4c9deb89f7ec31a89f201d78e653e93c6ae433d31bdef"
+    },
+    {
+      "candidate_id": "b879aeef9fed46ee08bafd7499d89568ad382c96a629e48ccd83837b958af9a1",
+      "method": "hybrid",
+      "seed": 11,
+      "run_id": "fb67abc94cc330a606f93aaf033c5e408b636a686b882ac0e4cf12a92bbd90bd",
+      "material_id": "colon_086-axial-67",
+      "lesion_id": "colon_086-lesion-1",
+      "tendency_id": "example-size",
+      "original_slice": "assets/source-54145429d24a6b5f31fa98bc2fd1441e42a6ebd0c4be5ca2cd1c624855fafff7.npz",
+      "candidate_slice": "assets/b879aeef9fed46ee08bafd7499d89568ad382c96a629e48ccd83837b958af9a1.npz",
+      "candidate_diameter_mm": 50.7478689959114,
+      "diameter_delta_mm": 1.4598988931591634,
+      "endpoints_rc": [
+        [
+          148,
+          356
+        ],
+        [
+          203,
+          384
+        ]
+      ],
+      "endpoints_ras_mm": [
+        [
+          -91.52669322490692,
+          109.9046403169632,
+          -225.5
+        ],
+        [
+          -114.55014073848724,
+          64.68001127243042,
+          -225.5
+        ]
+      ],
+      "changed_image_pixels": 2855,
+      "changed_target_mask_pixels": 234,
+      "outside_allowed_image_pixels": 0,
+      "outside_allowed_mask_pixels": 0,
+      "protected_image_pixels": 0,
+      "target_overlap_protected_pixels": 0,
+      "other_lesion_label_mismatch_pixels": 0,
+      "same_image_and_labels": false,
+      "correspondence_matches": true,
+      "target_has_single_component": true,
+      "passes_numeric_interval": true,
+      "recorded_diameter_matches": true,
+      "recorded_changes_match": true,
+      "area_masks_match": true,
+      "spatial_checks_pass": true,
+      "check_failures": [],
+      "target_area_pixels": 1572,
+      "target_area_mm2": 1062.8627562059237,
+      "target_contour_pixels": 206,
+      "target_mask_intersection_pixels": 1425,
+      "target_contour_intersection_pixels": 43,
+      "target_mask_dice": 0.9241245136186771,
+      "protected_annotation_pixels": 0,
+      "candidate_array_sha256": "245260a234f22422f35072a4aa6ced55e9d16d710e3430b61406adfdf8faf621",
+      "candidate_archive_sha256": "6deed15b0f98f0933f0758c1432b917fcb535c51fc9ad1e927826ba2a3399a53"
+    },
+    {
+      "candidate_id": "999f818fe979510e7158b27df550cbc1443c85a2272fec9ee835bb89fd693de1",
+      "method": "hybrid",
+      "seed": 23,
+      "run_id": "98809dd46fab4334f5f3472e7d7ca9618589b3f4bf0f62e82d0ee9df99c009be",
+      "material_id": "colon_086-axial-67",
+      "lesion_id": "colon_086-lesion-1",
+      "tendency_id": "example-size",
+      "original_slice": "assets/source-54145429d24a6b5f31fa98bc2fd1441e42a6ebd0c4be5ca2cd1c624855fafff7.npz",
+      "candidate_slice": "assets/999f818fe979510e7158b27df550cbc1443c85a2272fec9ee835bb89fd693de1.npz",
+      "candidate_diameter_mm": 50.48739917172297,
+      "diameter_delta_mm": 1.1994290689707299,
+      "endpoints_rc": [
+        [
+          146,
+          355
+        ],
+        [
+          199,
+          386
+        ]
+      ],
+      "endpoints_ras_mm": [
+        [
+          -90.70442724227905,
+          111.54917228221893,
+          -225.5
+        ],
+        [
+          -116.19467270374298,
+          67.9690752029419,
+          -225.5
+        ]
+      ],
+      "changed_image_pixels": 2856,
+      "changed_target_mask_pixels": 281,
+      "outside_allowed_image_pixels": 0,
+      "outside_allowed_mask_pixels": 0,
+      "protected_image_pixels": 0,
+      "target_overlap_protected_pixels": 0,
+      "other_lesion_label_mismatch_pixels": 0,
+      "same_image_and_labels": false,
+      "correspondence_matches": true,
+      "target_has_single_component": true,
+      "passes_numeric_interval": true,
+      "recorded_diameter_matches": true,
+      "recorded_changes_match": true,
+      "area_masks_match": true,
+      "spatial_checks_pass": true,
+      "check_failures": [],
+      "target_area_pixels": 1651,
+      "target_area_mm2": 1116.2763425546948,
+      "target_contour_pixels": 217,
+      "target_mask_intersection_pixels": 1441,
+      "target_contour_intersection_pixels": 51,
+      "target_mask_dice": 0.9111602908631047,
+      "protected_annotation_pixels": 0,
+      "candidate_array_sha256": "2b3331f1ab7c2936baba54ba3562ae75c52802b8fbaa77fa0a5fd712549044bd",
+      "candidate_archive_sha256": "d81b9e78fed1e1a3dd8c65f9fa5f736fd6226b96c27f49a2aeccac1d7b2b743d"
+    },
+    {
+      "candidate_id": "56b1dc823b45e32816e73e22163559aa481882ed348397e559d36dafa94cb158",
+      "method": "hybrid",
+      "seed": 37,
+      "run_id": "ca18b8a96a68a30296acc430b4d16b3468394b0a34cb55651ae98a5877fd0556",
+      "material_id": "colon_086-axial-67",
+      "lesion_id": "colon_086-lesion-1",
+      "tendency_id": "example-size",
+      "original_slice": "assets/source-54145429d24a6b5f31fa98bc2fd1441e42a6ebd0c4be5ca2cd1c624855fafff7.npz",
+      "candidate_slice": "assets/56b1dc823b45e32816e73e22163559aa481882ed348397e559d36dafa94cb158.npz",
+      "candidate_diameter_mm": 50.61446216944764,
+      "diameter_delta_mm": 1.3264920666954012,
+      "endpoints_rc": [
+        [
+          156,
+          346
+        ],
+        [
+          201,
+          388
+        ]
+      ],
+      "endpoints_ras_mm": [
+        [
+          -83.30403339862823,
+          103.32651245594025,
+          -225.5
+        ],
+        [
+          -117.83920466899872,
+          66.32454323768616,
+          -225.5
+        ]
+      ],
+      "changed_image_pixels": 2856,
+      "changed_target_mask_pixels": 201,
+      "outside_allowed_image_pixels": 0,
+      "outside_allowed_mask_pixels": 0,
+      "protected_image_pixels": 0,
+      "target_overlap_protected_pixels": 0,
+      "other_lesion_label_mismatch_pixels": 0,
+      "same_image_and_labels": false,
+      "correspondence_matches": true,
+      "target_has_single_component": true,
+      "passes_numeric_interval": true,
+      "recorded_diameter_matches": true,
+      "recorded_changes_match": true,
+      "area_masks_match": true,
+      "spatial_checks_pass": true,
+      "check_failures": [],
+      "target_area_pixels": 1583,
+      "target_area_mm2": 1070.3000910139804,
+      "target_contour_pixels": 209,
+      "target_mask_intersection_pixels": 1447,
+      "target_contour_intersection_pixels": 61,
+      "target_mask_dice": 0.9350565428109855,
+      "protected_annotation_pixels": 0,
+      "candidate_array_sha256": "15d74ce7e65fb69082c995e9acf6ee3aebf04e351ba4edbb1a6185f4a9704f76",
+      "candidate_archive_sha256": "7128986bb8384de8372d8dd988298fd351e1d04fda96f173c73ed563cb882dcf"
+    }
+  ],
+  "preview": {
+    "path": "comparison.png",
+    "seed": 23,
+    "selection": "First preregistered seed with returns from all methods",
+    "candidate_ids": {
+      "mhoa": "2de1e72c1c12971b7e19a3739fa0f158bc1f98a8df5c25ea3063d75cecfa5ae5",
+      "mscea": "5162f87437c66e95ddd49e9c60a5ef1881e7bbaf159249e979f740489523a74c",
+      "hybrid": "999f818fe979510e7158b27df550cbc1443c85a2272fec9ee835bb89fd693de1"
+    },
+    "display_window": [
+      -150,
+      250
+    ],
+    "crop_rc_half_open": [
+      132,
+      215,
+      329,
+      406
+    ]
+  },
+  "case_id": "colon_086",
+  "axial_index_zero_based": 67,
+  "source_pixels": 262144,
+  "spacing_mm_rc": [
+    0.8222659826278687,
+    0.8222659826278687
+  ],
+  "source_target": {
+    "label": 1,
+    "foreground_pixels": 1512,
+    "area_mm2": 1022.2954754347053,
+    "contour_pixels": 200,
+    "contour_definition": "Foreground pixels with at least one background four-neighbor, including beyond the grid.",
+    "bounding_box_rc_half_open": [
+      147,
+      201,
+      344,
+      393
+    ],
+    "component_sizes_in_label_order": [
+      1512
+    ]
+  },
+  "protected_pixels_in_target_margin_before_exclusion": 0,
+  "audit_status": "passed",
+  "audit_failures": [],
+  "cli_readback_failed_candidate_ids": [],
+  "clinical_review_status": "not_evaluated"
+}

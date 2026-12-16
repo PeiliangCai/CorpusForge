@@ -1,0 +1,53 @@
+{
+  "schema_version": "t3-msd-colon-archive-members-1",
+  "url": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task10_Colon.tar",
+  "etag": "\"6b639adce21b4e4fffc3b61ee5682559-745\"",
+  "version_id": "ex4QMP5cErA.m.bE_IPN8xacTja3qjd3",
+  "size_bytes": 6242760704,
+  "members": {
+    "Task10_Colon/imagesTr/colon_051.nii.gz": {
+      "local_name": "image-colon_051.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_051.nii.gz",
+      "inclusive_byte_range": [
+        2221094912,
+        2235784012
+      ],
+      "size_bytes": 14689101,
+      "sha256": "fa57fb7b06bf6a830cced096738797cac6a4fca57b748955ebcf43c8046ef268",
+      "tar_header_byte_offset": 2221094400
+    },
+    "Task10_Colon/imagesTr/colon_032.nii.gz": {
+      "local_name": "image-colon_032.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_032.nii.gz",
+      "inclusive_byte_range": [
+        2235785728,
+        2265225703
+      ],
+      "size_bytes": 29439976,
+      "sha256": "e28e4cd833e4fb5aac179a6e5bf4a094968699b73082d578a96560e6b282346d",
+      "tar_header_byte_offset": 2235785216
+    },
+    "Task10_Colon/imagesTr/colon_143.nii.gz": {
+      "local_name": "image-colon_143.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_143.nii.gz",
+      "inclusive_byte_range": [
+        2265227264,
+        2294988449
+      ],
+      "size_bytes": 29761186,
+      "sha256": "97efb5c8b2b85a2c1ecae44c608ed7f440c1b8c3ef25d0e29cc4c2990e7356b7",
+      "tar_header_byte_offset": 2265226752
+    },
+    "Task10_Colon/dataset.json": {
+      "local_name": "dataset.json",
+      "member_name": "Task10_Colon/dataset.json",
+      "inclusive_byte_range": [
+        7680,
+        19804
+      ],
+      "size_bytes": 12125,
+      "sha256": "bd77b3c4c07e149b194f9ea969c7ba07a13cbaecd483b2bbb72b185799e3ff54",
+      "tar_header_byte_offset": 7168
+    }
+  }
+}

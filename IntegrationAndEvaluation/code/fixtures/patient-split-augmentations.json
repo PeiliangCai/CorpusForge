@@ -1,0 +1,4 @@
+[
+  {"image_id": "demo-aug-01", "source_image_id": "demo-p01-s02"},
+  {"image_id": "demo-aug-02", "source_image_id": "demo-p02-s01", "patient_id": "demo-p02", "split": "train"}
+]

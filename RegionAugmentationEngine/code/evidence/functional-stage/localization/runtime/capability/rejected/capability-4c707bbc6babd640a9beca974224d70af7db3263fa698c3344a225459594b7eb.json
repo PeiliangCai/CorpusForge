@@ -1,0 +1,426 @@
+{
+  "schema_version": "t3-t2-capability-report-1",
+  "producer": "T3",
+  "purpose": "t2_capability_probe",
+  "binding": {
+    "task_id": "c76dace2-a004-41b4-a15e-8249e1feb6ec",
+    "config_id": "5d2d35b1-e491-4cd3-83e0-188be7632efc",
+    "config_revision": 3,
+    "config_digest": "50942df0bb165a11064d32de4bb5444b42a0b36fcabf2732dad959eb43b3e62b",
+    "run_id": "983bed06-29a4-4ace-8b28-ea24e71ab3ba",
+    "evidence_version": "02148452ebbeaa67a010701718d97116b6c85bddad4f4c5bce715c7f1a78a00a",
+    "model_version": "99930468388ed999ac67fdf6710c043021bc68c5fd9c503a99279a551c09f7c8",
+    "rules_version": "9b8c32930141870baa445c9213c22aa37447a42d560d129730e040467b5035ff",
+    "bundle_digest": "5e5a9be9302a31cd0328dc85f9b23998a1a61e8d16958ab2567e99e98b01fe7b"
+  },
+  "engineering_only": false,
+  "t2_handoff": {
+    "purpose": "review",
+    "sha256": "390f29794349c65905367ccae84a1818d0499ae5ebf8dfe7df584e939b60abec",
+    "model_valid": true,
+    "capability_status": "pending",
+    "generation_ready": false,
+    "diagnostics": [
+      {
+        "code": "pi_not_configured",
+        "message": "未配置真实 Pi 模型服务，已按确定性支持范围处理。",
+        "severity": "warning"
+      },
+      {
+        "code": "t3_capability_unverified",
+        "message": "T3 的参考素材、许可变形参数及当前方法的可行性仍待验证。",
+        "severity": "info"
+      }
+    ]
+  },
+  "materials": {
+    "manifest_sha256": "6a7d3c22cb5d99ff57b4e0a68299464cc4be67dae054cfde6bd05b06dfffed30",
+    "manifest_and_source_digest": "88ac55f35a00f19915419fb3b277a9ed5f12514bfb47fc2a9463f24c0a374300"
+  },
+  "settings": {
+    "method": "mscea",
+    "seed": 11,
+    "budget": 12,
+    "population_size": 6,
+    "alpha": null,
+    "top_k": 1,
+    "n_controls": 8,
+    "max_displacement_px": 3,
+    "margin_px": 6
+  },
+  "dispatch_authorized": false,
+  "counts_toward_candidate_limit": false,
+  "independent_finding_review_performed": false,
+  "outcomes": {
+    "unavailable": 1
+  },
+  "cases": [
+    {
+      "tendency": {
+        "id": "tendency-1a30490ee8a276371cfdcea66574c301f19b7c5692ad415320502e68b778bcef",
+        "version": "d935db6919261c28c8ee8c97a77e51a0b01bc6974df677e75a8d214d5985002f",
+        "source": {
+          "id": "tendency-1a30490ee8a276371cfdcea66574c301f19b7c5692ad415320502e68b778bcef",
+          "sourceType": "user",
+          "sourceRef": {
+            "locator": "T3 只读数值能力探测输入",
+            "uri": null
+          },
+          "originalText": "同一病灶的最大轴位长径为 48.87979677849138 至 50.37979677849138 毫米。",
+          "context": {
+            "status": "not_provided",
+            "fragments": [],
+            "diseaseOrLesion": {
+              "value": "colon",
+              "status": "provided",
+              "evidence": []
+            },
+            "modality": {
+              "value": "CT",
+              "status": "provided",
+              "evidence": []
+            },
+            "sequenceOrPhase": {
+              "value": "单张轴位切片",
+              "status": "provided",
+              "evidence": []
+            },
+            "applicability": {
+              "status": "specified",
+              "original_wording": "已绑定的轴位 CT 切片内同一病灶。",
+              "evidence": []
+            },
+            "assertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            }
+          },
+          "tags": [
+            "大小"
+          ],
+          "role": "primary_candidate",
+          "provenance": {
+            "origin": "manual_entry",
+            "fixture": false,
+            "controlledFixture": false,
+            "engineeringOnly": false,
+            "coverageStatus": null
+          },
+          "approval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "figures": {
+            "status": "not_checked",
+            "declaredStatus": "not_checked",
+            "paired": [],
+            "proposedFigureIds": []
+          },
+          "locationSuggestion": null
+        },
+        "original_text": "同一病灶的最大轴位长径为 48.87979677849138 至 50.37979677849138 毫米。",
+        "adopted_text": "同一病灶的最大轴位长径为 48.87979677849138 至 50.37979677849138 毫米。",
+        "rules": [
+          {
+            "id": "measurement_range-6eb9699d15478fc5b165",
+            "schemaVersion": "t2-verification-rule-1",
+            "kind": "measurement_range",
+            "tendencyId": "tendency-1a30490ee8a276371cfdcea66574c301f19b7c5692ad415320502e68b778bcef",
+            "tendencyVersion": "d935db6919261c28c8ee8c97a77e51a0b01bc6974df677e75a8d214d5985002f",
+            "requirementId": "review-diameter",
+            "confirmedRequirement": {
+              "id": "review-diameter",
+              "kind": "measurement_range",
+              "label": "能力探测中的候选长径",
+              "tendencyId": "tendency-1a30490ee8a276371cfdcea66574c301f19b7c5692ad415320502e68b778bcef",
+              "metric": "max_axial_diameter",
+              "lower": 48.87979677849138,
+              "upper": 50.37979677849138,
+              "unit": "mm"
+            },
+            "sourceType": "user",
+            "sourceRef": {
+              "locator": "T3 只读数值能力探测输入",
+              "uri": null
+            },
+            "originalText": "同一病灶的最大轴位长径为 48.87979677849138 至 50.37979677849138 毫米。",
+            "adoptedText": "同一病灶的最大轴位长径为 48.87979677849138 至 50.37979677849138 毫米。",
+            "valueAuthority": "confirmed_requirement",
+            "tags": [
+              "大小"
+            ],
+            "sourceContext": {
+              "status": "not_provided",
+              "fragments": [],
+              "diseaseOrLesion": {
+                "value": "colon",
+                "status": "provided",
+                "evidence": []
+              },
+              "modality": {
+                "value": "CT",
+                "status": "provided",
+                "evidence": []
+              },
+              "sequenceOrPhase": {
+                "value": "单张轴位切片",
+                "status": "provided",
+                "evidence": []
+              },
+              "applicability": {
+                "status": "specified",
+                "original_wording": "已绑定的轴位 CT 切片内同一病灶。",
+                "evidence": []
+              },
+              "assertion": {
+                "value": "unknown",
+                "original_wording": "",
+                "evidence": []
+              }
+            },
+            "sourceApproval": {
+              "medicalQualityApproved": false,
+              "text": "unconfirmed",
+              "image": "unconfirmed",
+              "historicalReviews": []
+            },
+            "rewriteApplied": false,
+            "originalAssertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "applicability": {
+              "sameLesion": true,
+              "sourceModality": "CT",
+              "sourceDiseaseOrLesion": "colon",
+              "sourceSequenceOrPhase": "单张轴位切片",
+              "sourceConditions": {
+                "status": "specified",
+                "original_wording": "已绑定的轴位 CT 切片内同一病灶。",
+                "evidence": []
+              },
+              "referenceIds": [
+                "colon_143-axial-0044"
+              ]
+            },
+            "outcomes": [
+              "pass",
+              "fail",
+              "needs_review"
+            ],
+            "metric": "max_axial_diameter",
+            "interval": {
+              "lower": 48.87979677849138,
+              "upper": 50.37979677849138,
+              "unit": "mm",
+              "closed": true
+            },
+            "observation": {
+              "type": "external_candidate_measurement",
+              "scope": "single_axial_slice",
+              "unit": "mm",
+              "method": "以候选侧同一病灶更新后的标注外轮廓为准，按候选切片二维物理像素间距转换轮廓点坐标，实测两点间最大欧氏距离。",
+              "requiredInputs": [
+                "sourceLesionAnnotation",
+                "candidateLesionAnnotation",
+                "lesionCorrespondence",
+                "candidateAxialSlice",
+                "candidatePixelSpacingMm"
+              ],
+              "sourceImageUse": "verify_source_lesion_and_augmentation_eligibility",
+              "sourceMustMeetTargetRange": false,
+              "missingObservationOutcome": "needs_review",
+              "symbolId": "observedAxialDiameter",
+              "indices": [
+                1
+              ]
+            },
+            "algebraicConstraints": [
+              "diameterLowerBound1",
+              "diameterUpperBound1"
+            ]
+          },
+          {
+            "id": "batch_share-9ead18404e8666e8fdd3",
+            "schemaVersion": "t2-verification-rule-1",
+            "kind": "batch_share",
+            "tendencyId": "tendency-1a30490ee8a276371cfdcea66574c301f19b7c5692ad415320502e68b778bcef",
+            "tendencyVersion": "d935db6919261c28c8ee8c97a77e51a0b01bc6974df677e75a8d214d5985002f",
+            "requirementId": "review-share",
+            "confirmedRequirement": {
+              "id": "review-share",
+              "kind": "batch_share",
+              "label": "最终入选图文对占比",
+              "tendencyId": "tendency-1a30490ee8a276371cfdcea66574c301f19b7c5692ad415320502e68b778bcef",
+              "targetShare": 0.5,
+              "comparator": "ge",
+              "unit": "fraction"
+            },
+            "sourceType": "user",
+            "sourceRef": {
+              "locator": "T3 只读数值能力探测输入",
+              "uri": null
+            },
+            "originalText": "同一病灶的最大轴位长径为 48.87979677849138 至 50.37979677849138 毫米。",
+            "adoptedText": "同一病灶的最大轴位长径为 48.87979677849138 至 50.37979677849138 毫米。",
+            "valueAuthority": "confirmed_requirement",
+            "tags": [
+              "大小"
+            ],
+            "sourceContext": {
+              "status": "not_provided",
+              "fragments": [],
+              "diseaseOrLesion": {
+                "value": "colon",
+                "status": "provided",
+                "evidence": []
+              },
+              "modality": {
+                "value": "CT",
+                "status": "provided",
+                "evidence": []
+              },
+              "sequenceOrPhase": {
+                "value": "单张轴位切片",
+                "status": "provided",
+                "evidence": []
+              },
+              "applicability": {
+                "status": "specified",
+                "original_wording": "已绑定的轴位 CT 切片内同一病灶。",
+                "evidence": []
+              },
+              "assertion": {
+                "value": "unknown",
+                "original_wording": "",
+                "evidence": []
+              }
+            },
+            "sourceApproval": {
+              "medicalQualityApproved": false,
+              "text": "unconfirmed",
+              "image": "unconfirmed",
+              "historicalReviews": []
+            },
+            "rewriteApplied": false,
+            "originalAssertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "applicability": {
+              "sameLesion": true,
+              "sourceModality": "CT",
+              "sourceDiseaseOrLesion": "colon",
+              "sourceSequenceOrPhase": "单张轴位切片",
+              "sourceConditions": {
+                "status": "specified",
+                "original_wording": "已绑定的轴位 CT 切片内同一病灶。",
+                "evidence": []
+              },
+              "referenceIds": [
+                "colon_143-axial-0044"
+              ]
+            },
+            "outcomes": [
+              "pass",
+              "fail",
+              "needs_review"
+            ],
+            "targetShare": 0.5,
+            "comparator": "ge",
+            "tolerance": 0,
+            "unit": "fraction",
+            "numerator": "unique_selected_pairs_verified_to_match_this_complete_tendency",
+            "denominator": "all_unique_selected_pairs",
+            "emptySet": "undefined",
+            "unresolvedMembership": "needs_review",
+            "aggregateAcrossRounds": true,
+            "membershipRuleIds": [
+              "measurement_range-6eb9699d15478fc5b165"
+            ],
+            "algebraicConstraints": [
+              "matchingNonnegative1",
+              "matchingWithinSelected1",
+              "selectedShareBoundary1"
+            ],
+            "algebraicGuard": "hasSelectedPairs",
+            "numeratorSymbol": {
+              "symbolId": "selectedMatchingTendency",
+              "indices": [
+                1
+              ]
+            }
+          }
+        ],
+        "t4_review_rule_ids": [
+          "batch_share-9ead18404e8666e8fdd3"
+        ]
+      },
+      "reference_id": "colon_143-axial-0044",
+      "t2_reference": {
+        "id": "colon_143-axial-0044",
+        "imageRef": "t3-ct://slice/70364079fc4bd8701450ac922830835bd70078b9072a043de43a5f0c0d77e84c",
+        "annotationRef": "t3-automatic://prediction/9261282c78911145ab881066dce4097ed69e928adf74ccab3d3673fad1bbcebd",
+        "lesionRef": "auto-1",
+        "modality": "CT",
+        "cancerType": "colon",
+        "scope": "single_axial_slice",
+        "pixelSpacingMm": [
+          0.828125,
+          0.828125
+        ],
+        "npzSha256": "70364079fc4bd8701450ac922830835bd70078b9072a043de43a5f0c0d77e84c",
+        "applicableTendencyIds": [
+          "tendency-1a30490ee8a276371cfdcea66574c301f19b7c5692ad415320502e68b778bcef"
+        ]
+      },
+      "t2_reference_check": {
+        "id": "colon_143-axial-0044",
+        "status": "unverified",
+        "pending": [],
+        "unsupported": []
+      },
+      "material": {
+        "slice_sha256": "70364079fc4bd8701450ac922830835bd70078b9072a043de43a5f0c0d77e84c",
+        "kind": "unannotated_axial_ct",
+        "modality": "CT",
+        "scope": "single_axial_slice",
+        "shape_rc": [
+          512,
+          512
+        ],
+        "pixel_spacing_mm": [
+          0.828125,
+          0.828125
+        ],
+        "annotation_source": null,
+        "provenance": null,
+        "t2_reference": {
+          "image_ref": "t3-ct://slice/70364079fc4bd8701450ac922830835bd70078b9072a043de43a5f0c0d77e84c",
+          "annotation_ref": "t3-automatic://prediction/9261282c78911145ab881066dce4097ed69e928adf74ccab3d3673fad1bbcebd",
+          "cancer_type": "colon"
+        },
+        "automatic_localization": {
+          "status": "skipped",
+          "reason": "automatic_localization_approval_invalid",
+          "source_sha256": "70364079fc4bd8701450ac922830835bd70078b9072a043de43a5f0c0d77e84c",
+          "action": "supply_independent_lesion_annotation_or_skip",
+          "diagnostic": "localization and subsequent augmentation must both pass the independent engineering evaluation"
+        }
+      },
+      "status": "unavailable",
+      "reasons": [
+        "automatic_localization_approval_invalid"
+      ],
+      "source_lesion": null,
+      "decision_variable": null,
+      "trial": null,
+      "next_action": "supply_independent_lesion_annotation_or_skip"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": "t3-localization-protocol-1",
+  "purpose": "prespecified_engineering_validation",
+  "frozen_date": "2026-11-24",
+  "cohort": {
+    "dataset": "msd-task10-colon",
+    "cancer_type": "colon",
+    "modality": "CT",
+    "scope": "single_axial_slice",
+    "release_training_manifest_indices_zero_based": [6, 7, 8],
+    "case_ids_in_release_order": ["colon_051", "colon_032", "colon_143"],
+    "selection": "All independently held-out cases at the fixed release-list indices and every acquisition slice after canonical orientation. No slice is selected by reference appearance or prediction output.",
+    "grid": "NIfTI canonical RAS voxel z index, each axial plane displayed in radiological orientation in row/column order, with calibrated row and column spacings in mm.",
+    "blinding": "Freeze the model, this protocol, every unannotated CT image, inference attempts and prediction artifacts before extracting or reading this cohort's independent references. The evaluation manifest must cover every frozen CT input."
+  },
+  "localization": {
+    "one_to_one_minimum_iou": 0.5,
+    "matching": "Maximize the number of qualifying one-to-one pairs separately on each axial slice, then maximize total IoU over the tied assignments.",
+    "reference_and_prediction_instances": "Independently numbered nonempty 8-connected components on the same native CT plane. Include all components with no area filtering at evaluation.",
+    "contour_definition": "Foreground boundary pixel centers with 4-neighbor erosion and row/column spacings in mm. HD95 is the maximum of the two directional 95th percentiles of nearest-boundary distances.",
+    "minimum_positive_case_coverage": 0.8,
+    "minimum_micro_target_recall": 0.8,
+    "minimum_micro_target_precision": 0.8,
+    "minimum_matched_pair_median_dice": 0.8,
+    "maximum_matched_pair_median_hd95_mm": 5.0,
+    "minimum_negative_slice_specificity": 0.9,
+    "minimum_valid_prediction_attempt_rate": 1.0
+  },
+  "augmentation": {
+    "axial_index_stride": 4,
+    "axial_index_start": 0,
+    "eligible_reference_targets": "All independently annotated 8-connected reference components on the fixed k modulo 4 = 0 evaluation grid. Missed components and targets with invalid geometry or no candidate remain in the denominator.",
+    "search_method": "mscea",
+    "seeds": [11, 23, 37],
+    "settings": {
+      "budget": 60,
+      "population_size": 10,
+      "alpha": null,
+      "top_k": 1,
+      "n_controls": 8,
+      "max_displacement_px": 3,
+      "margin_px": 6
+    },
+    "closed_diameter_increase_interval_mm": [0.5, 2.0],
+    "negative_slice_control_closed_diameter_interval_mm": [10.0, 100.0],
+    "pairing": "Each target's reference-baseline engineering diameter task supplies the same closed interval to both arms. The prediction arm runs every predicted component for each request with the same per-component seeds, settings, and evaluation budget. The assignment and independent reference masks are disclosed only to candidate assessment and never used to select initial components or submitted search results. Extra predicted components and predictions on reference-negative sampled layers are separately counted.",
+    "independent_checks": "Replay a returned candidate once with its actual controls and source warp. Use those same inverse coordinates to sample the separate reference label field, verify the rendered CT and search label against the archived candidate, then measure reference-derived long diameter, image and label changes outside that reference target's independently reconstructed allowed zone, the protection of other true components, and whether the source-predicted component is the assigned reference target.",
+    "minimum_reference_target_pass_rate": 0.8,
+    "minimum_prediction_target_pass_rate": 0.8,
+    "maximum_prediction_unsafe_candidate_count": 0,
+    "target_pass": "The arm provides at least one changed returned candidate that passes all independently measured diameter, source correspondence, allowed-region and other true lesion checks over the three fixed seeds."
+  },
+  "decision": "Both engineering phases must pass independently. Empty critical denominators, missing independent references, incomplete actual inference or incomplete planned augmentation attempts cannot authorize localization. The study issues no medical validation, clinical-use approval or formal production dispatch approval."
+}

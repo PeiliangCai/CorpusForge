@@ -1,0 +1,18 @@
+{
+  "name": "@corpusforge/t2-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.19.0" },
+  "workspaces": ["trueopt", "pi", "apps/pi-web"],
+  "scripts": {
+    "build": "npm run build --workspace @corpusforge/t2-pi-web",
+    "prestart": "npm run build",
+    "start": "node src/server.mjs",
+    "pretest": "npm run build",
+    "test": "node --test test/*.test.mjs trueopt/*.test.mjs",
+    "pretest:workbench": "npm run build",
+    "test:workbench": "node --test test/workbench*.test.mjs",
+    "handoff:read": "node src/handoff.mjs"
+  }
+}

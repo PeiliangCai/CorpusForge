@@ -1,0 +1,37 @@
+{
+  "schema_version": "t3-a05-count-evidence-1",
+  "feedback_source": "simulated_t4",
+  "batch_id": "engineering-a05-fixed-count",
+  "engineering_only": true,
+  "target_pair_count": 100,
+  "candidate_limit": 130,
+  "rounds": [
+    {
+      "round_id": "initial",
+      "requested_count": 100,
+      "allocated_count": 100,
+      "generated_candidate_count": 100,
+      "selected_count": 80,
+      "running_missing_count": 20,
+      "running_remaining_candidate_limit": 30,
+      "stop_reason_before_feedback": "awaiting_feedback"
+    },
+    {
+      "round_id": "supplement",
+      "requested_count": 40,
+      "allocated_count": 30,
+      "generated_candidate_count": 30,
+      "selected_count": 18,
+      "running_missing_count": 2,
+      "running_remaining_candidate_limit": 0,
+      "stop_reason_before_feedback": "awaiting_feedback"
+    }
+  ],
+  "final": {
+    "generated_candidate_count": 130,
+    "selected_count": 98,
+    "missing_count": 2,
+    "remaining_candidate_limit": 0,
+    "stop_reason": "candidate_limit_reached"
+  }
+}

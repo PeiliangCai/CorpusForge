@@ -1,0 +1,239 @@
+{
+  "schema_version": "t3-materials-1",
+  "materials": [
+    {
+      "id": "preserve",
+      "slice": "fixture-slice.npz",
+      "material_kind": "synthetic",
+      "scope": "single_axial_slice",
+      "modality": "CT",
+      "original_description": "左、右半区各有一个轮廓标签的合成工程切片。",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "generator": "examples.make_engineering_inputs:engine-01"
+      },
+      "annotation_source": "合成影像构造时的二维轮廓标签",
+      "display_window": [
+        -125,
+        125
+      ],
+      "t2_reference": {
+        "image_ref": "fixture://slice/preserve",
+        "annotation_ref": "fixture://mask/preserve",
+        "cancer_type": "合成结节"
+      },
+      "lesions": [
+        {
+          "id": "fixture-lesion-1",
+          "label": 1,
+          "findings": {
+            "tendency-bc2921f5268f57e8c58eb77a42f186eb406627351cf788c4332c41477ab38877": {
+              "status": "present",
+              "basis": "合成切片左半区的标注 1 是轮廓清楚的椭圆体，构造时未放置放射毛刺。原始描述保留分叶的可能性。观察只用于工程样例。"
+            }
+          }
+        },
+        {
+          "id": "fixture-lesion-2",
+          "label": 2,
+          "findings": {}
+        }
+      ]
+    },
+    {
+      "id": "source-absent",
+      "slice": "fixture-slice.npz",
+      "material_kind": "synthetic",
+      "scope": "single_axial_slice",
+      "modality": "CT",
+      "original_description": "左、右半区各有一个轮廓标签的合成工程切片。",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "generator": "examples.make_engineering_inputs:engine-01"
+      },
+      "annotation_source": "合成影像构造时的二维轮廓标签",
+      "display_window": [
+        -125,
+        125
+      ],
+      "t2_reference": {
+        "image_ref": "fixture://slice/source-absent",
+        "annotation_ref": "fixture://mask/source-absent",
+        "cancer_type": "合成结节"
+      },
+      "lesions": [
+        {
+          "id": "fixture-lesion-1",
+          "label": 1,
+          "findings": {
+            "tendency-bc2921f5268f57e8c58eb77a42f186eb406627351cf788c4332c41477ab38877": {
+              "status": "present",
+              "basis": "合成切片左半区的标注 1 是轮廓清楚的椭圆体，构造时未放置放射毛刺。原始描述保留分叶的可能性。观察只用于工程样例。"
+            }
+          }
+        },
+        {
+          "id": "fixture-lesion-2",
+          "label": 2,
+          "findings": {
+            "tendency-bc2921f5268f57e8c58eb77a42f186eb406627351cf788c4332c41477ab38877": {
+              "status": "absent",
+              "basis": "本参考约束的是右半区的标注 2。左半区符合记录的另一目标是标注 1。"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "source-unverified",
+      "slice": "fixture-slice.npz",
+      "material_kind": "synthetic",
+      "scope": "single_axial_slice",
+      "modality": "CT",
+      "original_description": "左、右半区各有一个轮廓标签的合成工程切片。",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "generator": "examples.make_engineering_inputs:engine-01"
+      },
+      "annotation_source": "合成影像构造时的二维轮廓标签",
+      "display_window": [
+        -125,
+        125
+      ],
+      "t2_reference": {
+        "image_ref": "fixture://slice/source-unverified",
+        "annotation_ref": "fixture://mask/source-unverified",
+        "cancer_type": "合成结节"
+      },
+      "lesions": [
+        {
+          "id": "fixture-lesion-1",
+          "label": 1,
+          "findings": {}
+        },
+        {
+          "id": "fixture-lesion-2",
+          "label": 2,
+          "findings": {}
+        }
+      ]
+    },
+    {
+      "id": "compound",
+      "slice": "fixture-slice.npz",
+      "material_kind": "synthetic",
+      "scope": "single_axial_slice",
+      "modality": "CT",
+      "original_description": "左、右半区各有一个轮廓标签的合成工程切片。",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "generator": "examples.make_engineering_inputs:engine-01"
+      },
+      "annotation_source": "合成影像构造时的二维轮廓标签",
+      "display_window": [
+        -125,
+        125
+      ],
+      "t2_reference": {
+        "image_ref": "fixture://slice/compound",
+        "annotation_ref": "fixture://mask/compound",
+        "cancer_type": "合成结节"
+      },
+      "lesions": [
+        {
+          "id": "fixture-lesion-1",
+          "label": 1,
+          "findings": {
+            "tendency-767476826a7b7f73460dd329d3c4fb9d0d338c1c71f15009212108bda9b17b34": {
+              "status": "present",
+              "basis": "合成切片左半区的标注 1 是轮廓清楚的椭圆体，构造时未放置放射毛刺。原始描述保留分叶的可能性。观察只用于工程样例。"
+            }
+          }
+        },
+        {
+          "id": "fixture-lesion-2",
+          "label": 2,
+          "findings": {}
+        }
+      ]
+    },
+    {
+      "id": "strengthen",
+      "slice": "fixture-slice.npz",
+      "material_kind": "synthetic",
+      "scope": "single_axial_slice",
+      "modality": "CT",
+      "original_description": "左、右半区各有一个轮廓标签的合成工程切片。",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "generator": "examples.make_engineering_inputs:engine-01"
+      },
+      "annotation_source": "合成影像构造时的二维轮廓标签",
+      "display_window": [
+        -125,
+        125
+      ],
+      "t2_reference": {
+        "image_ref": "fixture://slice/strengthen",
+        "annotation_ref": "fixture://mask/strengthen",
+        "cancer_type": "合成结节"
+      },
+      "lesions": [
+        {
+          "id": "fixture-lesion-1",
+          "label": 1,
+          "findings": {
+            "tendency-b2ad33e67605a0c2cfcb6a36355ee3c28399cdf4b46303a7e39c952d0105522c": {
+              "status": "present",
+              "basis": "合成切片左半区的标注 1 是轮廓清楚的椭圆体，构造时未放置放射毛刺。原始描述保留分叶的可能性。观察只用于工程样例。"
+            }
+          }
+        },
+        {
+          "id": "fixture-lesion-2",
+          "label": 2,
+          "findings": {}
+        }
+      ]
+    },
+    {
+      "id": "strengthen-unavailable",
+      "slice": "fixture-slice.npz",
+      "material_kind": "synthetic",
+      "scope": "single_axial_slice",
+      "modality": "CT",
+      "original_description": "左、右半区各有一个轮廓标签的合成工程切片。",
+      "provenance": {
+        "kind": "synthetic_fixture",
+        "generator": "examples.make_engineering_inputs:engine-01"
+      },
+      "annotation_source": "合成影像构造时的二维轮廓标签",
+      "display_window": [
+        -125,
+        125
+      ],
+      "t2_reference": {
+        "image_ref": "fixture://slice/strengthen-unavailable",
+        "annotation_ref": "fixture://mask/strengthen-unavailable",
+        "cancer_type": "合成结节"
+      },
+      "lesions": [
+        {
+          "id": "fixture-lesion-1",
+          "label": 1,
+          "findings": {
+            "tendency-d8190506d3df1523aecf5552ddb0aaef9a0b711d7c1253fec8354d00df3e6af3": {
+              "status": "present",
+              "basis": "合成切片左半区的标注 1 是轮廓清楚的椭圆体，构造时未放置放射毛刺。原始描述保留分叶的可能性。观察只用于工程样例。"
+            }
+          }
+        },
+        {
+          "id": "fixture-lesion-2",
+          "label": 2,
+          "findings": {}
+        }
+      ]
+    }
+  ]
+}

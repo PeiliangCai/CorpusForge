@@ -1,0 +1,43 @@
+CorpusForge T5 正式任务联调回归
+
+完成记录 2026-11-24T14:04:44+08:00
+环境 Linux 6.8.0-147-generic x86_64，Node.js v26.13.1，Python 3.12.3
+依赖 NumPy 2.5.5，SciPy 1.18.1，Pillow 13.0.0
+
+复验命令从仓库根目录执行。PYTHONPATH 对应本次已安装的本地 Python 依赖。
+export PYTHONPATH=/tmp/corpusforge-t3-impl-deps-20261124
+export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+
+T5 Node 全量  6 通过，0 失败，0 跳过，6.740 秒
+node --test IntegrationAndEvaluation/code/tests/*.test.mjs
+
+T5 Python 全量  46 通过，0 失败，0 跳过，47.268 秒
+python3 -m unittest discover -s IntegrationAndEvaluation/code/tests -v
+
+T3 几何、正式派发、补轮、能力回传及账本  39 通过，0 失败，0 跳过，19.207 秒
+(cd RegionAugmentationEngine/code && python3 -m unittest -v tests.test_geometry tests.test_dispatch tests.test_replenish tests.test_capability tests.test_ledger)
+
+T4 全量  27 通过，0 失败，0 跳过，10.516 秒
+(cd DatasetCurationPipeline/code && python3 -m unittest discover -s tests -v)
+
+T2 Node 与 TrueOpt 全量  53 通过，0 失败，0 跳过，1.481 秒
+node --test ConstraintModelingAgent/code/test/*.test.mjs ConstraintModelingAgent/code/trueopt/*.test.mjs
+
+T2/T3 正式能力接口验收脚本通过
+node ConstraintModelingAgent/code/acceptance/t3-capability/verify.mjs
+毫米单位自然表述保留原有邻域待复核，规则遗漏计数为 0。原文 79.0 至 81.0 毫米未入规则的对照产生 1 个 rule_gap，T2 通过 HTTP 接收真实回执，记录 hold_requested。历史验收快照单独留存。
+
+T5 正式留档 ZIP 独立读回
+python3 IntegrationAndEvaluation/code/check_delivery.py --bundle IntegrationAndEvaluation/code/evidence/task-integration/bounded-one-delivery.zip --bundle IntegrationAndEvaluation/code/evidence/task-integration/bounded-replenish-delivery.zip
+公开标注 CT 单轮 1 份候选入选 1 对。补轮任务 3 份候选入选 2 对，各轮新增 1、0、1 对，原样消耗 1 份候选额度。两项均达到各自交付数量。临床独立阅片、生产规模与浏览器交互不在本次回归范围。
+
+T1 的 MED03 真源保留路由与类型检查见同目录 development-report.json 和 ../../examples/README.md。
+
+执行源文件 SHA-256
+6a2bb1ea827c7376d5d6a56857e2aa690d6d9f699334c86dd480bea7e9a38ef5  IntegrationAndEvaluation/code/task_batch.py
+d18e799135c906c34fd71113a938bd83fe8a697c95a94a3dc235938e774e5780  IntegrationAndEvaluation/code/run_task.py
+ab1bbc3ed595e7198548dd210d9ba5cc59ac32e9d1f8be072c1aa588180180aa  IntegrationAndEvaluation/code/tests/test_task_batch.py
+de226865e384a70163be83cca6f3d90c0fbfaa8c407b1a7e4ea8c02f324c956c  IntegrationAndEvaluation/code/tests/test_run_task.py
+09f5432815b798d0cd909a81a97600e5cedbc634477156db278122ce6821fe87  DatasetCurationPipeline/code/dataset_curation/_screening_findings.py
+7f0355c44b94d96ae20ee3b6979f2bef002cd25343473c1bf18bdc201f46b472  DatasetCurationPipeline/code/tests/test_screening_reviews.py
+12442d3cccb856a87db33a896fd2432e85d88a9451cccdf757eecfd43b33c9c7  ConstraintModelingAgent/code/acceptance/t3-capability/verify.mjs

@@ -1,0 +1,69 @@
+{
+  "batch_id": "msd-colon-applicability-diameter-control",
+  "binding": {
+    "config_digest": "5ddd833989288105e4c598a7c375a36cdfd094e66ca34ed9a95a6d1f67389705",
+    "config_id": "msd-colon-applicability-diameter-control",
+    "config_revision": 1,
+    "evidence_version": "8cb2885ba9b02d2bd76a8aad30d0e281a1d3bc92e3692735b15cc58c8157906d",
+    "model_version": "t3-example-rules-1",
+    "rules_version": "4bcc87499414e65e426b26fd014c1607f927a89b5227afa4785a91113a15a430",
+    "task_id": "msd-colon-applicability-diameter-control"
+  },
+  "candidate_limit": 1,
+  "engineering_only": true,
+  "materials_digest": "fcd2b0fbc99086a60600f89f7744da6a4d5b0c024fa238a9267b6db5e20ffc5c",
+  "target_count": 1,
+  "tendency_ids": [
+    "example-size"
+  ],
+  "generated_candidate_count": 1,
+  "unchanged_candidate_count": 0,
+  "changed_candidate_count": 1,
+  "selected_count": 0,
+  "missing_count": 1,
+  "remaining_candidate_limit": 0,
+  "stop_reason": "awaiting_feedback",
+  "rounds": [
+    {
+      "round_id": "initial",
+      "round_number": 1,
+      "requested_count": 1,
+      "allocated_count": 1,
+      "generated_candidate_count": 1,
+      "unchanged_candidate_count": 0,
+      "changed_candidate_count": 1,
+      "selected_count": 0,
+      "duplicate_pair_count": 0,
+      "feedback_received": false,
+      "feedback_pending": true,
+      "feedback_simulated": null,
+      "feedback_source": null,
+      "material_available": true,
+      "details": {
+        "manifest": "rounds/4f1cf8d86a66caf554db9ac6/manifest.json",
+        "manifest_sha256": "b00ae8cdd509e3e74f9ac126aa4bfca898f264ec2bb92c1ee94b897c38dc3293",
+        "tendencies": [
+          {
+            "candidate_count": 1,
+            "reasons": [
+              "source_lesion_missing"
+            ],
+            "tendency_id": "example-size",
+            "zero_result_reasons": []
+          }
+        ]
+      }
+    }
+  ],
+  "tendencies": [
+    {
+      "tendency_id": "example-size",
+      "candidate_count": 1,
+      "reasons": [
+        "source_lesion_missing"
+      ],
+      "zero_result_reasons": []
+    }
+  ],
+  "final": false
+}

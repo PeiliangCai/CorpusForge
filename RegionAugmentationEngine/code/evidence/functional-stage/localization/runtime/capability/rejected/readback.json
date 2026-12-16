@@ -1,0 +1,20 @@
+{
+  "report_sha256": "4c707bbc6babd640a9beca974224d70af7db3263fa698c3344a225459594b7eb",
+  "binding": {
+    "task_id": "c76dace2-a004-41b4-a15e-8249e1feb6ec",
+    "config_id": "5d2d35b1-e491-4cd3-83e0-188be7632efc",
+    "config_revision": 3,
+    "config_digest": "50942df0bb165a11064d32de4bb5444b42a0b36fcabf2732dad959eb43b3e62b",
+    "run_id": "983bed06-29a4-4ace-8b28-ea24e71ab3ba",
+    "evidence_version": "02148452ebbeaa67a010701718d97116b6c85bddad4f4c5bce715c7f1a78a00a",
+    "model_version": "99930468388ed999ac67fdf6710c043021bc68c5fd9c503a99279a551c09f7c8",
+    "rules_version": "9b8c32930141870baa445c9213c22aa37447a42d560d129730e040467b5035ff",
+    "bundle_digest": "5e5a9be9302a31cd0328dc85f9b23998a1a61e8d16958ab2567e99e98b01fe7b"
+  },
+  "t2_purpose": "review",
+  "engineering_only": false,
+  "outcomes": {
+    "unavailable": 1
+  },
+  "official_t2_reader_verified": true
+}

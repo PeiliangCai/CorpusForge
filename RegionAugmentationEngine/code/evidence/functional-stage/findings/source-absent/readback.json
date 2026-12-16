@@ -1,0 +1,282 @@
+{
+  "schema_version": "t3-simulated-t4-readback-1",
+  "purpose": "independent_numeric_and_spatial_readback",
+  "simulated_t4": true,
+  "source_purpose": "batch_round",
+  "binding": {
+    "task_id": "794f777c-bb54-4087-bddc-fd352099f2c9",
+    "config_id": "c25c7c86-c6df-45d5-8046-bd2380f58ecf",
+    "config_revision": 6,
+    "config_digest": "ed78bb15af83ea29798b8a56b9dcc2e534e044b08939826bcac666cfe2b2a6f4",
+    "run_id": "90cddc02-7d93-4df4-a45a-6e7392f44297",
+    "evidence_version": "58a5d4b171d74ace389004d2c003ffa680a710a7e05f173110712ca83165f8af",
+    "model_version": "2b40950290f5bd5fd757a1152af818a03ab787f7931b43eab918c428c04ba1be",
+    "rules_version": "c78b261490a2e70939f54781c4d3c54bb5fb09c432c4fb53a06fd573549dcd35",
+    "bundle_digest": "25be1e76d2b35801948fb4e423a5ed278f374b73aa769a5718aefff3018b08fa"
+  },
+  "fully_reviewed_for_clinical_use": false,
+  "reviewed_candidate_count": 0,
+  "assessments": [],
+  "zero_candidate_tendencies": [
+    {
+      "tendency_id": "tendency-bc2921f5268f57e8c58eb77a42f186eb406627351cf788c4332c41477ab38877",
+      "candidate_count": 0,
+      "reasons": [
+        "source_finding_absent"
+      ],
+      "zero_result_reasons": [
+        "source_finding_absent"
+      ],
+      "tendency": {
+        "id": "tendency-bc2921f5268f57e8c58eb77a42f186eb406627351cf788c4332c41477ab38877",
+        "version": "7f3f900f725383fc97135db98d58130d134ecdd57a8afcbea6fd2ea93295f7dd",
+        "source": {
+          "id": "tendency-bc2921f5268f57e8c58eb77a42f186eb406627351cf788c4332c41477ab38877",
+          "sourceType": "user",
+          "sourceRef": {
+            "locator": "T3 受控征象测试 preserve",
+            "uri": null
+          },
+          "originalText": "本合成病例的同一病灶呈椭圆形，边界清楚，未见毛刺，可能分叶。",
+          "context": {
+            "status": "not_provided",
+            "fragments": [],
+            "diseaseOrLesion": {
+              "value": "合成结节",
+              "status": "provided",
+              "evidence": []
+            },
+            "modality": {
+              "value": "CT",
+              "status": "provided",
+              "evidence": []
+            },
+            "sequenceOrPhase": {
+              "value": "单张轴位切片",
+              "status": "provided",
+              "evidence": []
+            },
+            "applicability": {
+              "status": "specified",
+              "original_wording": "单张轴位 CT 合成切片左半区上标注的同一病灶。",
+              "evidence": []
+            },
+            "assertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            }
+          },
+          "tags": [
+            "形态",
+            "边界"
+          ],
+          "role": "primary_candidate",
+          "provenance": {
+            "origin": "manual_entry",
+            "fixture": true,
+            "controlledFixture": false,
+            "engineeringOnly": true,
+            "coverageStatus": null
+          },
+          "approval": {
+            "medicalQualityApproved": false,
+            "text": "unconfirmed",
+            "image": "unconfirmed",
+            "historicalReviews": []
+          },
+          "figures": {
+            "status": "not_checked",
+            "declaredStatus": "not_checked",
+            "paired": [],
+            "proposedFigureIds": []
+          },
+          "locationSuggestion": null
+        },
+        "original_text": "本合成病例的同一病灶呈椭圆形，边界清楚，未见毛刺，可能分叶。",
+        "adopted_text": "本合成病例的同一病灶呈椭圆形，边界清楚，未见毛刺，可能分叶。",
+        "rules": [
+          {
+            "id": "preserve_finding-98645f028cd034631f5c",
+            "schemaVersion": "t2-verification-rule-1",
+            "kind": "preserve_finding",
+            "tendencyId": "tendency-bc2921f5268f57e8c58eb77a42f186eb406627351cf788c4332c41477ab38877",
+            "tendencyVersion": "7f3f900f725383fc97135db98d58130d134ecdd57a8afcbea6fd2ea93295f7dd",
+            "sourceType": "user",
+            "sourceRef": {
+              "locator": "T3 受控征象测试 preserve",
+              "uri": null
+            },
+            "originalText": "本合成病例的同一病灶呈椭圆形，边界清楚，未见毛刺，可能分叶。",
+            "adoptedText": "本合成病例的同一病灶呈椭圆形，边界清楚，未见毛刺，可能分叶。",
+            "valueAuthority": "confirmed_tendency",
+            "tags": [
+              "形态",
+              "边界"
+            ],
+            "sourceContext": {
+              "status": "not_provided",
+              "fragments": [],
+              "diseaseOrLesion": {
+                "value": "合成结节",
+                "status": "provided",
+                "evidence": []
+              },
+              "modality": {
+                "value": "CT",
+                "status": "provided",
+                "evidence": []
+              },
+              "sequenceOrPhase": {
+                "value": "单张轴位切片",
+                "status": "provided",
+                "evidence": []
+              },
+              "applicability": {
+                "status": "specified",
+                "original_wording": "单张轴位 CT 合成切片左半区上标注的同一病灶。",
+                "evidence": []
+              },
+              "assertion": {
+                "value": "unknown",
+                "original_wording": "",
+                "evidence": []
+              }
+            },
+            "sourceApproval": {
+              "medicalQualityApproved": false,
+              "text": "unconfirmed",
+              "image": "unconfirmed",
+              "historicalReviews": []
+            },
+            "rewriteApplied": false,
+            "originalAssertion": {
+              "value": "unknown",
+              "original_wording": "",
+              "evidence": []
+            },
+            "applicability": {
+              "sameLesion": true,
+              "sourceModality": "CT",
+              "sourceDiseaseOrLesion": "合成结节",
+              "sourceSequenceOrPhase": "单张轴位切片",
+              "sourceConditions": {
+                "status": "specified",
+                "original_wording": "单张轴位 CT 合成切片左半区上标注的同一病灶。",
+                "evidence": []
+              },
+              "referenceIds": [
+                "preserve",
+                "source-absent",
+                "source-unverified"
+              ]
+            },
+            "outcomes": [
+              "pass",
+              "fail",
+              "needs_review"
+            ],
+            "status": "ready_for_independent_review",
+            "baseline": "recognizable_variant_of_source_finding",
+            "review": {
+              "method": "compare_annotated_same_lesion_on_source_and_candidate_under_matched_conditions",
+              "criterion": null,
+              "criterionBasis": "deterministic_observable_finding_subset",
+              "observableChecks": [
+                {
+                  "concept": "oval_shape",
+                  "criterion": "在同一切片的目标病灶轮廓上判读整体形状及长、短轴，记录是否可辨认椭圆形轮廓。"
+                },
+                {
+                  "concept": "clear_margin",
+                  "criterion": "沿同一病灶轮廓核对与邻近组织的可辨界面，在原图和候选图上以相同窗设和范围判读边界可见性。"
+                },
+                {
+                  "concept": "lobulation",
+                  "criterion": "沿同一病灶轮廓核对可辨认的分叶轮廓，并保持原文的存在、否定或不确定性。"
+                },
+                {
+                  "concept": "spiculation",
+                  "criterion": "在可判读的同一病灶边缘核对放射状细线样延伸，并保持原文的存在、否定或不确定性。"
+                }
+              ],
+              "originalAssertion": {
+                "value": "unknown",
+                "original_wording": "",
+                "evidence": []
+              },
+              "sourceLanguage": {
+                "negationPresent": true,
+                "uncertaintyPresent": true,
+                "conditionPresent": false,
+                "alternativePresent": false
+              },
+              "wholeStatement": true,
+              "preserveConjunctionAndAlternatives": true,
+              "preserveNegationAndUncertainty": true,
+              "useOriginalApplicability": true,
+              "qualification": "在同一候选的同一病灶一次核对完整原句及确认表述；按原文核对并列、选择、否定、可能性和适用条件。联合表达全部满足才通过，明确不符排除，无法判读待复核。",
+              "requiredInputs": [
+                "sourceSlice",
+                "sourceLesionAnnotation",
+                "candidateSlice",
+                "candidateLesionAnnotation",
+                "lesionCorrespondence"
+              ]
+            },
+            "diagnostics": []
+          }
+        ],
+        "t4_review_rule_ids": [
+          "preserve_finding-98645f028cd034631f5c"
+        ]
+      }
+    }
+  ],
+  "generation_skipped": [
+    {
+      "tendency_id": "tendency-bc2921f5268f57e8c58eb77a42f186eb406627351cf788c4332c41477ab38877",
+      "material_id": "source-absent",
+      "reasons": [
+        "source_finding_absent"
+      ],
+      "source_material": {
+        "slice_sha256": "77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4",
+        "provenance": {
+          "kind": "synthetic_fixture",
+          "generator": "examples.make_engineering_inputs:engine-01"
+        },
+        "annotation_source": "合成影像构造时的二维轮廓标签"
+      },
+      "source_findings": [
+        {
+          "lesion_id": "fixture-lesion-2",
+          "label": 2,
+          "status": "absent",
+          "basis": "本参考约束的是右半区的标注 2。左半区符合记录的另一目标是标注 1。"
+        }
+      ]
+    }
+  ],
+  "batch_rule_ids_for_t4": [
+    "batch_share-52f09de2489436ca1968"
+  ],
+  "feedback": {
+    "schema_version": "t3-t4-feedback-1",
+    "batch_id": "t3-findings-source-absent",
+    "round_id": "initial",
+    "binding": {
+      "task_id": "794f777c-bb54-4087-bddc-fd352099f2c9",
+      "config_id": "c25c7c86-c6df-45d5-8046-bd2380f58ecf",
+      "config_revision": 6,
+      "config_digest": "ed78bb15af83ea29798b8a56b9dcc2e534e044b08939826bcac666cfe2b2a6f4",
+      "run_id": "90cddc02-7d93-4df4-a45a-6e7392f44297",
+      "evidence_version": "58a5d4b171d74ace389004d2c003ffa680a710a7e05f173110712ca83165f8af",
+      "model_version": "2b40950290f5bd5fd757a1152af818a03ab787f7931b43eab918c428c04ba1be",
+      "rules_version": "c78b261490a2e70939f54781c4d3c54bb5fb09c432c4fb53a06fd573549dcd35",
+      "bundle_digest": "25be1e76d2b35801948fb4e423a5ed278f374b73aa769a5718aefff3018b08fa"
+    },
+    "simulated_t4": true,
+    "selected": []
+  }
+}

@@ -1,0 +1,91 @@
+2026-11-24 T4 工程回归
+python 3.12.3 / numpy 2.5.5 / scipy 1.18.1 / Pillow 13.0.0 / node v26.13.1
+
+T4 全量回归
+$ python3 -m unittest discover -s tests -v
+test_batch_status_must_bind_to_manifest (test_cli.CommandLineTests.test_batch_status_must_bind_to_manifest) ... ok
+test_official_reader_binds_preflight_to_task (test_cli.CommandLineTests.test_official_reader_binds_preflight_to_task) ... ok
+test_reports_the_current_publication_and_detects_changed_caption (test_cli.CommandLineTests.test_reports_the_current_publication_and_detects_changed_caption) ... ok
+test_caption_rejects_contradictory_numbers_wrong_units_and_partial_negation (test_delivery.DeliveryTests.test_caption_rejects_contradictory_numbers_wrong_units_and_partial_negation) ... ok
+test_caption_reuses_updates_and_crops_only_verified_axial_facts (test_delivery.DeliveryTests.test_caption_reuses_updates_and_crops_only_verified_axial_facts) ... ok
+test_comparison_never_returns_feedback_and_formal_format_is_authoritative (test_delivery.DeliveryTests.test_comparison_never_returns_feedback_and_formal_format_is_authoritative) ... ok
+test_confirmed_100_target_130_cap_two_rounds_and_other_task (test_delivery.DeliveryTests.test_confirmed_100_target_130_cap_two_rounds_and_other_task) ... ok
+test_distribution_selects_feasible_overlap_and_distinguishes_uncertain (test_delivery.DeliveryTests.test_distribution_selects_feasible_overlap_and_distinguishes_uncertain) ... ok
+test_no_assets_or_evidence_and_no_material_have_distinct_receipts (test_delivery.DeliveryTests.test_no_assets_or_evidence_and_no_material_have_distinct_receipts) ... ok
+test_portable_archive_and_directory_readback_recover_without_original_tree (test_delivery.DeliveryTests.test_portable_archive_and_directory_readback_recover_without_original_tree) ... ok
+test_round_identity_limits_and_failed_asset_leave_count_unchanged (test_delivery.DeliveryTests.test_round_identity_limits_and_failed_asset_leave_count_unchanged) ... ok
+test_rule_gap_does_not_block_safe_tendency_replenishment (test_delivery.DeliveryTests.test_rule_gap_does_not_block_safe_tendency_replenishment) ... ok
+test_two_writers_replaying_same_round_have_one_selection (test_delivery.DeliveryTests.test_two_writers_replaying_same_round_have_one_selection) ... ok
+test_unique_pairs_same_round_and_across_rounds (test_delivery.DeliveryTests.test_unique_pairs_same_round_and_across_rounds) ... ok
+test_versioned_review_and_post_acknowledgement_evidence_never_rewrite_feedback (test_delivery.DeliveryTests.test_versioned_review_and_post_acknowledgement_evidence_never_rewrite_feedback) ... ok
+test_t2_accepts_t4_difference_reconfirms_and_records_recheck_of_same_candidate (test_screening_feedback.ScreeningFeedbackTests.test_t2_accepts_t4_difference_reconfirms_and_records_recheck_of_same_candidate) ... ok
+test_caption_measurement_is_checked_on_each_image (test_screening_reviews.BoundFindingTests.test_caption_measurement_is_checked_on_each_image) ... ok
+test_compound_range_pass_does_not_replace_bound_qualitative_evidence (test_screening_reviews.BoundFindingTests.test_compound_range_pass_does_not_replace_bound_qualitative_evidence) ... ok
+test_cross_tendency_distribution_checks_candidate_observation (test_screening_reviews.BoundFindingTests.test_cross_tendency_distribution_checks_candidate_observation) ... ok
+test_definite_absence_uncertainty_and_neighbor_abnormality_are_distinct (test_screening_reviews.BoundFindingTests.test_definite_absence_uncertainty_and_neighbor_abnormality_are_distinct) ... ok
+test_observation_cannot_be_borrowed_across_old_lesion_asset_and_revision (test_screening_reviews.BoundFindingTests.test_observation_cannot_be_borrowed_across_old_lesion_asset_and_revision) ... ok
+test_preflight_mode_and_asset_binding (test_screening_reviews.BoundFindingTests.test_preflight_mode_and_asset_binding) ... ok
+test_authentic_wrong_target_pixels_override_generation_flags (test_screening_reviews.ScreeningReviewTests.test_authentic_wrong_target_pixels_override_generation_flags) ... ok
+test_negated_disjunction_requires_both_findings_absent (test_screening_reviews.ScreeningReviewTests.test_negated_disjunction_requires_both_findings_absent) ... ok
+test_public_single_slice_and_other_lesion_protection (test_screening_reviews.ScreeningReviewTests.test_public_single_slice_and_other_lesion_protection) ... ok
+test_unchanged_counts_and_zero_tendencies_survive (test_screening_reviews.ScreeningReviewTests.test_unchanged_counts_and_zero_tendencies_survive) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 5.284s
+
+OK
+
+T3 账本和补轮回归
+$ python3 -m unittest discover -s tests -p test_ledger.py -v
+$ python3 -m unittest discover -s tests -p test_replenish.py -v
+test_a05_counts_and_feedback_after_candidate_limit (test_ledger.BatchLedgerTests.test_a05_counts_and_feedback_after_candidate_limit) ... ok
+test_feedback_drives_a05_with_an_independent_candidate_request (test_ledger.BatchLedgerTests.test_feedback_drives_a05_with_an_independent_candidate_request) ... ok
+test_generator_failures_can_retry_and_overallocation_rolls_back (test_ledger.BatchLedgerTests.test_generator_failures_can_retry_and_overallocation_rolls_back) ... ok
+test_replenishment_counts_actual_unique_pairs_by_tendency_and_rolls_back (test_ledger.BatchLedgerTests.test_replenishment_counts_actual_unique_pairs_by_tendency_and_rolls_back) ... ok
+test_same_round_replays_and_cross_round_pair_ids_count_once (test_ledger.BatchLedgerTests.test_same_round_replays_and_cross_round_pair_ids_count_once) ... ok
+test_status_publish_orders_a_paused_snapshot_before_concurrent_feedback (test_ledger.BatchLedgerTests.test_status_publish_orders_a_paused_snapshot_before_concurrent_feedback) ... ok
+test_target_reached_and_material_unavailable_have_distinct_reasons (test_ledger.BatchLedgerTests.test_target_reached_and_material_unavailable_have_distinct_reasons) ... ok
+test_two_instances_serialize_and_replay_generation (test_ledger.BatchLedgerTests.test_two_instances_serialize_and_replay_generation) ... ok
+test_two_instances_share_one_feedback_and_replenishment_commit (test_ledger.BatchLedgerTests.test_two_instances_share_one_feedback_and_replenishment_commit) ... ok
+test_unchanged_counts_as_generated_and_cannot_be_selected (test_ledger.BatchLedgerTests.test_unchanged_counts_as_generated_and_cannot_be_selected) ... ok
+test_versions_and_round_membership_rejected (test_ledger.BatchLedgerTests.test_versions_and_round_membership_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.297s
+
+OK
+test_duplicate_source_content_across_methods_seeds_and_material_alias (test_replenish.ReplenishmentCliTests.test_duplicate_source_content_across_methods_seeds_and_material_alias) ... ok
+test_formal_feedback_requires_the_external_t4_origin (test_replenish.ReplenishmentCliTests.test_formal_feedback_requires_the_external_t4_origin) ... ok
+test_official_t2_reference_applicability_limits_group_selection (test_replenish.ReplenishmentCliTests.test_official_t2_reference_applicability_limits_group_selection) ... ok
+test_real_replenish_rejects_mismatched_binding_selection_and_group_scope (test_replenish.ReplenishmentCliTests.test_real_replenish_rejects_mismatched_binding_selection_and_group_scope) ... ok
+test_scope_without_material_stays_open_and_keeps_per_tendency_selection_counts (test_replenish.ReplenishmentCliTests.test_scope_without_material_stays_open_and_keeps_per_tendency_selection_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.176s
+
+OK
+
+T2 建模及官方交接回归
+$ node --test test/modeling.test.mjs
+✔ the workbench preflight exports the same whole-lesion rule version to T3 and T4 (281.903347ms)
+✔ independent new request and two revisions compile changed confirmed ranges, shares and counts and archive both (56.516726ms)
+✔ inverted or incompatible measurements and conflicting shares are diagnosed before archive (20.23045ms)
+✔ unknown task text and biological source remain unresolved alongside independently usable criteria (3.971265ms)
+✔ an explicit strength criterion changes the rules and archive identity when the formula stays the same (27.830864ms)
+✔ missing spacing and an unsupported modality reflect material status separately from a valid interval (6.089078ms)
+✔ individual sources and a voluntarily adopted case-location rewrite remain traceable (24.074329ms)
+✔ binding checks reject altered snapshots, unprocessed defaults, and formal inputs without the matching event (1.321033ms)
+✔ real Pi 1.4.0 SDK uses the controlled HTTP provider for structured suggestions and immutable verification planning (74.784788ms)
+✔ a controlled provider cannot alter the bound task, interval or shares (30.577861ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 869.764362
+
+工程复现
+$ python3 -m examples.run_acceptance --out "$(mktemp -d)"
+退出码 0。统计及样本摘要见 report.json。

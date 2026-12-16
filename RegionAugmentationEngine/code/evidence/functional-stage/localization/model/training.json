@@ -1,0 +1,217 @@
+{
+  "schema_version": "t3-msd-colon-locator-training-1",
+  "software": {
+    "python": "3.12.3",
+    "torch": "2.8.0+cpu",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "nibabel": "5.5.0"
+  },
+  "protocol_sha256": "08f73fd5b9a8c818e86a5c8e9401f348e37b472901b6c354f4d0bc802f7c7001",
+  "development_members_sha256": "101822e4f6646729ac800b43cd1053c1e8a535a77e2d6a112cca0b3c3e756aaa",
+  "trainer_sha256": "356c9f120a4df884016311f8ebe1ebb6b866f6d3a6adfea7b4dfdcc92f091408",
+  "excluded_study_case_ids": [
+    "colon_051",
+    "colon_032",
+    "colon_143"
+  ],
+  "development_patients": [
+    {
+      "id": "colon_219",
+      "role": "fit",
+      "axial_slices": 137,
+      "positive_model_grid_slices": 21
+    },
+    {
+      "id": "colon_207",
+      "role": "fit",
+      "axial_slices": 84,
+      "positive_model_grid_slices": 15
+    },
+    {
+      "id": "colon_215",
+      "role": "fit",
+      "axial_slices": 92,
+      "positive_model_grid_slices": 6
+    },
+    {
+      "id": "colon_194",
+      "role": "fit",
+      "axial_slices": 103,
+      "positive_model_grid_slices": 12
+    },
+    {
+      "id": "colon_098",
+      "role": "fit",
+      "axial_slices": 110,
+      "positive_model_grid_slices": 7
+    },
+    {
+      "id": "colon_086",
+      "role": "fit",
+      "axial_slices": 101,
+      "positive_model_grid_slices": 13
+    },
+    {
+      "id": "colon_120",
+      "role": "fit",
+      "axial_slices": 93,
+      "positive_model_grid_slices": 4
+    },
+    {
+      "id": "colon_075",
+      "role": "fit",
+      "axial_slices": 86,
+      "positive_model_grid_slices": 5
+    },
+    {
+      "id": "colon_175",
+      "role": "fit",
+      "axial_slices": 90,
+      "positive_model_grid_slices": 9
+    },
+    {
+      "id": "colon_008",
+      "role": "tune",
+      "axial_slices": 149,
+      "positive_model_grid_slices": 12
+    },
+    {
+      "id": "colon_108",
+      "role": "tune",
+      "axial_slices": 44,
+      "positive_model_grid_slices": 12
+    },
+    {
+      "id": "colon_104",
+      "role": "tune",
+      "axial_slices": 89,
+      "positive_model_grid_slices": 3
+    }
+  ],
+  "selection_history": [
+    {
+      "step": 400,
+      "threshold": 0.5,
+      "macro_dice": 0.003808280289429302,
+      "case_dice": {
+        "colon_008": 0.0,
+        "colon_108": 0.011424840868287905,
+        "colon_104": 0.0
+      }
+    },
+    {
+      "step": 400,
+      "threshold": 0.65,
+      "macro_dice": 0.0,
+      "case_dice": {
+        "colon_008": 0.0,
+        "colon_108": 0.0,
+        "colon_104": 0.0
+      }
+    },
+    {
+      "step": 400,
+      "threshold": 0.8,
+      "macro_dice": 0.0,
+      "case_dice": {
+        "colon_008": 0.0,
+        "colon_108": 0.0,
+        "colon_104": 0.0
+      }
+    },
+    {
+      "step": 400,
+      "threshold": 0.35,
+      "macro_dice": 0.008177222717811478,
+      "case_dice": {
+        "colon_008": 0.0,
+        "colon_108": 0.024531668153434435,
+        "colon_104": 0.0
+      }
+    },
+    {
+      "step": 800,
+      "threshold": 0.5,
+      "macro_dice": 0.0,
+      "case_dice": {
+        "colon_008": 0.0,
+        "colon_108": 0.0,
+        "colon_104": 0.0
+      }
+    },
+    {
+      "step": 800,
+      "threshold": 0.65,
+      "macro_dice": 0.0,
+      "case_dice": {
+        "colon_008": 0.0,
+        "colon_108": 0.0,
+        "colon_104": 0.0
+      }
+    },
+    {
+      "step": 800,
+      "threshold": 0.8,
+      "macro_dice": 0.0,
+      "case_dice": {
+        "colon_008": 0.0,
+        "colon_108": 0.0,
+        "colon_104": 0.0
+      }
+    },
+    {
+      "step": 800,
+      "threshold": 0.35,
+      "macro_dice": 0.0,
+      "case_dice": {
+        "colon_008": 0.0,
+        "colon_108": 0.0,
+        "colon_104": 0.0
+      }
+    },
+    {
+      "step": 1200,
+      "threshold": 0.5,
+      "macro_dice": 0.019701810436634718,
+      "case_dice": {
+        "colon_008": 0.0,
+        "colon_108": 0.05910543130990415,
+        "colon_104": 0.0
+      }
+    },
+    {
+      "step": 1200,
+      "threshold": 0.65,
+      "macro_dice": 0.018171493469619535,
+      "case_dice": {
+        "colon_008": 0.0,
+        "colon_108": 0.054514480408858604,
+        "colon_104": 0.0
+      }
+    },
+    {
+      "step": 1200,
+      "threshold": 0.8,
+      "macro_dice": 0.015346838551258441,
+      "case_dice": {
+        "colon_008": 0.0,
+        "colon_108": 0.04604051565377532,
+        "colon_104": 0.0
+      }
+    },
+    {
+      "step": 1200,
+      "threshold": 0.35,
+      "macro_dice": 0.01990049751243781,
+      "case_dice": {
+        "colon_008": 0.0,
+        "colon_108": 0.05970149253731343,
+        "colon_104": 0.0
+      }
+    }
+  ],
+  "selected_step": 1200,
+  "selected_probability_threshold": 0.35,
+  "numpy_torch_max_absolute_logit_difference": 6.67572021484375e-06
+}

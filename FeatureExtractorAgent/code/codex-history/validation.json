@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-17T03:04:52.457694+00:00",
-  "snapshot_captured_at": "2026-11-15T14:06:59.352967+00:00",
+  "checked_at": "2026-12-16T15:44:08.851679+00:00",
+  "snapshot_captured_at": "2026-12-16T15:39:44.106483+00:00",
   "restore_boundary_checks": [
     "restore/remap-only/idempotence/no-auth-config",
     "conflict-preflight-no-overwrite",
@@ -16,7 +16,7 @@
     "unchanged-previous-import-name-backfill",
     "continued-previous-import-rejects-stale-bundle-without-overwrite",
     "explicit-merge-default-home-ignores-legacy-env-preserves-account-unrelated-session-and-local-title",
-    "merge-home-preserves-latest-jsonl-bytes-archived-path-source-title-source-files-and-five-id-scope",
+    "merge-home-preserves-latest-jsonl-bytes-archived-path-source-title-source-files-and-manifest-id-scope",
     "merge-home-preserves-existing-target-title",
     "different-content-same-id-cross-tree-preflight-aborts-entire-merge",
     "duplicate-metadata-id-in-source-or-target-rejected-across-paths",
@@ -31,8 +31,24 @@
     "non-directory-parent-preflight-rejected-without-any-write"
   ],
   "restore_boundary_checks_passed": 27,
-  "cli_version": "codex-cli 0.169.0",
+  "cli_version": "codex-cli 0.178.0",
   "thread_list": [
+    {
+      "id": "01a20bcd-a422-7692-a802-0cf353a6fd60",
+      "name": "制定T5集成验证计划"
+    },
+    {
+      "id": "01a20bca-2877-70b0-a8c1-17feaffcb5b4",
+      "name": "制定T4执行计划"
+    },
+    {
+      "id": "01a20b47-60af-71a2-9e4f-6190d8d2ca69",
+      "name": "制定T3目标区域增广执行计划"
+    },
+    {
+      "id": "01a20b3b-aefb-7b02-87d3-1c6949e4da2b",
+      "name": "制定T2数学模型建立执行计划"
+    },
     {
       "id": "01a1bbee-5106-7a71-beb3-1bc8916acebd",
       "name": "绑定仓库并上传代码"
@@ -58,9 +74,9 @@
     {
       "id": "01a194c3-bc92-7c51-b1eb-eac9e36e5642",
       "name": "整理毕业设计内容",
-      "turns": 47,
-      "user_messages": 61,
-      "assistant_messages": 139,
+      "turns": 99,
+      "user_messages": 113,
+      "assistant_messages": 268,
       "id_and_remapped_cwd_match": true,
       "local_display_name_match": true
     },
@@ -76,9 +92,9 @@
     {
       "id": "01a19b72-100e-7760-b895-a34fc0595848",
       "name": "记住T1智能体开发规范",
-      "turns": 96,
-      "user_messages": 156,
-      "assistant_messages": 1441,
+      "turns": 102,
+      "user_messages": 162,
+      "assistant_messages": 1457,
       "id_and_remapped_cwd_match": true,
       "local_display_name_match": true
     },
@@ -95,8 +111,44 @@
       "id": "01a1bbee-5106-7a71-beb3-1bc8916acebd",
       "name": "绑定仓库并上传代码",
       "turns": 3,
+      "user_messages": 5,
+      "assistant_messages": 23,
+      "id_and_remapped_cwd_match": true,
+      "local_display_name_match": true
+    },
+    {
+      "id": "01a20b3b-aefb-7b02-87d3-1c6949e4da2b",
+      "name": "制定T2数学模型建立执行计划",
+      "turns": 25,
+      "user_messages": 25,
+      "assistant_messages": 60,
+      "id_and_remapped_cwd_match": true,
+      "local_display_name_match": true
+    },
+    {
+      "id": "01a20b47-60af-71a2-9e4f-6190d8d2ca69",
+      "name": "制定T3目标区域增广执行计划",
+      "turns": 8,
+      "user_messages": 8,
+      "assistant_messages": 35,
+      "id_and_remapped_cwd_match": true,
+      "local_display_name_match": true
+    },
+    {
+      "id": "01a20bca-2877-70b0-a8c1-17feaffcb5b4",
+      "name": "制定T4执行计划",
+      "turns": 3,
       "user_messages": 3,
-      "assistant_messages": 21,
+      "assistant_messages": 12,
+      "id_and_remapped_cwd_match": true,
+      "local_display_name_match": true
+    },
+    {
+      "id": "01a20bcd-a422-7692-a802-0cf353a6fd60",
+      "name": "制定T5集成验证计划",
+      "turns": 6,
+      "user_messages": 6,
+      "assistant_messages": 26,
       "id_and_remapped_cwd_match": true,
       "local_display_name_match": true
     }
@@ -104,14 +156,15 @@
   "thread_resume": {
     "id": "01a1bbee-5106-7a71-beb3-1bc8916acebd",
     "name": "绑定仓库并上传代码",
-    "user_messages": 3,
-    "assistant_messages": 21
+    "user_messages": 5,
+    "assistant_messages": 23
   },
+  "thread_list_names_match_after_restart": true,
   "app_server_stderr_bytes": 180,
   "responses_websocket_connection_attempt_failed": true,
   "history_import_mode": "restore --merge --project-root <isolated-checkout>; destination is isolated $HOME/.codex, ignoring the legacy CODEX_HOME",
   "account_preservation_checked_before_cli_start": true,
-  "network_test_configuration": "Isolated HOME/XDG directories and file-only credential store; no auth/config restored; HTTP_PROXY, HTTPS_PROXY and ALL_PROXY point to the refused localhost endpoint 127.0.0.1:9.",
+  "network_test_configuration": "Isolated HOME/XDG directories and file-only credential store. OPENAI_BASE_URL, HTTP_PROXY, HTTPS_PROXY and ALL_PROXY point to 127.0.0.1:9.",
   "turn_start_sent": false,
   "model_generation_request_sent": false,
   "compatibility_note": "Initial newer item_completed events yielded empty displayed items; legacy user_message/agent_message events synthesized from the same sanitized visible messages fixed local read. thread/items/list is unsupported by this legacy store.",

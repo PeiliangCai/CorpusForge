@@ -1,0 +1,21 @@
+{
+  "batch_id": "two-round-engineering",
+  "binding": {
+    "task_id": "t3-engineering-2026-11-24",
+    "config_id": "t3-engineering-2026-11-24",
+    "config_revision": 1,
+    "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+    "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+    "model_version": "t3-example-rules-1",
+    "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b"
+  },
+  "target_count": 4,
+  "candidate_limit": 7,
+  "materials_digest": "74d994e9516ca618e2a6f8d9145eef6b03d74c72d2b4857fd1d13d0b1107b80f",
+  "engineering_only": true,
+  "tendency_ids": [
+    "example-widen",
+    "example-preserve-size",
+    "example-unavailable"
+  ]
+}

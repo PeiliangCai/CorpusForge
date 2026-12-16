@@ -1,0 +1,80 @@
+{
+  "observed_at_utc": "2026-11-24T02:21:00.840Z",
+  "kind": "real_public_development_evidence_reexport",
+  "purpose": "回归验证 T2 读取当前 T1 保留归档。论文、独立封存集、临床任务及业务验收的身份沿用各自原有记录。",
+  "t1": {
+    "code_root": "FeatureExtractorAgent/code",
+    "contract": "deploy/t2-evidence-contract.json",
+    "output_binding": "docs/acceptance/s4-b0-revalidation-2026-11-08/output-binding.json",
+    "output_binding_sha256": "77571cdec58805e18ddfc7ec79e735310c1da50c34b3dfdb08fe0bfb21b43826",
+    "exporter": "apps/server/src/workflow.ts",
+    "single_method": "WorkbenchWorkflow.export(runId, 'retained_package')",
+    "batch_method": "WorkbenchWorkflow.exportBatch(batchId)",
+    "isolation": "只在临时 T1 副本过滤仓库中缺失旧运行文件对应的注册入口，并在一次性 SQLite 编组现有开发运行 L07、L01、L05。当前绑定及其来源文件继续经 T1 逐一验证。",
+    "absent_legacy_registry_outputs": ["L01-B0", "L01-F", "L05-B0", "L05-F", "L05-R"],
+    "new_model_calls": 0,
+    "node": "24.22.2"
+  },
+  "l07": {
+    "run_id": "b0-revalidation-2151bbfc-5883-49c4-9e17-d3b600f92a9f:source-L07",
+    "origin": "historical_compatibility_replay",
+    "fixture": false,
+    "controlled_fixture": false,
+    "pdf": "evaluation/corpus/development-candidates/L07.pdf",
+    "pdf_sha256": "b7850a291694e3c7018f1acbe29c0a31333442f1b1b35154de30ac44662719ff",
+    "ir": "docs/acceptance/s0-s4-recheck-2026-11-08/production/L07/parser-result.json",
+    "ir_sha256": "8354fa99a43cc71e0a5880a7791b9ef133d4202006025843c6c3664b410f6c76",
+    "text_version": "s3v3-d02234726f7eb16e37bb5143199a21ee",
+    "figure_catalog": "docs/acceptance/s0-s4-recheck-2026-11-08/production/L07/figure-assets/catalog.json",
+    "figure_catalog_sha256": "9c0d81121abea2a60e0590e81329dbf8eb9c30ad2e6b8c2ce8a30971ae229900",
+    "result": "docs/acceptance/s4-b0-revalidation-2026-11-08/prepared/execution/L07-B0/result.json",
+    "result_sha256": "a68a89f17b57260717e0786fbfad288c765d78e5d1f9eade50cdc61ddcd47a67",
+    "archive_name": "b0-revalidation-2151bbfc-5883-49c4-9e17-d3b600f92a9f:source-L07-retained_package.tar.gz",
+    "observed_archive_sha256": "a2e62a58d289944227a132af1c96fec514a061e276f9609a6c8fdc00bff383b7",
+    "coverage": {
+      "t1_state": "partial",
+      "result_ready": true,
+      "task_processing_complete": true,
+      "source_block_processing_complete": false,
+      "source_glyph_status": "checked_no_detected_gaps",
+      "full_recall_claimed": false
+    },
+    "import": {
+      "primary_count": 22,
+      "background_count": 4,
+      "excluded_count": 0,
+      "error_count": 0,
+      "needs_context_count": 22,
+      "figure_pairing_pending_count": 8,
+      "no_explicit_figure_reference_count": 18,
+      "medical_quality_approved": false
+    }
+  },
+  "batch": {
+    "batch_id": "9e9612e1-40f7-4acb-941e-0785b4b4ebf1",
+    "archive_name": "batch-9e9612e1-40f7-4acb-941e-0785b4b4ebf1-retained.tar.gz",
+    "observed_archive_sha256": "727df1296ed8c85618ed21da5db389eebfe197f71b4283e0a65b5e1e3a5748ea",
+    "members": [
+      {"document_id": "L01", "primary_count": 2, "background_count": 0},
+      {"document_id": "L05", "primary_count": 0, "background_count": 0, "empty_reason": "no_retained_records"},
+      {"document_id": "L07", "primary_count": 22, "background_count": 4}
+    ],
+    "error_count": 0,
+    "needs_context_count": 23
+  },
+  "reproduction": {
+    "from": "CorpusForge 仓库根目录，使用 bash",
+    "commands": [
+      "t2_evidence_repo=$(pwd -P)",
+      "t2_evidence_t1=$(mktemp -d /tmp/corpusforge-t2-evidence.XXXXXX)",
+      "rsync -a --exclude='.env' --exclude='.venv' --exclude='node_modules' --exclude='runtime-data' FeatureExtractorAgent/code/ \"$t2_evidence_t1/\"",
+      "npm exec --yes --package node@24.22.2 -- npm ci --prefix \"$t2_evidence_t1\" --ignore-scripts --no-audit --no-fund",
+      "python3 -m venv --without-pip \"$t2_evidence_t1/.venv\"",
+      "python3 -m pip install --target \"$t2_evidence_t1/t2-parser-deps\" -r \"$t2_evidence_t1/services/pdf-parser/requirements.txt\"",
+      "cp ConstraintModelingAgent/code/fixtures/evidence/reexport-development.mts \"$t2_evidence_t1/t2-evidence-reexport.mts\"",
+      "(cd \"$t2_evidence_t1\" && PYTHONPATH=\"$t2_evidence_t1/t2-parser-deps\" npm exec --yes --package node@24.22.2 -- node node_modules/tsx/dist/cli.mjs t2-evidence-reexport.mts \"$t2_evidence_repo/ConstraintModelingAgent/code/src/evidence.mjs\")"
+    ],
+    "digest_note": "导出时间和选择事件序号可能影响运行生成的归档 SHA-256。比对来源摘要、运行和记录数量可重复验证。",
+    "synthetic_regressions": "npm exec --yes --package node@22.19.0 -- node --test ConstraintModelingAgent/code/test/evidence.test.mjs"
+  }
+}

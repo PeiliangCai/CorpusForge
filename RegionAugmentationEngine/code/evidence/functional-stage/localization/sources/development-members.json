@@ -1,0 +1,284 @@
+{
+  "schema_version": "t3-msd-colon-archive-members-1",
+  "url": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task10_Colon.tar",
+  "etag": "\"6b639adce21b4e4fffc3b61ee5682559-745\"",
+  "version_id": "ex4QMP5cErA.m.bE_IPN8xacTja3qjd3",
+  "size_bytes": 6242760704,
+  "members": {
+    "Task10_Colon/imagesTr/colon_219.nii.gz": {
+      "local_name": "image-colon_219.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_219.nii.gz",
+      "inclusive_byte_range": [
+        2033945088,
+        2074278891
+      ],
+      "size_bytes": 40333804,
+      "sha256": "d323c02bfdf96c0e26495db63e3f804a364def7cdd1946be6a2369dd3a4bd7d1",
+      "tar_header_byte_offset": 2033944576
+    },
+    "Task10_Colon/labelsTr/colon_219.nii.gz": {
+      "local_name": "label-colon_219.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_219.nii.gz",
+      "inclusive_byte_range": [
+        6228508672,
+        6228657438
+      ],
+      "size_bytes": 148767,
+      "sha256": "bde7ef2a6d41949f01b855cbcc3867509d74f67ea51f8bbdc4873b7a1e9a7f4c",
+      "tar_header_byte_offset": 6228508160
+    },
+    "Task10_Colon/imagesTr/colon_207.nii.gz": {
+      "local_name": "image-colon_207.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_207.nii.gz",
+      "inclusive_byte_range": [
+        2074280448,
+        2101747739
+      ],
+      "size_bytes": 27467292,
+      "sha256": "5118581f34a0ef784ffd4a7ef14ef167c4e0dd24c219c8ccd9602a6e31677fd5",
+      "tar_header_byte_offset": 2074279936
+    },
+    "Task10_Colon/labelsTr/colon_207.nii.gz": {
+      "local_name": "label-colon_207.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_207.nii.gz",
+      "inclusive_byte_range": [
+        6228659200,
+        6228748082
+      ],
+      "size_bytes": 88883,
+      "sha256": "551a4c5283ffe2d2f1373f5030c64ce730ac52cd14d0c9ff45f1e6943950f336",
+      "tar_header_byte_offset": 6228658688
+    },
+    "Task10_Colon/imagesTr/colon_215.nii.gz": {
+      "local_name": "image-colon_215.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_215.nii.gz",
+      "inclusive_byte_range": [
+        2101749760,
+        2128326303
+      ],
+      "size_bytes": 26576544,
+      "sha256": "e7a4da06ad8525992134063aceeb0c67185d170e2658953597644719aba40222",
+      "tar_header_byte_offset": 2101749248
+    },
+    "Task10_Colon/labelsTr/colon_215.nii.gz": {
+      "local_name": "label-colon_215.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_215.nii.gz",
+      "inclusive_byte_range": [
+        6228749824,
+        6228844169
+      ],
+      "size_bytes": 94346,
+      "sha256": "bbe996f0130fdc12e35ba9dcfd3f990934da283ede0b9e01fc64dfb41524c58d",
+      "tar_header_byte_offset": 6228749312
+    },
+    "Task10_Colon/imagesTr/colon_194.nii.gz": {
+      "local_name": "image-colon_194.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_194.nii.gz",
+      "inclusive_byte_range": [
+        2128328192,
+        2158971723
+      ],
+      "size_bytes": 30643532,
+      "sha256": "cafd754438f2c6fd47516ceac034c4bb851d511e1abb26887a8ef2247de346e5",
+      "tar_header_byte_offset": 2128327680
+    },
+    "Task10_Colon/labelsTr/colon_194.nii.gz": {
+      "local_name": "label-colon_194.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_194.nii.gz",
+      "inclusive_byte_range": [
+        6228846080,
+        6228954311
+      ],
+      "size_bytes": 108232,
+      "sha256": "25a68dc9cbfbbc185b4ab1b633bef25d3a63dbace5cadc0d3287a5d529fb03d1",
+      "tar_header_byte_offset": 6228845568
+    },
+    "Task10_Colon/imagesTr/colon_098.nii.gz": {
+      "local_name": "image-colon_098.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_098.nii.gz",
+      "inclusive_byte_range": [
+        2158973440,
+        2191441141
+      ],
+      "size_bytes": 32467702,
+      "sha256": "52fbd6be4e376e4f0cd34baed1bd1ce6c3770a41e92e980b185fe6f4dd70e8ec",
+      "tar_header_byte_offset": 2158972928
+    },
+    "Task10_Colon/labelsTr/colon_098.nii.gz": {
+      "local_name": "label-colon_098.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_098.nii.gz",
+      "inclusive_byte_range": [
+        6228956160,
+        6229070338
+      ],
+      "size_bytes": 114179,
+      "sha256": "848d8a2dd6ebf9e55a380101fe8491c026e6a6e197e4cec3faf3d21a55cefc2a",
+      "tar_header_byte_offset": 6228955648
+    },
+    "Task10_Colon/imagesTr/colon_086.nii.gz": {
+      "local_name": "image-colon_086.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_086.nii.gz",
+      "inclusive_byte_range": [
+        2191442944,
+        2221093248
+      ],
+      "size_bytes": 29650305,
+      "sha256": "322c18f71f4238a98817a57ab1bf5c623d9327e3abe7a31b5cbe907d36b74cd9",
+      "tar_header_byte_offset": 2191442432
+    },
+    "Task10_Colon/labelsTr/colon_086.nii.gz": {
+      "local_name": "label-colon_086.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_086.nii.gz",
+      "inclusive_byte_range": [
+        6229072384,
+        6229177635
+      ],
+      "size_bytes": 105252,
+      "sha256": "fcbdf09c5070a5418c8ad187f366d56e326f1e70239a2b053047d60e64e60d85",
+      "tar_header_byte_offset": 6229071872
+    },
+    "Task10_Colon/imagesTr/colon_120.nii.gz": {
+      "local_name": "image-colon_120.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_120.nii.gz",
+      "inclusive_byte_range": [
+        2294990336,
+        2322852084
+      ],
+      "size_bytes": 27861749,
+      "sha256": "fafb083afe32eee30ab23006367d880e657b88c7648aca17164bff4418fe99d8",
+      "tar_header_byte_offset": 2294989824
+    },
+    "Task10_Colon/labelsTr/colon_120.nii.gz": {
+      "local_name": "label-colon_120.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_120.nii.gz",
+      "inclusive_byte_range": [
+        6229451264,
+        6229546690
+      ],
+      "size_bytes": 95427,
+      "sha256": "1f83d61686d32c64871a5d33eddb250576453756bb8d9b3df0d5b4fa9e6f5b0d",
+      "tar_header_byte_offset": 6229450752
+    },
+    "Task10_Colon/imagesTr/colon_075.nii.gz": {
+      "local_name": "image-colon_075.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_075.nii.gz",
+      "inclusive_byte_range": [
+        2322853888,
+        2348795689
+      ],
+      "size_bytes": 25941802,
+      "sha256": "725226b689a2c684e1c8b4d30f8a57c6f759f4910886eae1d615fcd30bff683e",
+      "tar_header_byte_offset": 2322853376
+    },
+    "Task10_Colon/labelsTr/colon_075.nii.gz": {
+      "local_name": "label-colon_075.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_075.nii.gz",
+      "inclusive_byte_range": [
+        6229548544,
+        6229636905
+      ],
+      "size_bytes": 88362,
+      "sha256": "e21e180a10f7e3d4941dc42a2031d6c76af2c3c22fd5eeb3ebe899c3ec7bab92",
+      "tar_header_byte_offset": 6229548032
+    },
+    "Task10_Colon/imagesTr/colon_175.nii.gz": {
+      "local_name": "image-colon_175.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_175.nii.gz",
+      "inclusive_byte_range": [
+        2348797440,
+        2375361114
+      ],
+      "size_bytes": 26563675,
+      "sha256": "83d4c4961d7fa1b6bbfa65cd4252a6d2c94af2379da36b262b1bcb40c1dab74e",
+      "tar_header_byte_offset": 2348796928
+    },
+    "Task10_Colon/labelsTr/colon_175.nii.gz": {
+      "local_name": "label-colon_175.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_175.nii.gz",
+      "inclusive_byte_range": [
+        6229638656,
+        6229731777
+      ],
+      "size_bytes": 93122,
+      "sha256": "08992e07608516da4ad7b156f3ab543fc61a2f213969e514c415ac2d95d1c37f",
+      "tar_header_byte_offset": 6229638144
+    },
+    "Task10_Colon/imagesTr/colon_008.nii.gz": {
+      "local_name": "image-colon_008.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_008.nii.gz",
+      "inclusive_byte_range": [
+        2375363072,
+        2429014436
+      ],
+      "size_bytes": 53651365,
+      "sha256": "9602a1407b5a3827c335b0ff41d5d2697be70b6b43e7735fa5f0061c698368d2",
+      "tar_header_byte_offset": 2375362560
+    },
+    "Task10_Colon/labelsTr/colon_008.nii.gz": {
+      "local_name": "label-colon_008.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_008.nii.gz",
+      "inclusive_byte_range": [
+        6229733376,
+        6229887139
+      ],
+      "size_bytes": 153764,
+      "sha256": "ace9708421644087a46dd3042a72dfedb7ca7b945ffe4111bccf1578216f4394",
+      "tar_header_byte_offset": 6229732864
+    },
+    "Task10_Colon/imagesTr/colon_108.nii.gz": {
+      "local_name": "image-colon_108.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_108.nii.gz",
+      "inclusive_byte_range": [
+        2429016064,
+        2442458105
+      ],
+      "size_bytes": 13442042,
+      "sha256": "635cbe0f484d748fc6c5ebf79ebdbe34fe31cd978008fd29f841f76b9701331f",
+      "tar_header_byte_offset": 2429015552
+    },
+    "Task10_Colon/labelsTr/colon_108.nii.gz": {
+      "local_name": "label-colon_108.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_108.nii.gz",
+      "inclusive_byte_range": [
+        6229889024,
+        6229935954
+      ],
+      "size_bytes": 46931,
+      "sha256": "5aa1d4741ffcae856c5a689e35e36548c0dfc59f7b27a8857c755af86a75770d",
+      "tar_header_byte_offset": 6229888512
+    },
+    "Task10_Colon/imagesTr/colon_104.nii.gz": {
+      "local_name": "image-colon_104.nii.gz",
+      "member_name": "Task10_Colon/imagesTr/colon_104.nii.gz",
+      "inclusive_byte_range": [
+        2442459648,
+        2468518130
+      ],
+      "size_bytes": 26058483,
+      "sha256": "0316b3cee75513a12d8faef986bd4ac72b88b61f65e4cc2782ef40a546f0f172",
+      "tar_header_byte_offset": 2442459136
+    },
+    "Task10_Colon/labelsTr/colon_104.nii.gz": {
+      "local_name": "label-colon_104.nii.gz",
+      "member_name": "Task10_Colon/labelsTr/colon_104.nii.gz",
+      "inclusive_byte_range": [
+        6229937664,
+        6230029173
+      ],
+      "size_bytes": 91510,
+      "sha256": "5f927b5dc424378ea8b5271d7780df59dc709ea47c1e1bf1bf0e684ec1940e04",
+      "tar_header_byte_offset": 6229937152
+    },
+    "Task10_Colon/dataset.json": {
+      "local_name": "dataset.json",
+      "member_name": "Task10_Colon/dataset.json",
+      "inclusive_byte_range": [
+        7680,
+        19804
+      ],
+      "size_bytes": 12125,
+      "sha256": "bd77b3c4c07e149b194f9ea969c7ba07a13cbaecd483b2bbb72b185799e3ff54",
+      "tar_header_byte_offset": 7168
+    }
+  }
+}

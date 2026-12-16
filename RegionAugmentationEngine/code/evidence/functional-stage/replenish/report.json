@@ -1,0 +1,1992 @@
+{
+  "schema_version": "t3-feedback-replenishment-replay-1",
+  "simulated_t4": true,
+  "engineering_only": true,
+  "source_data": "MSD Task10_Colon, CC BY-SA 4.0",
+  "inputs": {
+    "primary_reference": "colon_207-axial-36",
+    "secondary_reference": "colon_215-axial-43",
+    "blank_reference": "colon_207-no-annotation-axial-43",
+    "archived_input_materials": [
+      "cases/colon_207/input",
+      "cases/colon_215/input",
+      "control/input"
+    ]
+  },
+  "cases": {
+    "successful": {
+      "request": {
+        "schema_version": "t3-t4-feedback-1",
+        "batch_id": "t3-feedback-successful",
+        "round_id": "initial",
+        "binding": {
+          "task_id": "t3-feedback-replenishment-open",
+          "config_id": "t3-feedback-replenishment-open",
+          "config_revision": 1,
+          "config_digest": "2e89c6a26ade3ef198a0d21e0dfddcc8b12b0c7de8d3615a8c8c5c8d1cfda570",
+          "evidence_version": "3872cdce2caddaf1ce1e2d2994cd37be32c68aaa14e16f0be3759b08202d8d10",
+          "model_version": "t3-example-rules-1",
+          "rules_version": "4949ffe5d2aacd2bee2dc812096458f9d457a613290d21cc4fcd72f50907d8a7"
+        },
+        "simulated_t4": true,
+        "selected": [
+          {
+            "candidate_id": "32b034dca5ebd957dc9b386ca24ed67aee89e5fb7107a21295268cbb606dd006",
+            "pair_id": "8d44caf48fd816050e9da94900f56f7752ef020b3e0e01e642e117aaafdfde60"
+          }
+        ],
+        "source": {
+          "producer": "T4 simulation",
+          "review_record_ref": "initial-readback.json"
+        },
+        "simulation_note": "工程复验按独立数值与空间读回模拟选择。",
+        "replenishment": {
+          "round_id": "supplement",
+          "round_number": 2,
+          "missing_count": 3,
+          "requested_candidate_count": 4,
+          "groups": [
+            {
+              "tendency_id": "example-secondary-size",
+              "tendency_version": "a771129644501d79e49272f4fb7875681e5540fed69e89d125aa118fe2a6c373",
+              "reference_ids": [
+                "colon_215-axial-43"
+              ],
+              "missing_count": 2,
+              "requested_candidate_count": 1
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "tendency_version": "7698a7ca812af8fca298e791a13b846911e3275386700c6705bb924ae17d8161",
+              "reference_ids": [
+                "colon_207-no-annotation-axial-43"
+              ],
+              "missing_count": 2,
+              "requested_candidate_count": 1
+            },
+            {
+              "tendency_id": "example-size",
+              "tendency_version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+              "reference_ids": [
+                "colon_207-axial-36"
+              ],
+              "missing_count": 1,
+              "requested_candidate_count": 1
+            }
+          ],
+          "parent_manifest_sha256": "d3961428e886a60198ef68de9a50e17d91cdece5f83cebfde6a37c0b50ffad27"
+        }
+      },
+      "terminal_requests": [
+        {
+          "schema_version": "t3-t4-feedback-1",
+          "batch_id": "t3-feedback-successful",
+          "round_id": "supplement",
+          "binding": {
+            "task_id": "t3-feedback-replenishment-open",
+            "config_id": "t3-feedback-replenishment-open",
+            "config_revision": 1,
+            "config_digest": "2e89c6a26ade3ef198a0d21e0dfddcc8b12b0c7de8d3615a8c8c5c8d1cfda570",
+            "evidence_version": "3872cdce2caddaf1ce1e2d2994cd37be32c68aaa14e16f0be3759b08202d8d10",
+            "model_version": "t3-example-rules-1",
+            "rules_version": "4949ffe5d2aacd2bee2dc812096458f9d457a613290d21cc4fcd72f50907d8a7"
+          },
+          "simulated_t4": true,
+          "selected": [
+            {
+              "candidate_id": "7a092a91d304ad692e44de30af0cad67e5e7c8087ca37c01ba494f0d51094e7c",
+              "pair_id": "fb0a26b345bb6dab0f2b45e3dba8267302b7898a1b1ab47683f84df099c41d59"
+            },
+            {
+              "candidate_id": "ecf3b03053a318042b9019cc4d1ef65d70dacdf132466132721c5f01be32f34f",
+              "pair_id": "297306272666c05766fd78431e77f18f58a9c4bc015905952ce35976067067c1"
+            },
+            {
+              "candidate_id": "fd2550cf96b52c31bd9f6f5f7bc9bb7f3c14976b589964f3b6db1915d1eb7f94",
+              "pair_id": "90571d15cb100da671e3290fbc447d145d811611ef3119e03e2818dd185c89e6"
+            }
+          ],
+          "source": {
+            "producer": "T4 simulation",
+            "review_record_ref": "supplement-readback.json"
+          },
+          "simulation_note": "工程复验按独立数值与空间读回模拟选择。",
+          "replenishment": {
+            "round_id": "stop",
+            "round_number": 3,
+            "missing_count": 0,
+            "requested_candidate_count": 3,
+            "groups": [],
+            "parent_manifest_sha256": "ce4a9b4b69f1a982746d160a7c9f09a227b669b4bea8c081e03367c492157155"
+          }
+        },
+        {
+          "schema_version": "t3-t4-feedback-1",
+          "batch_id": "t3-feedback-successful",
+          "round_id": "supplement",
+          "binding": {
+            "task_id": "t3-feedback-replenishment-open",
+            "config_id": "t3-feedback-replenishment-open",
+            "config_revision": 1,
+            "config_digest": "2e89c6a26ade3ef198a0d21e0dfddcc8b12b0c7de8d3615a8c8c5c8d1cfda570",
+            "evidence_version": "3872cdce2caddaf1ce1e2d2994cd37be32c68aaa14e16f0be3759b08202d8d10",
+            "model_version": "t3-example-rules-1",
+            "rules_version": "4949ffe5d2aacd2bee2dc812096458f9d457a613290d21cc4fcd72f50907d8a7"
+          },
+          "simulated_t4": true,
+          "selected": [
+            {
+              "candidate_id": "7a092a91d304ad692e44de30af0cad67e5e7c8087ca37c01ba494f0d51094e7c",
+              "pair_id": "fb0a26b345bb6dab0f2b45e3dba8267302b7898a1b1ab47683f84df099c41d59"
+            },
+            {
+              "candidate_id": "ecf3b03053a318042b9019cc4d1ef65d70dacdf132466132721c5f01be32f34f",
+              "pair_id": "297306272666c05766fd78431e77f18f58a9c4bc015905952ce35976067067c1"
+            },
+            {
+              "candidate_id": "fd2550cf96b52c31bd9f6f5f7bc9bb7f3c14976b589964f3b6db1915d1eb7f94",
+              "pair_id": "90571d15cb100da671e3290fbc447d145d811611ef3119e03e2818dd185c89e6"
+            }
+          ],
+          "source": {
+            "producer": "T4 simulation",
+            "review_record_ref": "supplement-readback.json"
+          },
+          "simulation_note": "工程复验按独立数值与空间读回模拟选择。",
+          "replenishment": {
+            "round_id": "alternate-stop",
+            "round_number": 3,
+            "missing_count": 0,
+            "requested_candidate_count": 3,
+            "groups": [],
+            "parent_manifest_sha256": "ce4a9b4b69f1a982746d160a7c9f09a227b669b4bea8c081e03367c492157155"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "manifest": "rounds/4f1cf8d86a66caf554db9ac6/manifest.json",
+          "manifest_sha256": "d3961428e886a60198ef68de9a50e17d91cdece5f83cebfde6a37c0b50ffad27",
+          "candidates": [
+            {
+              "candidate_id": "32b034dca5ebd957dc9b386ca24ed67aee89e5fb7107a21295268cbb606dd006",
+              "reference_id": "colon_207-axial-36",
+              "tendency_id": "example-size",
+              "tendency_version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+              "original_sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8",
+              "content_sha256": "73a93cbd5417294b2fcc642cca28e47115d2a904e99061318980043df9011d53",
+              "npz_sha256": "e5280e867349ce573de14f9d57efb4a8fbb55616039c148243b8420adaa87dc7",
+              "run_id": "e5a2bb41a5b8253ae7440b95f21b76043cd733901ec9d1505af2dc3bd39c8f94",
+              "source_diameter_mm": 56.760432402327375,
+              "candidate_diameter_mm": 58.00399193777381,
+              "unchanged": false,
+              "matches_generation_record": true,
+              "numeric_pass": true,
+              "spatial_pass": true,
+              "simulated_selected_pair_id": "8d44caf48fd816050e9da94900f56f7752ef020b3e0e01e642e117aaafdfde60"
+            },
+            {
+              "candidate_id": "76bbe71cb5530a103de2ea893db46e580b87927107740f735f0db54881383492",
+              "reference_id": "colon_207-axial-36",
+              "tendency_id": "example-size",
+              "tendency_version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+              "original_sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8",
+              "content_sha256": "7b65ad5be7822c041665569120f6956e15e6f7629d980ded2cb19b37d56eff74",
+              "npz_sha256": "9fabef57fefdda221849de868dbd8e08286e422b44110f4adccf8230603bf69b",
+              "run_id": "e5a2bb41a5b8253ae7440b95f21b76043cd733901ec9d1505af2dc3bd39c8f94",
+              "source_diameter_mm": 56.760432402327375,
+              "candidate_diameter_mm": 58.00399193777381,
+              "unchanged": false,
+              "matches_generation_record": true,
+              "numeric_pass": true,
+              "spatial_pass": true,
+              "simulated_selected_pair_id": null
+            }
+          ],
+          "function_evaluations": 60,
+          "runs": [
+            {
+              "run_id": "e5a2bb41a5b8253ae7440b95f21b76043cd733901ec9d1505af2dc3bd39c8f94",
+              "method": "mscea",
+              "seed": 11,
+              "material_id": "colon_207-axial-36",
+              "tendency_id": "example-size",
+              "evaluations": 60,
+              "candidate_count": 2
+            }
+          ],
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 2,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            }
+          ]
+        },
+        {
+          "manifest": "rounds/047817f9220ce52cebd8094f/manifest.json",
+          "manifest_sha256": "ce4a9b4b69f1a982746d160a7c9f09a227b669b4bea8c081e03367c492157155",
+          "candidates": [
+            {
+              "candidate_id": "7a092a91d304ad692e44de30af0cad67e5e7c8087ca37c01ba494f0d51094e7c",
+              "reference_id": "colon_215-axial-43",
+              "tendency_id": "example-secondary-size",
+              "tendency_version": "a771129644501d79e49272f4fb7875681e5540fed69e89d125aa118fe2a6c373",
+              "original_sha256": "84acf9e3c6684093eb57ea687895af336bc08935ba50e8df8bec8217c2df7297",
+              "content_sha256": "7066adfd83c22cc0faacb279bca8994405b9d9ce8c9e5bd7ee9d9314ea0e1bc5",
+              "npz_sha256": "ab5903f454a23611e73ff607f73a67d1be9ed3c842e331e7b159c06c021df5fa",
+              "run_id": "a57b926cadc28a8b9c25c41764601363c41fc9e4e43ec8e9d42f735e24ba5d66",
+              "source_diameter_mm": 22.4791952459348,
+              "candidate_diameter_mm": 23.733965039244996,
+              "unchanged": false,
+              "matches_generation_record": true,
+              "numeric_pass": true,
+              "spatial_pass": true,
+              "simulated_selected_pair_id": "fb0a26b345bb6dab0f2b45e3dba8267302b7898a1b1ab47683f84df099c41d59"
+            },
+            {
+              "candidate_id": "ecf3b03053a318042b9019cc4d1ef65d70dacdf132466132721c5f01be32f34f",
+              "reference_id": "colon_207-axial-36",
+              "tendency_id": "example-size",
+              "tendency_version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+              "original_sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8",
+              "content_sha256": "c55928192ceebcb7acae0c7b0dc70e58b082248422adb21100e81a2399ba3950",
+              "npz_sha256": "dd05d9a46c08f2850cc6e057dbf652490a02d89589210f8a17c0fe8f43851b5b",
+              "run_id": "f38ba423222ab9d99ddda0ee6a5573605b4cfc1ff24bbf7aae63daa893b07051",
+              "source_diameter_mm": 56.760432402327375,
+              "candidate_diameter_mm": 58.00399193777381,
+              "unchanged": false,
+              "matches_generation_record": true,
+              "numeric_pass": true,
+              "spatial_pass": true,
+              "simulated_selected_pair_id": "297306272666c05766fd78431e77f18f58a9c4bc015905952ce35976067067c1"
+            },
+            {
+              "candidate_id": "fd2550cf96b52c31bd9f6f5f7bc9bb7f3c14976b589964f3b6db1915d1eb7f94",
+              "reference_id": "colon_215-axial-43",
+              "tendency_id": "example-secondary-size",
+              "tendency_version": "a771129644501d79e49272f4fb7875681e5540fed69e89d125aa118fe2a6c373",
+              "original_sha256": "84acf9e3c6684093eb57ea687895af336bc08935ba50e8df8bec8217c2df7297",
+              "content_sha256": "af682c0ae717b356e17befb72a990109d920b84f97188a518b617cd5da8b520a",
+              "npz_sha256": "3106f01a706b84d92e56949ced57842129bd6e7f631c3ac04623af1ab6592bf9",
+              "run_id": "199fdd95dad03aff5e783376cc4c61f08f3cebc6873e1428cbc4b725637b9efa",
+              "source_diameter_mm": 22.4791952459348,
+              "candidate_diameter_mm": 23.733965039244996,
+              "unchanged": false,
+              "matches_generation_record": true,
+              "numeric_pass": true,
+              "spatial_pass": true,
+              "simulated_selected_pair_id": "90571d15cb100da671e3290fbc447d145d811611ef3119e03e2818dd185c89e6"
+            }
+          ],
+          "function_evaluations": 180,
+          "runs": [
+            {
+              "run_id": "a57b926cadc28a8b9c25c41764601363c41fc9e4e43ec8e9d42f735e24ba5d66",
+              "method": "mscea",
+              "seed": 11,
+              "material_id": "colon_215-axial-43",
+              "tendency_id": "example-secondary-size",
+              "evaluations": 60,
+              "candidate_count": 1,
+              "duplicate_candidates_excluded": 0
+            },
+            {
+              "run_id": "f38ba423222ab9d99ddda0ee6a5573605b4cfc1ff24bbf7aae63daa893b07051",
+              "method": "mscea",
+              "seed": 11,
+              "material_id": "colon_207-axial-36",
+              "tendency_id": "example-size",
+              "evaluations": 60,
+              "candidate_count": 1,
+              "duplicate_candidates_excluded": 2
+            },
+            {
+              "run_id": "199fdd95dad03aff5e783376cc4c61f08f3cebc6873e1428cbc4b725637b9efa",
+              "method": "hybrid",
+              "seed": 11,
+              "material_id": "colon_215-axial-43",
+              "tendency_id": "example-secondary-size",
+              "evaluations": 60,
+              "candidate_count": 1,
+              "duplicate_candidates_excluded": 0
+            }
+          ],
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 1,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 2,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "source_lesion_missing"
+              ]
+            }
+          ],
+          "replenishment": {
+            "round_number": 2,
+            "parent_round_id": "initial",
+            "parent_round_number": 1,
+            "parent_feedback_sha256": "1acdfa04d85d9d88f99298172da33d286e8bfc1cd00fd58c418b06b3810e0f79",
+            "parent_manifest_sha256": "d3961428e886a60198ef68de9a50e17d91cdece5f83cebfde6a37c0b50ffad27",
+            "target_count": 4,
+            "selected_count": 1,
+            "missing_count": 3,
+            "remaining_candidate_limit_before_round": 8,
+            "requested_candidate_count": 4,
+            "allocated_candidate_count": 4,
+            "batch_id": "t3-feedback-successful",
+            "round_id": "supplement",
+            "groups": [
+              {
+                "tendency_id": "example-secondary-size",
+                "tendency_version": "a771129644501d79e49272f4fb7875681e5540fed69e89d125aa118fe2a6c373",
+                "reference_ids": [
+                  "colon_215-axial-43"
+                ],
+                "missing_count": 2,
+                "requested_candidate_count": 1,
+                "candidate_limit_for_scope": 1,
+                "generated_candidate_count": 1,
+                "function_evaluations": 60,
+                "reasons": []
+              },
+              {
+                "tendency_id": "example-no-labeled-source",
+                "tendency_version": "7698a7ca812af8fca298e791a13b846911e3275386700c6705bb924ae17d8161",
+                "reference_ids": [
+                  "colon_207-no-annotation-axial-43"
+                ],
+                "missing_count": 2,
+                "requested_candidate_count": 1,
+                "candidate_limit_for_scope": 1,
+                "generated_candidate_count": 0,
+                "function_evaluations": 0,
+                "reasons": [
+                  "source_lesion_missing"
+                ]
+              },
+              {
+                "tendency_id": "example-size",
+                "tendency_version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+                "reference_ids": [
+                  "colon_207-axial-36"
+                ],
+                "missing_count": 1,
+                "requested_candidate_count": 1,
+                "candidate_limit_for_scope": 1,
+                "generated_candidate_count": 1,
+                "function_evaluations": 60,
+                "reasons": []
+              }
+            ],
+            "ungrouped": {
+              "candidate_limit_for_scope": 1,
+              "generated_candidate_count": 1,
+              "function_evaluations": 60,
+              "reasons": [
+                "source_lesion_missing"
+              ]
+            },
+            "generated_candidate_count": 3,
+            "function_evaluations": 180,
+            "unfilled_candidate_allocation": 1,
+            "allocation_reason": null,
+            "result_reason": "candidate_outputs_below_allocation",
+            "batch_material_available": true,
+            "search": {
+              "methods": [
+                "mscea",
+                "hybrid"
+              ],
+              "seeds": [
+                11,
+                23,
+                37
+              ],
+              "settings": {
+                "budget": 60,
+                "population_size": 10,
+                "alpha": null,
+                "top_k": 3,
+                "n_controls": 8,
+                "max_displacement_px": 3,
+                "margin_px": 6
+              },
+              "rule_purpose": "engineering_example"
+            }
+          }
+        }
+      ],
+      "statuses": {
+        "initial_before_feedback": {
+          "generated_candidate_count": 2,
+          "changed_candidate_count": 2,
+          "unchanged_candidate_count": 0,
+          "selected_count": 0,
+          "missing_count": 4,
+          "remaining_candidate_limit": 8,
+          "stop_reason": "awaiting_feedback",
+          "final": false,
+          "sqlite_rows": {
+            "rounds": 1,
+            "candidates": 2,
+            "selected_pairs": 0
+          },
+          "status_sha256": "d807d05cad805570369e38ce66f5a7c2c3db872a761d172297ddb7e736f28d22",
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 2,
+              "selected_pair_count": 0,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            }
+          ],
+          "rounds": [
+            {
+              "round_id": "initial",
+              "round_number": 1,
+              "requested_count": 2,
+              "allocated_count": 2,
+              "candidate_count": 2,
+              "selected_count": 0,
+              "feedback_received": false,
+              "manifest_sha256": "d3961428e886a60198ef68de9a50e17d91cdece5f83cebfde6a37c0b50ffad27"
+            }
+          ]
+        },
+        "first_replenishment": {
+          "generated_candidate_count": 5,
+          "changed_candidate_count": 5,
+          "unchanged_candidate_count": 0,
+          "selected_count": 1,
+          "missing_count": 3,
+          "remaining_candidate_limit": 5,
+          "stop_reason": "awaiting_feedback",
+          "final": false,
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 5,
+            "selected_pairs": 1
+          },
+          "status_sha256": "e5817be226485fc69a0d3193548e281e6f2d1c238cde5fd919a1210ff64c80d8",
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 3,
+              "selected_pair_count": 1,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 2,
+              "selected_pair_count": 0,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota",
+                "source_lesion_missing"
+              ]
+            }
+          ],
+          "rounds": [
+            {
+              "round_id": "initial",
+              "round_number": 1,
+              "requested_count": 2,
+              "allocated_count": 2,
+              "candidate_count": 2,
+              "selected_count": 1,
+              "feedback_received": true,
+              "manifest_sha256": "d3961428e886a60198ef68de9a50e17d91cdece5f83cebfde6a37c0b50ffad27"
+            },
+            {
+              "round_id": "supplement",
+              "round_number": 2,
+              "requested_count": 4,
+              "allocated_count": 4,
+              "candidate_count": 3,
+              "selected_count": 0,
+              "feedback_received": false,
+              "manifest_sha256": "ce4a9b4b69f1a982746d160a7c9f09a227b669b4bea8c081e03367c492157155"
+            }
+          ]
+        },
+        "supplement_after_feedback": {
+          "generated_candidate_count": 5,
+          "changed_candidate_count": 5,
+          "unchanged_candidate_count": 0,
+          "selected_count": 4,
+          "missing_count": 0,
+          "remaining_candidate_limit": 5,
+          "stop_reason": "target_reached",
+          "final": true,
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 5,
+            "selected_pairs": 4
+          },
+          "status_sha256": "061a3ca836525badddbd3d7bc2245920b210c24b57e1604c6a44e1e8e33d3ee9",
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 3,
+              "selected_pair_count": 2,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 2,
+              "selected_pair_count": 2,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota",
+                "source_lesion_missing"
+              ]
+            }
+          ],
+          "rounds": [
+            {
+              "round_id": "initial",
+              "round_number": 1,
+              "requested_count": 2,
+              "allocated_count": 2,
+              "candidate_count": 2,
+              "selected_count": 1,
+              "feedback_received": true,
+              "manifest_sha256": "d3961428e886a60198ef68de9a50e17d91cdece5f83cebfde6a37c0b50ffad27"
+            },
+            {
+              "round_id": "supplement",
+              "round_number": 2,
+              "requested_count": 4,
+              "allocated_count": 4,
+              "candidate_count": 3,
+              "selected_count": 3,
+              "feedback_received": true,
+              "manifest_sha256": "ce4a9b4b69f1a982746d160a7c9f09a227b669b4bea8c081e03367c492157155"
+            }
+          ]
+        }
+      },
+      "replays": {
+        "replenish": {
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 5,
+            "selected_pairs": 1
+          },
+          "status_sha256": "e5817be226485fc69a0d3193548e281e6f2d1c238cde5fd919a1210ff64c80d8"
+        },
+        "parent_feedback": {
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 5,
+            "selected_pairs": 1
+          },
+          "status_sha256": "e5817be226485fc69a0d3193548e281e6f2d1c238cde5fd919a1210ff64c80d8"
+        },
+        "supplement_feedback": {
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 5,
+            "selected_pairs": 4
+          },
+          "status_sha256": "061a3ca836525badddbd3d7bc2245920b210c24b57e1604c6a44e1e8e33d3ee9"
+        },
+        "terminal_replenish": {
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 5,
+            "selected_pairs": 4
+          },
+          "status_sha256": "061a3ca836525badddbd3d7bc2245920b210c24b57e1604c6a44e1e8e33d3ee9"
+        },
+        "alternate_terminal_replenish": {
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 5,
+            "selected_pairs": 4
+          },
+          "status_sha256": "061a3ca836525badddbd3d7bc2245920b210c24b57e1604c6a44e1e8e33d3ee9"
+        }
+      },
+      "concurrent_replenishment_submissions": 0,
+      "final": {
+        "generated_candidate_count": 5,
+        "changed_candidate_count": 5,
+        "unchanged_candidate_count": 0,
+        "selected_count": 4,
+        "missing_count": 0,
+        "remaining_candidate_limit": 5,
+        "stop_reason": "target_reached",
+        "final": true,
+        "sqlite_rows": {
+          "rounds": 2,
+          "candidates": 5,
+          "selected_pairs": 4
+        },
+        "status_sha256": "061a3ca836525badddbd3d7bc2245920b210c24b57e1604c6a44e1e8e33d3ee9",
+        "tendencies": [
+          {
+            "tendency_id": "example-size",
+            "candidate_count": 3,
+            "selected_pair_count": 2,
+            "zero_result_reasons": []
+          },
+          {
+            "tendency_id": "example-secondary-size",
+            "candidate_count": 2,
+            "selected_pair_count": 2,
+            "zero_result_reasons": []
+          },
+          {
+            "tendency_id": "example-no-labeled-source",
+            "candidate_count": 0,
+            "selected_pair_count": 0,
+            "zero_result_reasons": [
+              "not_requested_or_no_candidate_quota",
+              "source_lesion_missing"
+            ]
+          }
+        ],
+        "rounds": [
+          {
+            "round_id": "initial",
+            "round_number": 1,
+            "requested_count": 2,
+            "allocated_count": 2,
+            "candidate_count": 2,
+            "selected_count": 1,
+            "feedback_received": true,
+            "manifest_sha256": "d3961428e886a60198ef68de9a50e17d91cdece5f83cebfde6a37c0b50ffad27"
+          },
+          {
+            "round_id": "supplement",
+            "round_number": 2,
+            "requested_count": 4,
+            "allocated_count": 4,
+            "candidate_count": 3,
+            "selected_count": 3,
+            "feedback_received": true,
+            "manifest_sha256": "ce4a9b4b69f1a982746d160a7c9f09a227b669b4bea8c081e03367c492157155"
+          }
+        ]
+      }
+    },
+    "candidate-limit": {
+      "request": {
+        "schema_version": "t3-t4-feedback-1",
+        "batch_id": "t3-feedback-candidate-limit",
+        "round_id": "initial",
+        "binding": {
+          "task_id": "t3-feedback-replenishment-limited",
+          "config_id": "t3-feedback-replenishment-limited",
+          "config_revision": 1,
+          "config_digest": "2d3deec41daf2ce5fdc8b53902e2d378677387c79974da558c57b4123dcc105d",
+          "evidence_version": "3872cdce2caddaf1ce1e2d2994cd37be32c68aaa14e16f0be3759b08202d8d10",
+          "model_version": "t3-example-rules-1",
+          "rules_version": "4949ffe5d2aacd2bee2dc812096458f9d457a613290d21cc4fcd72f50907d8a7"
+        },
+        "simulated_t4": true,
+        "selected": [
+          {
+            "candidate_id": "81c90e836bcf582a211c22ac71279cec33583653a8a4c08da42cd278c7746c91",
+            "pair_id": "8d44caf48fd816050e9da94900f56f7752ef020b3e0e01e642e117aaafdfde60"
+          }
+        ],
+        "source": {
+          "producer": "T4 simulation",
+          "review_record_ref": "initial-readback.json"
+        },
+        "simulation_note": "工程复验按独立数值与空间读回模拟选择。",
+        "replenishment": {
+          "round_id": "supplement",
+          "round_number": 2,
+          "missing_count": 3,
+          "requested_candidate_count": 4,
+          "groups": [
+            {
+              "tendency_id": "example-secondary-size",
+              "tendency_version": "a771129644501d79e49272f4fb7875681e5540fed69e89d125aa118fe2a6c373",
+              "reference_ids": [
+                "colon_215-axial-43"
+              ],
+              "missing_count": 2,
+              "requested_candidate_count": 1
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "tendency_version": "7698a7ca812af8fca298e791a13b846911e3275386700c6705bb924ae17d8161",
+              "reference_ids": [
+                "colon_207-no-annotation-axial-43"
+              ],
+              "missing_count": 2,
+              "requested_candidate_count": 1
+            },
+            {
+              "tendency_id": "example-size",
+              "tendency_version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+              "reference_ids": [
+                "colon_207-axial-36"
+              ],
+              "missing_count": 1,
+              "requested_candidate_count": 1
+            }
+          ],
+          "parent_manifest_sha256": "6ab589b375e88823886a4f5b48c99b65f6f15792b436c60e6fa2a8279f54351c"
+        }
+      },
+      "terminal_requests": [
+        {
+          "schema_version": "t3-t4-feedback-1",
+          "batch_id": "t3-feedback-candidate-limit",
+          "round_id": "supplement",
+          "binding": {
+            "task_id": "t3-feedback-replenishment-limited",
+            "config_id": "t3-feedback-replenishment-limited",
+            "config_revision": 1,
+            "config_digest": "2d3deec41daf2ce5fdc8b53902e2d378677387c79974da558c57b4123dcc105d",
+            "evidence_version": "3872cdce2caddaf1ce1e2d2994cd37be32c68aaa14e16f0be3759b08202d8d10",
+            "model_version": "t3-example-rules-1",
+            "rules_version": "4949ffe5d2aacd2bee2dc812096458f9d457a613290d21cc4fcd72f50907d8a7"
+          },
+          "simulated_t4": true,
+          "selected": [
+            {
+              "candidate_id": "59f3ea0dc9742526c4f2271377916b35015b9c04179befe16ad7df904f0224eb",
+              "pair_id": "fb0a26b345bb6dab0f2b45e3dba8267302b7898a1b1ab47683f84df099c41d59"
+            }
+          ],
+          "source": {
+            "producer": "T4 simulation",
+            "review_record_ref": "supplement-readback.json"
+          },
+          "simulation_note": "工程复验按独立数值与空间读回模拟选择。",
+          "replenishment": {
+            "round_id": "stop",
+            "round_number": 3,
+            "missing_count": 2,
+            "requested_candidate_count": 3,
+            "groups": [],
+            "parent_manifest_sha256": "87f7150cecc97ccb00fd3b9d57fb9521e503c9c0dcb66a585267996e4fd0f319"
+          }
+        },
+        {
+          "schema_version": "t3-t4-feedback-1",
+          "batch_id": "t3-feedback-candidate-limit",
+          "round_id": "supplement",
+          "binding": {
+            "task_id": "t3-feedback-replenishment-limited",
+            "config_id": "t3-feedback-replenishment-limited",
+            "config_revision": 1,
+            "config_digest": "2d3deec41daf2ce5fdc8b53902e2d378677387c79974da558c57b4123dcc105d",
+            "evidence_version": "3872cdce2caddaf1ce1e2d2994cd37be32c68aaa14e16f0be3759b08202d8d10",
+            "model_version": "t3-example-rules-1",
+            "rules_version": "4949ffe5d2aacd2bee2dc812096458f9d457a613290d21cc4fcd72f50907d8a7"
+          },
+          "simulated_t4": true,
+          "selected": [
+            {
+              "candidate_id": "59f3ea0dc9742526c4f2271377916b35015b9c04179befe16ad7df904f0224eb",
+              "pair_id": "fb0a26b345bb6dab0f2b45e3dba8267302b7898a1b1ab47683f84df099c41d59"
+            }
+          ],
+          "source": {
+            "producer": "T4 simulation",
+            "review_record_ref": "supplement-readback.json"
+          },
+          "simulation_note": "工程复验按独立数值与空间读回模拟选择。",
+          "replenishment": {
+            "round_id": "alternate-stop",
+            "round_number": 3,
+            "missing_count": 2,
+            "requested_candidate_count": 3,
+            "groups": [],
+            "parent_manifest_sha256": "87f7150cecc97ccb00fd3b9d57fb9521e503c9c0dcb66a585267996e4fd0f319"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "manifest": "rounds/4f1cf8d86a66caf554db9ac6/manifest.json",
+          "manifest_sha256": "6ab589b375e88823886a4f5b48c99b65f6f15792b436c60e6fa2a8279f54351c",
+          "candidates": [
+            {
+              "candidate_id": "81c90e836bcf582a211c22ac71279cec33583653a8a4c08da42cd278c7746c91",
+              "reference_id": "colon_207-axial-36",
+              "tendency_id": "example-size",
+              "tendency_version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+              "original_sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8",
+              "content_sha256": "73a93cbd5417294b2fcc642cca28e47115d2a904e99061318980043df9011d53",
+              "npz_sha256": "e5280e867349ce573de14f9d57efb4a8fbb55616039c148243b8420adaa87dc7",
+              "run_id": "eb16f30adb52b7fb0305c021f0c2bc87c242ebad96fbdcc09b66ecd49147e82e",
+              "source_diameter_mm": 56.760432402327375,
+              "candidate_diameter_mm": 58.00399193777381,
+              "unchanged": false,
+              "matches_generation_record": true,
+              "numeric_pass": true,
+              "spatial_pass": true,
+              "simulated_selected_pair_id": "8d44caf48fd816050e9da94900f56f7752ef020b3e0e01e642e117aaafdfde60"
+            },
+            {
+              "candidate_id": "a9cb1fb23db2e450f9bef7ef77d4f9749d313270f28dec0d699acf73ae757e7a",
+              "reference_id": "colon_207-axial-36",
+              "tendency_id": "example-size",
+              "tendency_version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+              "original_sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8",
+              "content_sha256": "7b65ad5be7822c041665569120f6956e15e6f7629d980ded2cb19b37d56eff74",
+              "npz_sha256": "9fabef57fefdda221849de868dbd8e08286e422b44110f4adccf8230603bf69b",
+              "run_id": "eb16f30adb52b7fb0305c021f0c2bc87c242ebad96fbdcc09b66ecd49147e82e",
+              "source_diameter_mm": 56.760432402327375,
+              "candidate_diameter_mm": 58.00399193777381,
+              "unchanged": false,
+              "matches_generation_record": true,
+              "numeric_pass": true,
+              "spatial_pass": true,
+              "simulated_selected_pair_id": null
+            }
+          ],
+          "function_evaluations": 60,
+          "runs": [
+            {
+              "run_id": "eb16f30adb52b7fb0305c021f0c2bc87c242ebad96fbdcc09b66ecd49147e82e",
+              "method": "mscea",
+              "seed": 11,
+              "material_id": "colon_207-axial-36",
+              "tendency_id": "example-size",
+              "evaluations": 60,
+              "candidate_count": 2
+            }
+          ],
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 2,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            }
+          ]
+        },
+        {
+          "manifest": "rounds/047817f9220ce52cebd8094f/manifest.json",
+          "manifest_sha256": "87f7150cecc97ccb00fd3b9d57fb9521e503c9c0dcb66a585267996e4fd0f319",
+          "candidates": [
+            {
+              "candidate_id": "59f3ea0dc9742526c4f2271377916b35015b9c04179befe16ad7df904f0224eb",
+              "reference_id": "colon_215-axial-43",
+              "tendency_id": "example-secondary-size",
+              "tendency_version": "a771129644501d79e49272f4fb7875681e5540fed69e89d125aa118fe2a6c373",
+              "original_sha256": "84acf9e3c6684093eb57ea687895af336bc08935ba50e8df8bec8217c2df7297",
+              "content_sha256": "7066adfd83c22cc0faacb279bca8994405b9d9ce8c9e5bd7ee9d9314ea0e1bc5",
+              "npz_sha256": "ab5903f454a23611e73ff607f73a67d1be9ed3c842e331e7b159c06c021df5fa",
+              "run_id": "5bd70ded93c31d26bf2630431223656d5b783f27014af96b923b2e6fbbc5e79a",
+              "source_diameter_mm": 22.4791952459348,
+              "candidate_diameter_mm": 23.733965039244996,
+              "unchanged": false,
+              "matches_generation_record": true,
+              "numeric_pass": true,
+              "spatial_pass": true,
+              "simulated_selected_pair_id": "fb0a26b345bb6dab0f2b45e3dba8267302b7898a1b1ab47683f84df099c41d59"
+            }
+          ],
+          "function_evaluations": 60,
+          "runs": [
+            {
+              "run_id": "5bd70ded93c31d26bf2630431223656d5b783f27014af96b923b2e6fbbc5e79a",
+              "method": "mscea",
+              "seed": 11,
+              "material_id": "colon_215-axial-43",
+              "tendency_id": "example-secondary-size",
+              "evaluations": 60,
+              "candidate_count": 1,
+              "duplicate_candidates_excluded": 0
+            }
+          ],
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "round_candidate_allocation_filled"
+              ]
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 1,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "round_candidate_allocation_filled"
+              ]
+            }
+          ],
+          "replenishment": {
+            "round_number": 2,
+            "parent_round_id": "initial",
+            "parent_round_number": 1,
+            "parent_feedback_sha256": "43df660dbefd33d795e5d35336aea735338f93948900ebc26bc6db82eb470fe3",
+            "parent_manifest_sha256": "6ab589b375e88823886a4f5b48c99b65f6f15792b436c60e6fa2a8279f54351c",
+            "target_count": 4,
+            "selected_count": 1,
+            "missing_count": 3,
+            "remaining_candidate_limit_before_round": 1,
+            "requested_candidate_count": 4,
+            "allocated_candidate_count": 1,
+            "batch_id": "t3-feedback-candidate-limit",
+            "round_id": "supplement",
+            "groups": [
+              {
+                "tendency_id": "example-secondary-size",
+                "tendency_version": "a771129644501d79e49272f4fb7875681e5540fed69e89d125aa118fe2a6c373",
+                "reference_ids": [
+                  "colon_215-axial-43"
+                ],
+                "missing_count": 2,
+                "requested_candidate_count": 1,
+                "candidate_limit_for_scope": 1,
+                "generated_candidate_count": 1,
+                "function_evaluations": 60,
+                "reasons": []
+              },
+              {
+                "tendency_id": "example-no-labeled-source",
+                "tendency_version": "7698a7ca812af8fca298e791a13b846911e3275386700c6705bb924ae17d8161",
+                "reference_ids": [
+                  "colon_207-no-annotation-axial-43"
+                ],
+                "missing_count": 2,
+                "requested_candidate_count": 1,
+                "candidate_limit_for_scope": 0,
+                "generated_candidate_count": 0,
+                "function_evaluations": 0,
+                "reasons": [
+                  "round_candidate_allocation_filled"
+                ]
+              },
+              {
+                "tendency_id": "example-size",
+                "tendency_version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+                "reference_ids": [
+                  "colon_207-axial-36"
+                ],
+                "missing_count": 1,
+                "requested_candidate_count": 1,
+                "candidate_limit_for_scope": 0,
+                "generated_candidate_count": 0,
+                "function_evaluations": 0,
+                "reasons": [
+                  "round_candidate_allocation_filled"
+                ]
+              }
+            ],
+            "ungrouped": null,
+            "generated_candidate_count": 1,
+            "function_evaluations": 60,
+            "unfilled_candidate_allocation": 0,
+            "allocation_reason": "candidate_limit_reached",
+            "result_reason": null,
+            "batch_material_available": true,
+            "search": {
+              "methods": [
+                "mscea",
+                "hybrid"
+              ],
+              "seeds": [
+                11,
+                23,
+                37
+              ],
+              "settings": {
+                "budget": 60,
+                "population_size": 10,
+                "alpha": null,
+                "top_k": 3,
+                "n_controls": 8,
+                "max_displacement_px": 3,
+                "margin_px": 6
+              },
+              "rule_purpose": "engineering_example"
+            }
+          }
+        }
+      ],
+      "statuses": {
+        "initial_before_feedback": {
+          "generated_candidate_count": 2,
+          "changed_candidate_count": 2,
+          "unchanged_candidate_count": 0,
+          "selected_count": 0,
+          "missing_count": 4,
+          "remaining_candidate_limit": 1,
+          "stop_reason": "awaiting_feedback",
+          "final": false,
+          "sqlite_rows": {
+            "rounds": 1,
+            "candidates": 2,
+            "selected_pairs": 0
+          },
+          "status_sha256": "955ae13d8a2e309762b518dce27cca233840edd17e164fdf919b9fd3e6b35084",
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 2,
+              "selected_pair_count": 0,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            }
+          ],
+          "rounds": [
+            {
+              "round_id": "initial",
+              "round_number": 1,
+              "requested_count": 2,
+              "allocated_count": 2,
+              "candidate_count": 2,
+              "selected_count": 0,
+              "feedback_received": false,
+              "manifest_sha256": "6ab589b375e88823886a4f5b48c99b65f6f15792b436c60e6fa2a8279f54351c"
+            }
+          ]
+        },
+        "first_replenishment": {
+          "generated_candidate_count": 3,
+          "changed_candidate_count": 3,
+          "unchanged_candidate_count": 0,
+          "selected_count": 1,
+          "missing_count": 3,
+          "remaining_candidate_limit": 0,
+          "stop_reason": "awaiting_feedback",
+          "final": false,
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 3,
+            "selected_pairs": 1
+          },
+          "status_sha256": "8f673bf154dd6b5407bbc0620472bb40047f28efb0dd28a92c90b7698d935259",
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 2,
+              "selected_pair_count": 1,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 1,
+              "selected_pair_count": 0,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota",
+                "round_candidate_allocation_filled"
+              ]
+            }
+          ],
+          "rounds": [
+            {
+              "round_id": "initial",
+              "round_number": 1,
+              "requested_count": 2,
+              "allocated_count": 2,
+              "candidate_count": 2,
+              "selected_count": 1,
+              "feedback_received": true,
+              "manifest_sha256": "6ab589b375e88823886a4f5b48c99b65f6f15792b436c60e6fa2a8279f54351c"
+            },
+            {
+              "round_id": "supplement",
+              "round_number": 2,
+              "requested_count": 4,
+              "allocated_count": 1,
+              "candidate_count": 1,
+              "selected_count": 0,
+              "feedback_received": false,
+              "manifest_sha256": "87f7150cecc97ccb00fd3b9d57fb9521e503c9c0dcb66a585267996e4fd0f319"
+            }
+          ]
+        },
+        "supplement_after_feedback": {
+          "generated_candidate_count": 3,
+          "changed_candidate_count": 3,
+          "unchanged_candidate_count": 0,
+          "selected_count": 2,
+          "missing_count": 2,
+          "remaining_candidate_limit": 0,
+          "stop_reason": "candidate_limit_reached",
+          "final": true,
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 3,
+            "selected_pairs": 2
+          },
+          "status_sha256": "c830575ae7ad18a02ebdabb86eb58b11d3f491a6b40bc79d2e328ed183efd6a8",
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 2,
+              "selected_pair_count": 1,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 1,
+              "selected_pair_count": 1,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota",
+                "round_candidate_allocation_filled"
+              ]
+            }
+          ],
+          "rounds": [
+            {
+              "round_id": "initial",
+              "round_number": 1,
+              "requested_count": 2,
+              "allocated_count": 2,
+              "candidate_count": 2,
+              "selected_count": 1,
+              "feedback_received": true,
+              "manifest_sha256": "6ab589b375e88823886a4f5b48c99b65f6f15792b436c60e6fa2a8279f54351c"
+            },
+            {
+              "round_id": "supplement",
+              "round_number": 2,
+              "requested_count": 4,
+              "allocated_count": 1,
+              "candidate_count": 1,
+              "selected_count": 1,
+              "feedback_received": true,
+              "manifest_sha256": "87f7150cecc97ccb00fd3b9d57fb9521e503c9c0dcb66a585267996e4fd0f319"
+            }
+          ]
+        }
+      },
+      "replays": {
+        "replenish": {
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 3,
+            "selected_pairs": 1
+          },
+          "status_sha256": "8f673bf154dd6b5407bbc0620472bb40047f28efb0dd28a92c90b7698d935259"
+        },
+        "parent_feedback": {
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 3,
+            "selected_pairs": 1
+          },
+          "status_sha256": "8f673bf154dd6b5407bbc0620472bb40047f28efb0dd28a92c90b7698d935259"
+        },
+        "supplement_feedback": {
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 3,
+            "selected_pairs": 2
+          },
+          "status_sha256": "c830575ae7ad18a02ebdabb86eb58b11d3f491a6b40bc79d2e328ed183efd6a8"
+        },
+        "terminal_replenish": {
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 3,
+            "selected_pairs": 2
+          },
+          "status_sha256": "c830575ae7ad18a02ebdabb86eb58b11d3f491a6b40bc79d2e328ed183efd6a8"
+        },
+        "alternate_terminal_replenish": {
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 3,
+            "selected_pairs": 2
+          },
+          "status_sha256": "c830575ae7ad18a02ebdabb86eb58b11d3f491a6b40bc79d2e328ed183efd6a8"
+        }
+      },
+      "concurrent_replenishment_submissions": 2,
+      "final": {
+        "generated_candidate_count": 3,
+        "changed_candidate_count": 3,
+        "unchanged_candidate_count": 0,
+        "selected_count": 2,
+        "missing_count": 2,
+        "remaining_candidate_limit": 0,
+        "stop_reason": "candidate_limit_reached",
+        "final": true,
+        "sqlite_rows": {
+          "rounds": 2,
+          "candidates": 3,
+          "selected_pairs": 2
+        },
+        "status_sha256": "c830575ae7ad18a02ebdabb86eb58b11d3f491a6b40bc79d2e328ed183efd6a8",
+        "tendencies": [
+          {
+            "tendency_id": "example-size",
+            "candidate_count": 2,
+            "selected_pair_count": 1,
+            "zero_result_reasons": []
+          },
+          {
+            "tendency_id": "example-secondary-size",
+            "candidate_count": 1,
+            "selected_pair_count": 1,
+            "zero_result_reasons": []
+          },
+          {
+            "tendency_id": "example-no-labeled-source",
+            "candidate_count": 0,
+            "selected_pair_count": 0,
+            "zero_result_reasons": [
+              "not_requested_or_no_candidate_quota",
+              "round_candidate_allocation_filled"
+            ]
+          }
+        ],
+        "rounds": [
+          {
+            "round_id": "initial",
+            "round_number": 1,
+            "requested_count": 2,
+            "allocated_count": 2,
+            "candidate_count": 2,
+            "selected_count": 1,
+            "feedback_received": true,
+            "manifest_sha256": "6ab589b375e88823886a4f5b48c99b65f6f15792b436c60e6fa2a8279f54351c"
+          },
+          {
+            "round_id": "supplement",
+            "round_number": 2,
+            "requested_count": 4,
+            "allocated_count": 1,
+            "candidate_count": 1,
+            "selected_count": 1,
+            "feedback_received": true,
+            "manifest_sha256": "87f7150cecc97ccb00fd3b9d57fb9521e503c9c0dcb66a585267996e4fd0f319"
+          }
+        ]
+      }
+    },
+    "requested-material-unavailable": {
+      "request": {
+        "schema_version": "t3-t4-feedback-1",
+        "batch_id": "t3-feedback-requested-material-unavailable",
+        "round_id": "initial",
+        "binding": {
+          "task_id": "t3-feedback-replenishment-open",
+          "config_id": "t3-feedback-replenishment-open",
+          "config_revision": 1,
+          "config_digest": "2e89c6a26ade3ef198a0d21e0dfddcc8b12b0c7de8d3615a8c8c5c8d1cfda570",
+          "evidence_version": "3872cdce2caddaf1ce1e2d2994cd37be32c68aaa14e16f0be3759b08202d8d10",
+          "model_version": "t3-example-rules-1",
+          "rules_version": "4949ffe5d2aacd2bee2dc812096458f9d457a613290d21cc4fcd72f50907d8a7"
+        },
+        "simulated_t4": true,
+        "selected": [
+          {
+            "candidate_id": "168c193eaf867caf7879dee68ef87b83501640690d3548f9e95208fae6ad22c0",
+            "pair_id": "8d44caf48fd816050e9da94900f56f7752ef020b3e0e01e642e117aaafdfde60"
+          }
+        ],
+        "source": {
+          "producer": "T4 simulation",
+          "review_record_ref": "initial-readback.json"
+        },
+        "simulation_note": "工程复验按独立数值与空间读回模拟选择。",
+        "replenishment": {
+          "round_id": "supplement",
+          "round_number": 2,
+          "missing_count": 3,
+          "requested_candidate_count": 4,
+          "groups": [
+            {
+              "tendency_id": "example-no-labeled-source",
+              "tendency_version": "7698a7ca812af8fca298e791a13b846911e3275386700c6705bb924ae17d8161",
+              "reference_ids": [
+                "colon_207-no-annotation-axial-43"
+              ],
+              "missing_count": 2,
+              "requested_candidate_count": 4
+            }
+          ],
+          "parent_manifest_sha256": "833c5cd465d0e580a0acf1b2cc64d763da9c9b8da90b18f165c2801d7c745182"
+        }
+      },
+      "terminal_requests": [],
+      "outputs": [
+        {
+          "manifest": "rounds/4f1cf8d86a66caf554db9ac6/manifest.json",
+          "manifest_sha256": "833c5cd465d0e580a0acf1b2cc64d763da9c9b8da90b18f165c2801d7c745182",
+          "candidates": [
+            {
+              "candidate_id": "168c193eaf867caf7879dee68ef87b83501640690d3548f9e95208fae6ad22c0",
+              "reference_id": "colon_207-axial-36",
+              "tendency_id": "example-size",
+              "tendency_version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+              "original_sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8",
+              "content_sha256": "73a93cbd5417294b2fcc642cca28e47115d2a904e99061318980043df9011d53",
+              "npz_sha256": "e5280e867349ce573de14f9d57efb4a8fbb55616039c148243b8420adaa87dc7",
+              "run_id": "bb93300ae98d049d4dd200968d92c6f9f11d647563d032cb3f8b3e2251379a20",
+              "source_diameter_mm": 56.760432402327375,
+              "candidate_diameter_mm": 58.00399193777381,
+              "unchanged": false,
+              "matches_generation_record": true,
+              "numeric_pass": true,
+              "spatial_pass": true,
+              "simulated_selected_pair_id": "8d44caf48fd816050e9da94900f56f7752ef020b3e0e01e642e117aaafdfde60"
+            },
+            {
+              "candidate_id": "37ec28081d6f965e38c6b45428adbe29d0353f655f901538dc95eb0e5f00c5cd",
+              "reference_id": "colon_207-axial-36",
+              "tendency_id": "example-size",
+              "tendency_version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33",
+              "original_sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8",
+              "content_sha256": "7b65ad5be7822c041665569120f6956e15e6f7629d980ded2cb19b37d56eff74",
+              "npz_sha256": "9fabef57fefdda221849de868dbd8e08286e422b44110f4adccf8230603bf69b",
+              "run_id": "bb93300ae98d049d4dd200968d92c6f9f11d647563d032cb3f8b3e2251379a20",
+              "source_diameter_mm": 56.760432402327375,
+              "candidate_diameter_mm": 58.00399193777381,
+              "unchanged": false,
+              "matches_generation_record": true,
+              "numeric_pass": true,
+              "spatial_pass": true,
+              "simulated_selected_pair_id": null
+            }
+          ],
+          "function_evaluations": 60,
+          "runs": [
+            {
+              "run_id": "bb93300ae98d049d4dd200968d92c6f9f11d647563d032cb3f8b3e2251379a20",
+              "method": "mscea",
+              "seed": 11,
+              "material_id": "colon_207-axial-36",
+              "tendency_id": "example-size",
+              "evaluations": 60,
+              "candidate_count": 2
+            }
+          ],
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 2,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            }
+          ]
+        },
+        {
+          "manifest": "rounds/047817f9220ce52cebd8094f/manifest.json",
+          "manifest_sha256": "298ad938689563f43c85e487de405931af337621683466336e73b08b59eb467d",
+          "candidates": [],
+          "function_evaluations": 0,
+          "runs": [],
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "source_lesion_missing"
+              ]
+            }
+          ],
+          "replenishment": {
+            "round_number": 2,
+            "parent_round_id": "initial",
+            "parent_round_number": 1,
+            "parent_feedback_sha256": "2ee902b0ec96b1bfcb0599a2aa0b75962d63970b26939ad00c4e1da7a080c1a4",
+            "parent_manifest_sha256": "833c5cd465d0e580a0acf1b2cc64d763da9c9b8da90b18f165c2801d7c745182",
+            "target_count": 4,
+            "selected_count": 1,
+            "missing_count": 3,
+            "remaining_candidate_limit_before_round": 8,
+            "requested_candidate_count": 4,
+            "allocated_candidate_count": 4,
+            "batch_id": "t3-feedback-requested-material-unavailable",
+            "round_id": "supplement",
+            "groups": [
+              {
+                "tendency_id": "example-no-labeled-source",
+                "tendency_version": "7698a7ca812af8fca298e791a13b846911e3275386700c6705bb924ae17d8161",
+                "reference_ids": [
+                  "colon_207-no-annotation-axial-43"
+                ],
+                "missing_count": 2,
+                "requested_candidate_count": 4,
+                "candidate_limit_for_scope": 4,
+                "generated_candidate_count": 0,
+                "function_evaluations": 0,
+                "reasons": [
+                  "source_lesion_missing"
+                ]
+              }
+            ],
+            "ungrouped": null,
+            "generated_candidate_count": 0,
+            "function_evaluations": 0,
+            "unfilled_candidate_allocation": 4,
+            "allocation_reason": null,
+            "result_reason": "requested_material_unavailable",
+            "batch_material_available": true,
+            "search": {
+              "methods": [
+                "mscea",
+                "hybrid"
+              ],
+              "seeds": [
+                11,
+                23,
+                37
+              ],
+              "settings": {
+                "budget": 60,
+                "population_size": 10,
+                "alpha": null,
+                "top_k": 3,
+                "n_controls": 8,
+                "max_displacement_px": 3,
+                "margin_px": 6
+              },
+              "rule_purpose": "engineering_example"
+            }
+          }
+        }
+      ],
+      "statuses": {
+        "initial_before_feedback": {
+          "generated_candidate_count": 2,
+          "changed_candidate_count": 2,
+          "unchanged_candidate_count": 0,
+          "selected_count": 0,
+          "missing_count": 4,
+          "remaining_candidate_limit": 8,
+          "stop_reason": "awaiting_feedback",
+          "final": false,
+          "sqlite_rows": {
+            "rounds": 1,
+            "candidates": 2,
+            "selected_pairs": 0
+          },
+          "status_sha256": "ac240f619eca043b83ab28543dcaa899dadf85da53653acddd94eb3a30e4cc0e",
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 2,
+              "selected_pair_count": 0,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            }
+          ],
+          "rounds": [
+            {
+              "round_id": "initial",
+              "round_number": 1,
+              "requested_count": 2,
+              "allocated_count": 2,
+              "candidate_count": 2,
+              "selected_count": 0,
+              "feedback_received": false,
+              "manifest_sha256": "833c5cd465d0e580a0acf1b2cc64d763da9c9b8da90b18f165c2801d7c745182"
+            }
+          ]
+        },
+        "first_replenishment": {
+          "generated_candidate_count": 2,
+          "changed_candidate_count": 2,
+          "unchanged_candidate_count": 0,
+          "selected_count": 1,
+          "missing_count": 3,
+          "remaining_candidate_limit": 8,
+          "stop_reason": null,
+          "final": false,
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 2,
+            "selected_pairs": 1
+          },
+          "status_sha256": "f491876f12c9989439512e3a93888d9b59eda4f3db79185fd86cef5dcc9ab80f",
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 2,
+              "selected_pair_count": 1,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota",
+                "source_lesion_missing"
+              ]
+            }
+          ],
+          "rounds": [
+            {
+              "round_id": "initial",
+              "round_number": 1,
+              "requested_count": 2,
+              "allocated_count": 2,
+              "candidate_count": 2,
+              "selected_count": 1,
+              "feedback_received": true,
+              "manifest_sha256": "833c5cd465d0e580a0acf1b2cc64d763da9c9b8da90b18f165c2801d7c745182"
+            },
+            {
+              "round_id": "supplement",
+              "round_number": 2,
+              "requested_count": 4,
+              "allocated_count": 4,
+              "candidate_count": 0,
+              "selected_count": 0,
+              "feedback_received": false,
+              "manifest_sha256": "298ad938689563f43c85e487de405931af337621683466336e73b08b59eb467d"
+            }
+          ]
+        }
+      },
+      "replays": {
+        "replenish": {
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 2,
+            "selected_pairs": 1
+          },
+          "status_sha256": "f491876f12c9989439512e3a93888d9b59eda4f3db79185fd86cef5dcc9ab80f"
+        },
+        "parent_feedback": {
+          "sqlite_rows": {
+            "rounds": 2,
+            "candidates": 2,
+            "selected_pairs": 1
+          },
+          "status_sha256": "f491876f12c9989439512e3a93888d9b59eda4f3db79185fd86cef5dcc9ab80f"
+        }
+      },
+      "concurrent_replenishment_submissions": 0,
+      "final": {
+        "generated_candidate_count": 2,
+        "changed_candidate_count": 2,
+        "unchanged_candidate_count": 0,
+        "selected_count": 1,
+        "missing_count": 3,
+        "remaining_candidate_limit": 8,
+        "stop_reason": null,
+        "final": false,
+        "sqlite_rows": {
+          "rounds": 2,
+          "candidates": 2,
+          "selected_pairs": 1
+        },
+        "status_sha256": "f491876f12c9989439512e3a93888d9b59eda4f3db79185fd86cef5dcc9ab80f",
+        "tendencies": [
+          {
+            "tendency_id": "example-size",
+            "candidate_count": 2,
+            "selected_pair_count": 1,
+            "zero_result_reasons": []
+          },
+          {
+            "tendency_id": "example-secondary-size",
+            "candidate_count": 0,
+            "selected_pair_count": 0,
+            "zero_result_reasons": [
+              "not_requested_or_no_candidate_quota"
+            ]
+          },
+          {
+            "tendency_id": "example-no-labeled-source",
+            "candidate_count": 0,
+            "selected_pair_count": 0,
+            "zero_result_reasons": [
+              "not_requested_or_no_candidate_quota",
+              "source_lesion_missing"
+            ]
+          }
+        ],
+        "rounds": [
+          {
+            "round_id": "initial",
+            "round_number": 1,
+            "requested_count": 2,
+            "allocated_count": 2,
+            "candidate_count": 2,
+            "selected_count": 1,
+            "feedback_received": true,
+            "manifest_sha256": "833c5cd465d0e580a0acf1b2cc64d763da9c9b8da90b18f165c2801d7c745182"
+          },
+          {
+            "round_id": "supplement",
+            "round_number": 2,
+            "requested_count": 4,
+            "allocated_count": 4,
+            "candidate_count": 0,
+            "selected_count": 0,
+            "feedback_received": false,
+            "manifest_sha256": "298ad938689563f43c85e487de405931af337621683466336e73b08b59eb467d"
+          }
+        ]
+      }
+    },
+    "batch-material-unavailable": {
+      "terminal_requests": [
+        {
+          "schema_version": "t3-t4-feedback-1",
+          "batch_id": "t3-feedback-batch-material-unavailable",
+          "round_id": "initial",
+          "binding": {
+            "task_id": "t3-feedback-replenishment-open",
+            "config_id": "t3-feedback-replenishment-open",
+            "config_revision": 1,
+            "config_digest": "2e89c6a26ade3ef198a0d21e0dfddcc8b12b0c7de8d3615a8c8c5c8d1cfda570",
+            "evidence_version": "3872cdce2caddaf1ce1e2d2994cd37be32c68aaa14e16f0be3759b08202d8d10",
+            "model_version": "t3-example-rules-1",
+            "rules_version": "4949ffe5d2aacd2bee2dc812096458f9d457a613290d21cc4fcd72f50907d8a7"
+          },
+          "simulated_t4": true,
+          "selected": [],
+          "source": {
+            "producer": "T4 simulation",
+            "review_record_ref": "initial-readback.json"
+          },
+          "simulation_note": "工程复验按独立数值与空间读回模拟选择。",
+          "replenishment": {
+            "round_id": "stop",
+            "round_number": 2,
+            "missing_count": 4,
+            "requested_candidate_count": 3,
+            "groups": [],
+            "parent_manifest_sha256": "a0db6fd575ff4f6c1d60ae1fa97906354c5bbbf087e2cec8ece63c132c069d9e"
+          }
+        },
+        {
+          "schema_version": "t3-t4-feedback-1",
+          "batch_id": "t3-feedback-batch-material-unavailable",
+          "round_id": "initial",
+          "binding": {
+            "task_id": "t3-feedback-replenishment-open",
+            "config_id": "t3-feedback-replenishment-open",
+            "config_revision": 1,
+            "config_digest": "2e89c6a26ade3ef198a0d21e0dfddcc8b12b0c7de8d3615a8c8c5c8d1cfda570",
+            "evidence_version": "3872cdce2caddaf1ce1e2d2994cd37be32c68aaa14e16f0be3759b08202d8d10",
+            "model_version": "t3-example-rules-1",
+            "rules_version": "4949ffe5d2aacd2bee2dc812096458f9d457a613290d21cc4fcd72f50907d8a7"
+          },
+          "simulated_t4": true,
+          "selected": [],
+          "source": {
+            "producer": "T4 simulation",
+            "review_record_ref": "initial-readback.json"
+          },
+          "simulation_note": "工程复验按独立数值与空间读回模拟选择。",
+          "replenishment": {
+            "round_id": "alternate-stop",
+            "round_number": 2,
+            "missing_count": 4,
+            "requested_candidate_count": 3,
+            "groups": [],
+            "parent_manifest_sha256": "a0db6fd575ff4f6c1d60ae1fa97906354c5bbbf087e2cec8ece63c132c069d9e"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "manifest": "rounds/4f1cf8d86a66caf554db9ac6/manifest.json",
+          "manifest_sha256": "a0db6fd575ff4f6c1d60ae1fa97906354c5bbbf087e2cec8ece63c132c069d9e",
+          "candidates": [],
+          "function_evaluations": 0,
+          "runs": [],
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "source_lesion_missing"
+              ]
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            }
+          ]
+        }
+      ],
+      "statuses": {
+        "initial_before_feedback": {
+          "generated_candidate_count": 0,
+          "changed_candidate_count": 0,
+          "unchanged_candidate_count": 0,
+          "selected_count": 0,
+          "missing_count": 4,
+          "remaining_candidate_limit": 10,
+          "stop_reason": "material_unavailable",
+          "final": true,
+          "sqlite_rows": {
+            "rounds": 1,
+            "candidates": 0,
+            "selected_pairs": 0
+          },
+          "status_sha256": "4dd490c6d27cc7dc8e2dbf70b7f97fbc960e0af590bf5d67b8d7f66518382dee",
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "source_lesion_missing"
+              ]
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            }
+          ],
+          "rounds": [
+            {
+              "round_id": "initial",
+              "round_number": 1,
+              "requested_count": 2,
+              "allocated_count": 2,
+              "candidate_count": 0,
+              "selected_count": 0,
+              "feedback_received": false,
+              "manifest_sha256": "a0db6fd575ff4f6c1d60ae1fa97906354c5bbbf087e2cec8ece63c132c069d9e"
+            }
+          ]
+        }
+      },
+      "replays": {
+        "terminal_replenish": {
+          "sqlite_rows": {
+            "rounds": 1,
+            "candidates": 0,
+            "selected_pairs": 0
+          },
+          "status_sha256": "a78a0e75afd8d65bdc4edc53d293c646eef0f0085a8e563e22c707956b1a198c"
+        },
+        "alternate_terminal_replenish": {
+          "sqlite_rows": {
+            "rounds": 1,
+            "candidates": 0,
+            "selected_pairs": 0
+          },
+          "status_sha256": "a78a0e75afd8d65bdc4edc53d293c646eef0f0085a8e563e22c707956b1a198c"
+        }
+      },
+      "final": {
+        "generated_candidate_count": 0,
+        "changed_candidate_count": 0,
+        "unchanged_candidate_count": 0,
+        "selected_count": 0,
+        "missing_count": 4,
+        "remaining_candidate_limit": 10,
+        "stop_reason": "material_unavailable",
+        "final": true,
+        "sqlite_rows": {
+          "rounds": 1,
+          "candidates": 0,
+          "selected_pairs": 0
+        },
+        "status_sha256": "a78a0e75afd8d65bdc4edc53d293c646eef0f0085a8e563e22c707956b1a198c",
+        "tendencies": [
+          {
+            "tendency_id": "example-size",
+            "candidate_count": 0,
+            "selected_pair_count": 0,
+            "zero_result_reasons": [
+              "source_lesion_missing"
+            ]
+          },
+          {
+            "tendency_id": "example-secondary-size",
+            "candidate_count": 0,
+            "selected_pair_count": 0,
+            "zero_result_reasons": [
+              "not_requested_or_no_candidate_quota"
+            ]
+          },
+          {
+            "tendency_id": "example-no-labeled-source",
+            "candidate_count": 0,
+            "selected_pair_count": 0,
+            "zero_result_reasons": [
+              "not_requested_or_no_candidate_quota"
+            ]
+          }
+        ],
+        "rounds": [
+          {
+            "round_id": "initial",
+            "round_number": 1,
+            "requested_count": 2,
+            "allocated_count": 2,
+            "candidate_count": 0,
+            "selected_count": 0,
+            "feedback_received": true,
+            "manifest_sha256": "a0db6fd575ff4f6c1d60ae1fa97906354c5bbbf087e2cec8ece63c132c069d9e"
+          }
+        ]
+      }
+    }
+  }
+}

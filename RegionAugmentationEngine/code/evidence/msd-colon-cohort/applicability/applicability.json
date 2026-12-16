@@ -1,0 +1,147 @@
+{
+  "schema_version": "t3-msd-applicability-1",
+  "engineering_only": true,
+  "source_slices": [
+    {
+      "material_id": "colon_207-axial-36",
+      "case_id": "colon_207",
+      "axial_index_zero_based": 36,
+      "annotation_scope": "single_axial_slice",
+      "annotated_pixels": 2967,
+      "manifest": {
+        "path": "../cases/colon_207/input/materials.json",
+        "sha256": "e4bd50688ca39281879d5213b8ab7e7784bf15083935ffa9a6f9f30544d5b15d"
+      },
+      "slice": {
+        "path": "../cases/colon_207/input/slice.npz",
+        "sha256": "059369b2405e0a7af860d487970409d5df6ba2598de03092f951cae9f56960e8"
+      },
+      "provenance": {
+        "path": "../cases/colon_207/input/source.json",
+        "sha256": "687cb4a787d8ca252fe9724c70e71ab3723bf26e7d55ccf520f8ae6554e5e12a"
+      }
+    },
+    {
+      "material_id": "colon_207-no-annotation-axial-43",
+      "case_id": "colon_207",
+      "axial_index_zero_based": 43,
+      "annotation_scope": "single_axial_slice",
+      "annotated_pixels": 0,
+      "manifest": {
+        "path": "../control/input/materials.json",
+        "sha256": "152e3186b7c38753c42d39e82d809e126d89a20565294d8ff5d99bd83df5d422"
+      },
+      "slice": {
+        "path": "../control/input/slice.npz",
+        "sha256": "b21cfb013b9dfabdf103a80c7982a9fcd9958674c2bbfe293530a29bc7a96c3b"
+      },
+      "provenance": {
+        "path": "../control/input/source.json",
+        "sha256": "9cfb3edf245a4588c612d880b71ad383694aa85d13bd4d5a5acfceef75d456e0"
+      }
+    }
+  ],
+  "diameter_control": {
+    "manifest": "diameter-control/rounds/4f1cf8d86a66caf554db9ac6/manifest.json",
+    "status": "diameter-control/status.json",
+    "readback": "diameter-control/readback.json",
+    "rules": "diameter-control/rules.json",
+    "tendency_id": "example-size",
+    "source_diameter_mm": 56.760432402327375,
+    "target_interval_mm": [
+      57.260432402327375,
+      58.760432402327375
+    ],
+    "target_interval_source": {
+      "path": "../cases/colon_207/input/rules.json",
+      "sha256": "32dc97251a748e76d2bcbc8cfb7544383e95fa099d41222a7b7b95e0411e0f4a"
+    },
+    "search": {
+      "material_id": "colon_207-axial-36",
+      "method": "mscea",
+      "seed": 11,
+      "evaluations": 60,
+      "reason": null
+    },
+    "candidate_count": 1,
+    "changed_candidate_count": 1,
+    "assessments": [
+      {
+        "candidate_id": "11b29b1e75cddadb75ee450e780c614edb181d1ac2d0b35e57ee267427c93cb4",
+        "tendency_id": "example-size",
+        "source_diameter_mm": 56.760432402327375,
+        "candidate_diameter_mm": 58.00399193777381,
+        "delta_mm": 1.2435595354464368,
+        "matches_generation_record": true,
+        "passes_numeric_rules": true,
+        "spatial_checks_pass": true,
+        "region_masks_match_independent_reconstruction": true,
+        "other_lesion_label_mismatch_pixels": 0,
+        "other_lesions_are_protected": true,
+        "changed_image_pixels": 4406,
+        "changed_target_mask_pixels": 106,
+        "outside_allowed_image_pixels": 0,
+        "outside_allowed_mask_pixels": 0,
+        "protected_image_pixels": 0,
+        "target_overlap_protected_pixels": 0,
+        "unresolved_visual_rule_ids": [],
+        "batch_rule_ids_for_t4": [],
+        "unchanged_image": false,
+        "eligible_for_simulated_selection": true
+      }
+    ],
+    "no_annotation_material_id": "colon_207-no-annotation-axial-43",
+    "no_annotation_reason": "source_lesion_missing"
+  },
+  "location_unverified": {
+    "manifest": "location-unverified/rounds/4f1cf8d86a66caf554db9ac6/manifest.json",
+    "status": "location-unverified/status.json",
+    "readback": "location-unverified/readback.json",
+    "rules": "location-unverified/rules.json",
+    "tendency_id": "example-ascending-colon",
+    "candidate_count": 0,
+    "reasons": [
+      "source_finding_unverified",
+      "source_lesion_missing"
+    ],
+    "tendency": {
+      "adopted_text": "仅在原标注或来源记录证实同一肿瘤位于升结肠时，将其最大轴位长径调整到 57.260432402327375–58.760432402327375 毫米。",
+      "id": "example-ascending-colon",
+      "original_text": "仅在原标注或来源记录证实同一肿瘤位于升结肠时，将其最大轴位长径调整到 57.260432402327375–58.760432402327375 毫米。",
+      "rules": [
+        {
+          "engineeringOnly": true,
+          "id": "example-ascending-colon-diameter",
+          "interval": {
+            "closed": true,
+            "lower": 57.260432402327375,
+            "unit": "mm",
+            "upper": 58.760432402327375
+          },
+          "kind": "measurement_range",
+          "metric": "max_axial_diameter",
+          "schemaVersion": "t3-example-rules-1",
+          "tendencyId": "example-ascending-colon",
+          "tendencyVersion": "85ce576c366b59d45fd75593e2d6e8425a82b25aedb8b4a8856995faab2d68e2"
+        }
+      ],
+      "source": {
+        "id": "example-ascending-colon",
+        "originalText": "仅在原标注或来源记录证实同一肿瘤位于升结肠时，将其最大轴位长径调整到 57.260432402327375–58.760432402327375 毫米。",
+        "provenance": {
+          "example_id": "example-ascending-colon",
+          "kind": "engineering_example",
+          "reference": "RegionAugmentationEngine/code/examples/run_msd_applicability.py::applicability_rules"
+        }
+      },
+      "t4_review_rule_ids": [],
+      "version": "85ce576c366b59d45fd75593e2d6e8425a82b25aedb8b4a8856995faab2d68e2"
+    },
+    "zero_result_reasons": [
+      "source_finding_unverified",
+      "source_lesion_missing"
+    ],
+    "stop_reason": "material_unavailable"
+  },
+  "clinical_review": "pending_independent_review"
+}

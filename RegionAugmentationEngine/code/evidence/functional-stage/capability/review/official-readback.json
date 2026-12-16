@@ -1,0 +1,23 @@
+{
+  "report_sha256": "6f94f6c9113d1e124f686c45c9dd9324f04f14384baafb0208c3bc98fca9788e",
+  "binding": {
+    "task_id": "fed0b815-a065-4d31-9f7b-dffc2b3d034e",
+    "config_id": "54d3806b-da5b-4817-b7b1-85bf94990661",
+    "config_revision": 6,
+    "config_digest": "d54e3af305c7ce4d98a71e2175db8e7c1d2a9583b68c09009009f9429b11fdd2",
+    "run_id": "f8a07098-1f01-4bd1-9c4e-86476b210db4",
+    "evidence_version": "58a5d4b171d74ace389004d2c003ffa680a710a7e05f173110712ca83165f8af",
+    "model_version": "d918a9001dbc377aebf20b2dbc33c90cf3a22c192f756ada08560bffbf639ad6",
+    "rules_version": "0de402f0f817dd0b321c3a7729fabc8d70281ca186c7c5dae83338325f19794a",
+    "bundle_digest": "a92f45472b7b13741a5fd752ede9f271eb3ff6f4d16a7d3d6d5f9aafd7ac2e2b"
+  },
+  "t2_purpose": "review",
+  "engineering_only": true,
+  "outcomes": {
+    "candidate_pending_independent_review": 1,
+    "unavailable": 3,
+    "no_feasible_candidate_within_budget": 1,
+    "numeric_candidate_found": 1
+  },
+  "official_t2_reader_verified": true
+}

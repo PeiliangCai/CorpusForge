@@ -1,0 +1,239 @@
+{
+  "id": "t2.imaging_sign_criteria",
+  "schema_version": 1,
+  "catalog_version": "1.5.0",
+  "title": "T2 影像征象判据目录",
+  "purpose": "登记供任务录入和判据设计参考的共用规则及模态分支。任务采用的征象、阈值和适用条件以该任务确认的版本为准。",
+  "common": {
+    "scope": "锁定同一病灶和同一指定二维切面，原片与候选各用与本侧影像对应的病灶掩膜。依赖物理坐标或毫米的量测另需本侧有限正值的行、列物理像素间距。像素中心 (r,c) 对应 (r·s_row,c·s_col) mm，重采样后按该侧实际栅格量测。",
+    "record_fields": [
+      "tendency_ref", "original_text", "applicability", "rule_id_and_version", "variant_id_and_version",
+      "lesion_id", "plane_ref", "modality", "protocol", "source_image_and_mask_refs", "candidate_image_and_mask_refs",
+      "source_spacing_mm", "candidate_spacing_mm", "observations_and_evidence"
+    ],
+    "joint_example": {
+      "original_text": "病灶呈椭圆形，边界清楚。",
+      "relation": "and",
+      "rule_ids": ["shape.approximate_ellipse_2d", "margin.clear_2d"],
+      "review": "保留完整原句及来源、适用条件、并列或选择关系、否定和不确定语气。逐一记录各征象的原片、候选观察和依据，并核对完整原句。本例两项须在同一候选的同一病灶上同时满足。"
+    },
+    "needs_review": "同灶或切面对不上、缺掩膜、分辨率不足、轮廓不可判或与邻近结构混淆时，记录原因并将受影响项标为待复核。缺真实间距时相应物理量测待复核，同灶定性征象仍可按现行流程独立判读。",
+    "calibration": "把近似椭圆、边界清楚等定性词转换为数值的拟议阈值，按病灶类型、切面、分辨率、标注口径和可比成像协议分层，用独立阅片对照标定并验证。MRI 需注明实际序列及适用期相。确认后登记病例或数据版本、判读依据、阈值、比较方向及适用范围。",
+    "source_ids": ["dicom.pixel_spacing", "project.t2_qualitative"]
+  },
+  "status_labels": {
+    "qualitative_rule": "T2 已有定性核验规则，依赖独立观察。",
+    "design_only": "项目定量设计，待实现和验证。",
+    "implemented": "当前已有工程实现，适用范围见证据记录。",
+    "engineering_verified": "记录了所述范围内的工程验证。",
+    "out_of_scope": "此素材超出当前运行入口的支持范围。",
+    "no_evidence": "仓库未见该模态的工程能力证据。",
+    "pending_calibration": "无已确认数值，待项目标定。",
+    "task_defined": "由采用该规则的任务明确数值和来源。"
+  },
+  "pipeline_scope": {
+    "CT": {
+      "t3_generation": "engineering_verified",
+      "t4_review": "engineering_verified",
+      "scope": "公开 MSD Task10 Colon 带标注的单张轴位 CT 已产生候选并由 T4 独立读回和复测。实片证据覆盖长径等现有工程检查，完整征象仍需独立判读。",
+      "source_ids": ["project.ct_engineering", "project.t4_review", "project.t4_review_protocol"]
+    },
+    "MRI": {
+      "t3_generation": "out_of_scope",
+      "t4_review": "no_evidence",
+      "scope": "T2 可记录 MRI 模态和定性征象。当前 T3 素材入口限单轴位 CT，目录中的 MRI 设计待验证。",
+      "source_ids": ["project.t2_qualitative", "project.t3_material_scope", "project.t4_review_protocol"]
+    }
+  },
+  "rules": [
+    {
+      "id": "shape.approximate_ellipse_2d",
+      "version": 2,
+      "label": "近似椭圆",
+      "modalities": ["CT", "MRI"],
+      "candidate_goal": { "confirmed_by": "user", "description": "生成后同一病灶仍呈近似椭圆，近圆形也符合形状要求。" },
+      "applies_when": "仅在任务采用对应形态倾向时生效，量测要求两侧按一致口径勾画完整病灶。",
+      "measurement": {
+        "id": "ellipse_iou",
+        "unit": "1",
+        "fit": "逐侧将标注中的病灶像素视为以像素中心为中心、边长为行列间距的矩形，取并集 M。在物理平面求 M 的面积质心 μ 及按面积均匀加权的协方差 Σ。椭圆 E 的中心为 μ，方向取 Σ 的特征向量，两条半轴为 2√λ₁、2√λ₂（λ 为 Σ 的特征值）。",
+        "formula": "ellipse_iou = Area(M ∩ E) / Area(M ∪ E)",
+        "record": "分别留存原片、候选的掩膜、椭圆参数和 IoU。轮廓截断或无法可信勾画时待复核。椭圆用于量测整体形状，编辑边界由许可区独立定义。定量形状判定仅采用轮廓与拟合椭圆的 IoU，拟合椭圆的长短轴比可以等于或接近 1。边界清楚等其他征象独立判定。"
+      },
+      "threshold": {
+        "status": "pending_calibration",
+        "values": { "candidate_ellipse_iou_min": null },
+        "source": "项目设计建议，暂无可引用的本任务阈值。"
+      },
+      "engineering": { "t2": "qualitative_rule", "quantitative_by_modality": { "CT": "design_only", "MRI": "design_only" } },
+      "source_ids": ["project.t2_qualitative", "dicom.pixel_spacing"]
+    },
+    {
+      "id": "margin.clear_2d",
+      "version": 2,
+      "label": "边界清楚",
+      "modalities": ["CT", "MRI"],
+      "candidate_goal": {
+        "confirmed_by": "user",
+        "description": "原句仅要求“边界清楚”时，按瘤缘整体判读。其余瘤缘清楚且仅一小段因贴近血管等干扰无法可靠判读时，保留候选，将该弧段标为待复核，记录其位置和原因并交 T4 独立复核。能可靠判读的弧段按所见记为清楚或欠清。原句明确要求全周或指定部位清楚时，按原句范围核验，范围内无法可靠判读的弧段仍记待复核。候选的医学通过结论由 T4 独立判定。"
+      },
+      "applies_when": "任务采用边界清楚倾向，且同灶与周围组织界面可对照判读。",
+      "measurement": {
+        "sampling": "逐侧沿目标掩膜外轮廓按弧长分段，在弧段中点沿外法向双线性采样强度 I(d)，d 为离轮廓的有符号距离（内负外正，mm）。按可比协议固定并记录轮廓提取和平滑方法、弧长步长、法向步长及取样距离参数 a、b（0 < b < a，mm）。",
+        "levels": "I_in = median(I(d), −a ≤ d ≤ −b)；I_out = median(I(d), b ≤ d ≤ a)。内外侧样点须分别位于目标内及其对应邻接组织。",
+        "width": "P(d) = (I(d) − I_out) / (I_in − I_out)。在 −b 到 b 内沿外法向分别找 P(d) 自上而下穿越 0.9 和 0.1 的唯一位置 d90、d10，逐样点之间线性插值。两位置须夹住轮廓 d=0，过渡宽度 width_mm = d10 − d90。10% 和 90% 用于定义宽度。",
+        "coverage": "记录每段的内外对比和过渡宽度，以及全周总弧长、可判弧长、待复核弧长（mm）及其占比。越界、缺样、非有限强度、内外差为零、无唯一可用过渡、伪影遮盖或混入邻近结构的弧段记待复核。保留其位置和原因供独立判读。",
+        "decision_design": "可判弧长占全周比例不足时待复核。可判弧段同时满足分支规定的最小对比和最大宽度才算清晰，按清晰弧长占可判弧长的比例汇总，两项占比阈值均待标定。"
+      },
+      "variants": [
+        {
+          "id": "margin.clear_2d.ct_hu",
+          "version": 1,
+          "modality": "CT",
+          "applies_when": "常规 CT 断层影像，原片与候选的 HU 单位或转换来源可核实。记录平扫或增强期相、重建核、层厚等，比较采用匹配或已确认可比的重建条件。",
+          "measurement": {
+            "id": "margin_delta_hu",
+            "unit": "HU",
+            "formula": "margin_delta_hu = |I_in − I_out|",
+            "input": "I 使用底层影像的 HU。由存储值转换时核对标定元数据，例如 HU = RescaleSlope × SV + RescaleIntercept。已转换的影像和候选须有可追溯的 HU 来源。窗宽窗位用于阅片，量测读取底层数据。"
+          },
+          "threshold": {
+            "status": "pending_calibration",
+            "values": { "min_delta_hu": null, "max_width_mm": null, "min_evaluable_arc_fraction": null, "min_clear_fraction_of_evaluable_arc": null },
+            "source": "项目设计建议，按适用 CT 期相和重建协议标定。"
+          },
+          "source_ids": ["dicom.ct_hu", "study.xu_ct_margin"]
+        },
+        {
+          "id": "margin.clear_2d.mri_weighted",
+          "version": 1,
+          "modality": "MRI",
+          "applies_when": "同一常规加权幅值序列，例如 T1w 或 T2w。记录具体序列、采集及重建协议、脂肪抑制及适用的增强期相。ADC 等定量图单独登记其量纲与判据。",
+          "measurement": {
+            "id": "margin_relative_signal_difference",
+            "unit": "1",
+            "formula": "R = median(I_ref_source)；margin_relative_signal_difference = |I_in − I_out| / R",
+            "input": "按协议预先指定并记录病灶及编辑区外的稳定参考组织 ROI。核对候选对应组织和信号标度、预处理一致后，两侧共用原片参考中位数 R。参考缺失、非有限、受伪影或病变污染、信号不可比或 R ≤ 0 时待复核。相对信号和阈值限于同一序列及标定协议。"
+          },
+          "threshold": {
+            "status": "pending_calibration",
+            "values": { "min_relative_signal_difference": null, "max_width_mm": null, "min_evaluable_arc_fraction": null, "min_clear_fraction_of_evaluable_arc": null },
+            "source": "项目设计建议，按所用 MRI 序列、协议和参考组织标定。"
+          },
+          "source_ids": ["study.shinohara_mri_intensity", "study.ahmad_mri_edge"]
+        }
+      ],
+      "engineering": { "t2": "qualitative_rule", "quantitative_by_modality": { "CT": "design_only", "MRI": "design_only" } },
+      "source_ids": ["project.t2_qualitative", "study.xu_ct_margin", "study.ahmad_mri_edge"]
+    },
+    {
+      "id": "size.max_axial_diameter",
+      "version": 2,
+      "label": "同灶单张轴位切片最大长径",
+      "modalities": ["CT", "MRI"],
+      "candidate_goal": {
+        "confirmed_by": "user",
+        "description": "任务采用的完整倾向明确给出长径单值时，增广后同一病灶的实测长径须等于给定值。例如采用“长径是12mm”时，候选实测长径 d = 12 mm，可用候选闭区间 [12,12] mm 表达。"
+      },
+      "applies_when": "按任务采用的完整倾向核验已绑定到本任务要求的长径数值，包括已纳入要求的病例叙述中的数值。原片、候选各使用同一病灶对应的完整轴位单层掩膜，按任务已确认的切面和量测口径核验。",
+      "measurement": {
+        "id": "max_axial_diameter",
+        "unit": "mm",
+        "formula": "逐侧在同一掩膜的外轮廓像素中心之间取最大物理欧氏距离。"
+      },
+      "threshold": {
+        "status": "task_defined",
+        "values": { "candidate_lower_mm": null, "candidate_upper_mm": null },
+        "source": "数值取自任务采用的倾向，留存倾向引用、完整原句、数值、单位及限定词。原句给出范围时，保留范围及端点条件。表述为“约12 mm”时，保留目标值与近似限定，按原句或任务确认的可执行容差核验。两者均未给出可执行容差时，将该要求标为待确认。实测及数值比较沿用任务已确认的量测口径。"
+      },
+      "engineering": { "t2": "implemented", "quantitative_by_modality": { "CT": "engineering_verified", "MRI": "no_evidence" } },
+      "source_ids": ["project.diameter_geometry", "project.ct_engineering", "project.t4_review", "dicom.pixel_spacing"]
+    },
+    {
+      "id": "internal.heterogeneity_2d",
+      "version": 1,
+      "label": "内部密度不均匀／内部信号不均匀",
+      "modalities": ["CT", "MRI"],
+      "candidate_goal": {
+        "confirmed_by": "user",
+        "description": "原句仅要求“内部密度不均匀”（CT）或“内部信号不均匀”（MRI）时，若原有亮暗区域随同一病灶形变、亮暗差异比原片稍明显，候选可保留并交 T4 独立复核。原句明示轻度、明显等程度或中心较低、周边较高等空间关系时，须保留相应限定。与长径等要求并列时，须在同一候选的同一病灶上同时满足。"
+      },
+      "applies_when": "任务采用该征象时，对照原片与候选的同一病灶和同一指定二维切面，各用本侧对应掩膜。无法可靠辨认对应亮暗区域或原句限定时，记录原因并将受影响项标为待复核。",
+      "measurement": {
+        "id": "intensity_iqr",
+        "formula": "IQR = P75 − P25，P75 与 P25 分别为掩膜内底层强度的第 75 和第 25 百分位数。",
+        "record": "建议用同一百分位算法分别记录原片和候选的四分位距，辅助描述强度跨度。区域位置、限定程度和候选通过结论由 T4 对照原片独立复核。强度来源或可比性无法确认时，量测标为待复核。"
+      },
+      "threshold": {
+        "values": {},
+        "source": "定性判读依据为任务原句及用户确认的保留口径。IQR 仅用于辅助记录。"
+      },
+      "variants": [
+        {
+          "id": "internal.heterogeneity_2d.ct_hu",
+          "version": 1,
+          "modality": "CT",
+          "applies_when": "两侧的 HU 或其转换来源可核实，采集和重建条件可比。",
+          "measurement": { "unit": "HU" },
+          "source_ids": ["dicom.ct_hu"]
+        },
+        {
+          "id": "internal.heterogeneity_2d.mri_weighted",
+          "version": 1,
+          "modality": "MRI",
+          "applies_when": "两侧为同一常规加权序列，既有归一化口径一致且信号标度可比。",
+          "source_ids": ["study.shinohara_mri_intensity"]
+        }
+      ],
+      "engineering": {
+        "t2": "design_only",
+        "quantitative_by_modality": { "CT": "design_only", "MRI": "design_only" },
+        "scope": "本条为已登记设计，征象核验目前依赖独立观察。CT 和 MRI 的 IQR 量测均待接入。"
+      },
+      "source_ids": ["ibsi.intensity_iqr", "project.t4_review_protocol"]
+    },
+    {
+      "id": "relation.pleural_proximity_2d",
+      "version": 1,
+      "label": "结节邻近胸膜（原片有可见间隙）",
+      "modalities": ["CT", "MRI"],
+      "candidate_goal": {
+        "confirmed_by": "user",
+        "description": "候选仍邻近对应胸膜且保有可见间隙时，本项符合，间隙允许小幅变宽或变窄。明确变成接触或明确失去邻近关系时，本项不合格。任一侧的结节与胸膜界面、对应部位或邻近关系无法可靠判清时，本项待复核，记录原因和可定位的部位并交 T4 独立复核。原句中的其余条件仍须在同一候选的同一病灶上逐项独立核验，按原句关系汇总。"
+      },
+      "applies_when": "任务原句对胸膜关系仅写“结节邻近胸膜”，且原片的指定二维切面能明确看见目标结节与对应胸膜之间的间隙。原片与候选对照同一结节、同一指定切面和对应胸膜。原句明确给出“距胸膜 x mm”或“局部接触”时，按原句另行核验。",
+      "measurement": {
+        "id": "min_nodule_pleura_distance",
+        "unit": "mm",
+        "formula": "对应胸膜可辨时，CT 和 MRI 共用几何量测口径。有本侧行、列物理像素间距且两条轮廓可靠时，逐侧取该切面上结节外轮廓与对应胸膜轮廓之间的最短物理欧氏距离。",
+        "record": "分别记录原片和候选的间隙可见状态与判读依据。量测条件满足时，附记各侧的最短距离。"
+      },
+      "threshold": {
+        "values": {},
+        "source": "原句未给距离数值时，以任务原句及用户确认的定性口径对照判读。最短距离用于辅助记录，候选值可随可见间隙小幅变化。"
+      },
+      "engineering": {
+        "t2": "design_only",
+        "quantitative_by_modality": { "CT": "design_only", "MRI": "design_only" },
+        "scope": "本条为本次确认的项目设计，征象核验依赖独立观察。CT 和 MRI 的量测均待接入，实片测距示例来自 CT 文献。"
+      },
+      "source_ids": ["dicom.pixel_spacing", "project.t4_review_protocol", "study.vollmer_ct_pleural_distance"]
+    }
+  ],
+  "sources": [
+    { "id": "dicom.pixel_spacing", "kind": "standard", "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_10.7.html", "scope": "像素中心间物理距离和行、列顺序。" },
+    { "id": "dicom.ct_hu", "kind": "standard", "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.8.2.html", "scope": "CT 存储值的转换和适用 HU 的影像条件。" },
+    { "id": "study.xu_ct_margin", "kind": "research", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3432101/", "scope": "Xu 等用肝、肺 CT 病灶研究轮廓内外差和边缘过渡，提供方法参考。" },
+    { "id": "study.shinohara_mri_intensity", "kind": "research", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4215426/", "scope": "Shinohara 等讨论常规脑 MRI 的任意强度单位和归一化，提供信号处理背景。" },
+    { "id": "study.ahmad_mri_edge", "kind": "research", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4706083/", "scope": "Ahmad 等借助模拟、模体和心脏电影 MRI 研究边缘锐度，提供测量思路。" },
+    { "id": "project.t2_qualitative", "kind": "project", "path": "../../ConstraintModelingAgent/code/src/modeling-rules.mjs", "scope": "T2 定性判据、同灶完整原句及模态匹配检查。" },
+    { "id": "project.t3_material_scope", "kind": "project", "path": "../../RegionAugmentationEngine/code/region_augmentation/materials.py", "scope": "T3 素材匹配范围为 CT 单轴位。" },
+    { "id": "project.diameter_geometry", "kind": "project", "path": "../../RegionAugmentationEngine/code/region_augmentation/geometry.py", "scope": "病灶单层轮廓像素中心最大物理距离实现。" },
+    { "id": "project.ct_engineering", "kind": "project", "path": "../../ConstraintModelingAgent/code/acceptance/t3-capability/report.json", "scope": "公开结肠 CT 的候选生成、能力回传与 T4 读回记录。" },
+    { "id": "project.t4_review", "kind": "project", "path": "../../DatasetCurationPipeline/code/evidence/report.json", "scope": "公开结肠 CT 候选的 T4 同灶确认及两侧长径复测记录。" },
+    { "id": "project.t4_review_protocol", "kind": "project", "path": "../../DatasetCurationPipeline/code/README.md", "scope": "T4 复测、独立观察和公开 CT 工程验收范围。" },
+    { "id": "ibsi.intensity_iqr", "kind": "standard", "url": "https://ibsi.readthedocs.io/en/latest/03_Image_features.html#intensity-interquartile-range", "scope": "掩膜内强度四分位距 P75 − P25 的定义。" },
+    { "id": "study.vollmer_ct_pleural_distance", "kind": "research", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9745529/", "scope": "Vollmer 等图 3B 和 3G 的 CT 实片展示结节至胸膜的最短距离，仅供量测方法参考。" }
+  ],
+  "maintenance": "新增征象在 rules 登记独立 ID，新增序列或量纲分支在相应规则的 variants 登记，沿用适用的共用测量。保存适用条件、证据、阈值来源和工程状态。修订同义条目沿用 ID 并递增版本，保留任务采用版。随内容更新目录版本，实测验证后才更新对应模态的工程状态。"
+}

@@ -1,0 +1,90 @@
+{
+  "purpose": "engineering_fixture_only",
+  "说明": "工程样例。使用虚构患者和图像编号，没有真实影像、训练或模型指标。",
+  "inputs": {
+    "originals": "IntegrationAndEvaluation/code/fixtures/patient-split-example.json",
+    "augmentations": "IntegrationAndEvaluation/code/fixtures/patient-split-augmentations.json"
+  },
+  "baseline": {
+    "exit_code": 0,
+    "original_split_sha256": "ccbb0c66a1af67e0d9e9f98e2a6abf25b71ad14517707296f69d56dfaa682d1b",
+    "groups": {
+      "train": {
+        "patients": 2,
+        "original_images": 3,
+        "augmented_images": 0
+      },
+      "validation": {
+        "patients": 1,
+        "original_images": 1,
+        "augmented_images": 0
+      },
+      "test": {
+        "patients": 1,
+        "original_images": 2,
+        "augmented_images": 0
+      }
+    }
+  },
+  "with_augmentations": {
+    "exit_code": 0,
+    "original_split_sha256": "ccbb0c66a1af67e0d9e9f98e2a6abf25b71ad14517707296f69d56dfaa682d1b",
+    "groups": {
+      "train": {
+        "patients": 2,
+        "original_images": 3,
+        "augmented_images": 2
+      },
+      "validation": {
+        "patients": 1,
+        "original_images": 1,
+        "augmented_images": 0
+      },
+      "test": {
+        "patients": 1,
+        "original_images": 2,
+        "augmented_images": 0
+      }
+    },
+    "same_original_split": true,
+    "same_validation_and_test": true,
+    "training_augmentations": [
+      {
+        "image_id": "demo-aug-01",
+        "source_image_id": "demo-p01-s02",
+        "patient_id": "demo-p01"
+      },
+      {
+        "image_id": "demo-aug-02",
+        "source_image_id": "demo-p02-s01",
+        "patient_id": "demo-p02"
+      }
+    ]
+  },
+  "intentional_rejections": {
+    "augmentation_from_test_patient_claimed_as_train": {
+      "exit_code": 2,
+      "has_group_report": false,
+      "diagnostic": "patient_split.py: error: augmented[0] derives from a patient in 'test'. Only train patients may be augmented"
+    },
+    "added_original_slice_for_test_patient_after_baseline": {
+      "exit_code": 2,
+      "has_group_report": false,
+      "diagnostic": "patient_split.py: error: original split SHA-256 differs from the expected baseline (f6e68dede665397c763116cc226ecde8955ac7a523cd63c4004044263551f871)"
+    }
+  },
+  "tests": {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "IntegrationAndEvaluation/code/tests",
+      "-v"
+    ],
+    "passed": 16,
+    "failed": 0,
+    "skipped": 0
+  }
+}

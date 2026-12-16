@@ -1,0 +1,26 @@
+{
+  "schema_version": "t3-materials-1",
+  "materials": [
+    {
+      "id": "colon_219-axial-42",
+      "slice": "slice.npz",
+      "material_kind": "annotated_axial_ct",
+      "scope": "single_axial_slice",
+      "modality": "CT",
+      "provenance": "source.json",
+      "annotation_source": "MSD Task10_Colon",
+      "lesions": [
+        {
+          "id": "colon_219-lesion-1",
+          "label": 1,
+          "findings": {
+            "example-size": {
+              "status": "present",
+              "basis": "MSD Task10_Colon 训练标注中的结肠原发肿瘤轮廓"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

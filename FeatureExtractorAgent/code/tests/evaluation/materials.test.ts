@@ -48,7 +48,7 @@ test('current file bytes match this round and old hashes/pages do not stand in f
 });
 
 test('35 historical IDs and source records are retained; no draft becomes the product catalog', () => {
-  const old = read('../方案/首批医学影像特征清单.json');
+  const old = read('evaluation/catalog/首批医学影像特征清单.json');
   const draft = read('evaluation/catalog/feature-screening-draft.json');
   assert.equal(draft.features.length, 35);
   assert.deepEqual(draft.features.map((f: any) => f.historical_record), old.features);

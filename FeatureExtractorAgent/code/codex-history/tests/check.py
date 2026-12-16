@@ -2,6 +2,7 @@
 """Restore/name boundaries, then local app-server history recognition (no turn/start)."""
 
 import collections
+from contextlib import contextmanager
 import datetime
 import gzip
 import hashlib
@@ -60,6 +61,7 @@ def boundary_checks(work):
     project = work / "checkout"
     project.mkdir()
     manifest, sessions = history.read_bundle(BUNDLE)
+    original_project = Path(manifest["project_root"])
     first = sessions[0][0]
     checks = []
 
@@ -67,7 +69,9 @@ def boundary_checks(work):
     restore(home, project)
     for entry, rows in sessions:
         restored = [json.loads(line) for line in (home / entry["restore_path"]).read_text().splitlines()]
-        assert restored[0]["payload"]["cwd"] == str(project)
+        cwd = project / Path(entry["cwd"]).relative_to(original_project)
+        cwd.mkdir(parents=True, exist_ok=True)
+        assert restored[0] == {**rows[0], "payload": {**rows[0]["payload"], "cwd": str(cwd)}}
         assert restored[1:] == rows[1:], "text outside cwd metadata was modified"
     result = json.loads(restore(home, project).stdout)
     assert result["created"] == 0 and result["unchanged"] == len(sessions) and result["names_added"] == 0
@@ -196,7 +200,7 @@ def boundary_checks(work):
     other_path.write_bytes(other_content)
     (default_home / "session_index.jsonl").write_bytes(unrelated + local_title)
     result = json.loads(restore(None, project, merge=True).stdout)
-    assert result["created"] == 5 and result["codex_home"] == str(default_home)
+    assert result["created"] == len(sessions) and result["codex_home"] == str(default_home)
     assert not Path(TEST_ENV["CODEX_HOME"]).exists()
     for relative, content in protected.items():
         assert (default_home / relative).read_bytes() == content
@@ -233,19 +237,21 @@ def boundary_checks(work):
     migrated = Path(TEST_ENV["HOME"]) / ".codex"
     result = json.loads(merge_home(source).stdout)
     TEST_ENV["HOME"] = previous_shell_home
-    assert result["created"] == 5 and result["selected_sessions"] == 5 and not result["missing_project_ids"]
+    assert result["created"] == result["selected_sessions"] == len(sessions) and not result["missing_project_ids"]
     assert result["codex_home"] == str(migrated) and not Path(TEST_ENV["CODEX_HOME"]).exists()
     assert result["not_imported_session_count"] == 1 and result["not_imported_session_ids"] == [unrelated_id]
     assert (migrated / first["restore_path"]).read_bytes() == first_path.read_bytes()
     assert (migrated / first["restore_path"]).read_bytes().endswith(continuation)
     assert (migrated / archived.relative_to(source)).read_bytes() == archived.read_bytes()
     migrated_names = {row["id"]: row["thread_name"] for row in map(json.loads, (migrated / "session_index.jsonl").read_text().splitlines())}
-    assert migrated_names[first["id"]] == "Latest local title" and len(migrated_names) == 5
+    expected_names = {entry["id"]: entry["title"] for entry, _ in sessions}
+    expected_names[first["id"]] = "Latest local title"
+    assert migrated_names == expected_names
     assert not (migrated / extra.relative_to(source)).exists()
     assert all(not (migrated / relative).exists() for relative in protected)
     assert snapshot(source) == source_before
-    assert json.loads(merge_home(source, migrated).stdout)["unchanged"] == 5
-    checks.append("merge-home-preserves-latest-jsonl-bytes-archived-path-source-title-source-files-and-five-id-scope")
+    assert json.loads(merge_home(source, migrated).stdout)["unchanged"] == len(sessions)
+    checks.append("merge-home-preserves-latest-jsonl-bytes-archived-path-source-title-source-files-and-manifest-id-scope")
 
     # The target's own title wins over the source title for identical sessions.
     (migrated / "session_index.jsonl").write_bytes(local_title + b"".join(
@@ -283,7 +289,7 @@ def boundary_checks(work):
     elsewhere.parent.mkdir(parents=True)
     elsewhere.write_bytes((home / first["restore_path"]).read_bytes())
     result = json.loads(restore(same_elsewhere, project, merge=True).stdout)
-    assert result["created"] == 4 and result["unchanged"] == 1
+    assert result["created"] == len(sessions) - 1 and result["unchanged"] == 1
     assert not (same_elsewhere / first["restore_path"]).exists()
     checks.append("identical-id-content-at-different-path-skips-without-duplicate")
 
@@ -311,7 +317,8 @@ def boundary_checks(work):
     (partial / "sessions").mkdir(parents=True)
     (partial / "sessions/one.jsonl").write_bytes(first_path.read_bytes())
     result = json.loads(merge_home(partial, work / "partial-target").stdout)
-    assert result["created"] == 1 and len(result["missing_project_ids"]) == 4
+    assert result["created"] == 1
+    assert result["missing_project_ids"] == sorted(set(expected_names) - {first["id"]})
     checks.append("partial-source-selected-ids-reported-and-missing-title-backfilled")
 
     for side, component in (("source", "sessions"), ("source", "session_index.jsonl"),
@@ -389,8 +396,9 @@ def boundary_checks(work):
     checks.append("target-index-change-during-preflight-preserved-and-rejected")
 
     blocked = work / "blocked-parent"
-    (blocked / "sessions").mkdir(parents=True)
-    (blocked / "sessions/2026").write_bytes(b"existing non-directory")
+    blocked_parent = blocked / Path(first["restore_path"]).parent
+    blocked_parent.parent.mkdir(parents=True)
+    blocked_parent.write_bytes(b"existing non-directory")
     before = snapshot(blocked)
     restore(blocked, project, merge=True, success=False)
     assert snapshot(blocked) == before
@@ -403,75 +411,111 @@ def boundary_checks(work):
     return home, project, manifest, checks
 
 
-def cli_checks(home, project, manifest, work):
-    env = dict(TEST_ENV)
-    env.update(CODEX_HOME=str(home), HTTP_PROXY="http://127.0.0.1:9",
-               HTTPS_PROXY="http://127.0.0.1:9", ALL_PROXY="http://127.0.0.1:9", NO_PROXY="")
-    version = subprocess.run(["codex", "--version"], env=env, capture_output=True, text=True, check=True).stdout.strip()
-    records = []
-    with (work / "app-server.stderr").open("w") as error_log:
-        proc = subprocess.Popen(["codex", "-c", 'cli_auth_credentials_store="file"', "app-server", "--listen", "stdio://"], cwd=project,
-                                env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-                                stderr=error_log, text=True, bufsize=1)
-        select = selectors.DefaultSelector()
+@contextmanager
+def app_server(project, env, error_log):
+    command = ["codex", "-c", 'cli_auth_credentials_store="file"', "app-server", "--listen", "stdio://"]
+    with subprocess.Popen(command, cwd=project, env=env, stdin=subprocess.PIPE,
+                          stdout=subprocess.PIPE, stderr=error_log) as proc, selectors.DefaultSelector() as select:
         select.register(proc.stdout, selectors.EVENT_READ)
         sequence = 0
+        pending = b""
+
         def request(method, params):
-            nonlocal sequence
+            nonlocal sequence, pending
             sequence += 1
-            proc.stdin.write(json.dumps({"id": sequence, "method": method, "params": params}) + "\n")
+            proc.stdin.write(history.encode({"id": sequence, "method": method, "params": params}))
             proc.stdin.flush()
             deadline = time.monotonic() + 20
-            while time.monotonic() < deadline:
-                if select.select(max(0, deadline - time.monotonic())):
-                    line = proc.stdout.readline()
-                    assert line, "app-server closed stdout"
-                    response = json.loads(line)
-                    if response.get("id") == sequence:
-                        assert "error" not in response, response.get("error")
-                        return response["result"]
-            raise AssertionError("local app-server response timeout")
+            while True:
+                # Read bytes from the selected pipe so multiple buffered JSON-RPC
+                # notifications cannot hide a response from the selector.
+                while b"\n" not in pending:
+                    remaining = deadline - time.monotonic()
+                    assert remaining > 0 and select.select(remaining), f"{method}: local app-server response timeout"
+                    chunk = os.read(proc.stdout.fileno(), 65536)
+                    assert chunk, f"{method}: app-server closed stdout"
+                    pending += chunk
+                line, pending = pending.split(b"\n", 1)
+                response = json.loads(line)
+                if response.get("id") == sequence:
+                    assert "error" not in response, f"{method}: RPC error {response['error'].get('code')}"
+                    return response["result"]
+
         try:
             request("initialize", {"clientInfo": {"name": "visible_history_check", "version": "1.0"}})
-            proc.stdin.write('{"method":"initialized"}\n')
+            proc.stdin.write(b'{"method":"initialized"}\n')
             proc.stdin.flush()
-            for entry in manifest["sessions"]:
-                thread = request("thread/read", {"threadId": entry["id"], "includeTurns": True})["thread"]
-                kinds = collections.Counter(item["type"] for turn in thread["turns"] for item in turn["items"])
-                assert thread["id"] == entry["id"] and thread["cwd"] == str(project)
-                assert thread["name"] == entry["title"]
-                assert kinds["userMessage"] == entry["counts"]["user_response_messages"]
-                assert kinds["agentMessage"] == entry["counts"]["assistant_response_messages"]
-                records.append({"id": entry["id"], "name": thread["name"], "turns": len(thread["turns"]),
-                                "user_messages": kinds["userMessage"], "assistant_messages": kinds["agentMessage"],
-                                "id_and_remapped_cwd_match": True, "local_display_name_match": True})
-            listed = request("thread/list", {"limit": 20, "sourceKinds": ["vscode"], "cwd": str(project)})
-            listed_names = {thread["id"]: thread.get("name") for thread in listed["data"]}
-            assert listed.get("nextCursor") is None
-            assert listed_names == {entry["id"]: entry["title"] for entry in manifest["sessions"]}
-            listing = [{"id": thread["id"], "name": thread["name"]} for thread in listed["data"]]
-            latest = max(manifest["sessions"], key=lambda e: e["last_record_at"])
-            thread = request("thread/resume", {"threadId": latest["id"], "excludeTurns": False})["thread"]
-            kinds = collections.Counter(item["type"] for turn in thread["turns"] for item in turn["items"])
-            assert kinds["userMessage"] == latest["counts"]["user_response_messages"]
-            assert kinds["agentMessage"] == latest["counts"]["assistant_response_messages"]
-            assert thread["name"] == latest["title"]
-            resumed = {"id": thread["id"], "name": thread["name"], "user_messages": kinds["userMessage"], "assistant_messages": kinds["agentMessage"]}
+            yield request
         finally:
-            proc.terminate()
+            proc.stdin.close()
             try:
                 proc.wait(timeout=5)
             except subprocess.TimeoutExpired:
                 proc.kill()
                 proc.wait()
-            select.close()
-    stderr = (work / "app-server.stderr").read_text()
+
+
+def check_list_names(request, expected_names):
+    params = {"modelProviders": []}
+    listing = []
+    cursors = set()
+    while True:
+        page = request("thread/list", params)
+        listing.extend({"id": thread["id"], "name": thread.get("name")} for thread in page["data"])
+        cursor = page.get("nextCursor")
+        if cursor is None:
+            break
+        assert cursor not in cursors, "thread/list repeated a cursor"
+        cursors.add(cursor)
+        params["cursor"] = cursor
+    assert len(listing) == len(expected_names) and {
+        thread["id"]: thread["name"] for thread in listing
+    } == expected_names, "thread/list did not return exactly the expected sessions and names"
+    return listing
+
+
+def cli_checks(home, project, manifest, work):
+    blocked_endpoint = "http://127.0.0.1:9"
+    env = dict(TEST_ENV, CODEX_HOME=str(home), OPENAI_BASE_URL=blocked_endpoint, NO_PROXY="",
+               HTTP_PROXY=blocked_endpoint, HTTPS_PROXY=blocked_endpoint, ALL_PROXY=blocked_endpoint)
+    version = subprocess.run(["codex", "--version"], env=env, capture_output=True, text=True, check=True).stdout.strip()
+    entries = manifest["sessions"]
+    expected_names = {entry["id"]: entry["title"] for entry in entries}
+    original_project = Path(manifest["project_root"])
+    records = []
+    error_path = work / "app-server.stderr"
+    with error_path.open("wb") as error_log:
+        with app_server(project, env, error_log) as request:
+            listing = check_list_names(request, expected_names)
+            for entry in entries:
+                thread = request("thread/read", {"threadId": entry["id"], "includeTurns": True})["thread"]
+                kinds = collections.Counter(item["type"] for turn in thread["turns"] for item in turn["items"])
+                cwd = project / Path(entry["cwd"]).relative_to(original_project)
+                assert thread["id"] == entry["id"] and thread["cwd"] == str(cwd)
+                assert thread.get("name") == entry["title"], "thread/read returned an unexpected name"
+                assert kinds["userMessage"] == entry["counts"]["user_response_messages"]
+                assert kinds["agentMessage"] == entry["counts"]["assistant_response_messages"]
+                records.append({"id": entry["id"], "name": thread["name"], "turns": len(thread["turns"]),
+                                "user_messages": kinds["userMessage"], "assistant_messages": kinds["agentMessage"],
+                                "id_and_remapped_cwd_match": True, "local_display_name_match": True})
+        with app_server(project, env, error_log) as request:
+            check_list_names(request, expected_names)
+            latest = max(entries, key=lambda entry: entry["last_record_at"])
+            thread = request("thread/resume", {"threadId": latest["id"], "excludeTurns": False})["thread"]
+            kinds = collections.Counter(item["type"] for turn in thread["turns"] for item in turn["items"])
+            assert thread["id"] == latest["id"]
+            assert kinds["userMessage"] == latest["counts"]["user_response_messages"]
+            assert kinds["agentMessage"] == latest["counts"]["assistant_response_messages"]
+            assert thread.get("name") == latest["title"], "thread/resume returned an unexpected name"
+            resumed = {"id": thread["id"], "name": thread["name"], "user_messages": kinds["userMessage"], "assistant_messages": kinds["agentMessage"]}
+    stderr = error_path.read_text()
     return {"cli_version": version, "thread_list": listing, "thread_read": records, "thread_resume": resumed,
+            "thread_list_names_match_after_restart": True,
             "app_server_stderr_bytes": len(stderr.encode()),
             "responses_websocket_connection_attempt_failed": "failed to connect to Responses WebSocket" in stderr,
             "history_import_mode": "restore --merge --project-root <isolated-checkout>; destination is isolated $HOME/.codex, ignoring the legacy CODEX_HOME",
             "account_preservation_checked_before_cli_start": True,
-            "network_test_configuration": "Isolated HOME/XDG directories and file-only credential store; no auth/config restored; HTTP_PROXY, HTTPS_PROXY and ALL_PROXY point to the refused localhost endpoint 127.0.0.1:9.",
+            "network_test_configuration": "Isolated HOME/XDG directories and file-only credential store. OPENAI_BASE_URL, HTTP_PROXY, HTTPS_PROXY and ALL_PROXY point to 127.0.0.1:9.",
             "turn_start_sent": False, "model_generation_request_sent": False}
 
 
@@ -484,7 +528,10 @@ def main():
         TEST_ENV = {key: value for key, value in os.environ.items() if key in ("PATH", "LANG", "LC_ALL", "TERM")}
         TEST_ENV.update(HOME=str(work / "shell-home"), CODEX_HOME=str(work / "ignored-legacy-home"),
                         XDG_CONFIG_HOME=str(work / "xdg-config"), XDG_CACHE_HOME=str(work / "xdg-cache"),
-                        XDG_DATA_HOME=str(work / "xdg-data"), XDG_STATE_HOME=str(work / "xdg-state"))
+                        XDG_DATA_HOME=str(work / "xdg-data"), XDG_STATE_HOME=str(work / "xdg-state"),
+                        XDG_RUNTIME_DIR=str(work / "xdg-runtime"), TMPDIR=str(work / "tmp"))
+        for key in ("XDG_RUNTIME_DIR", "TMPDIR"):
+            Path(TEST_ENV[key]).mkdir(mode=0o700)
         home, project, manifest, checks = boundary_checks(work)
         result = {"checked_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
                   "snapshot_captured_at": manifest["snapshot_captured_at"],

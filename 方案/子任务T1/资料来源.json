@@ -410,10 +410,10 @@
     }
   ],
   "snapshot_files": [
-    "research/t1_open_source_candidates.json",
-    "research/t1_open_source_readme_evidence.json",
-    "research/pi_review/snapshot.json",
-    "research/pi_review/source_evidence_manifest.json"
+    "FeatureExtractorAgent/research/t1_open_source_candidates.json",
+    "FeatureExtractorAgent/research/t1_open_source_readme_evidence.json",
+    "FeatureExtractorAgent/research/pi_review/snapshot.json",
+    "FeatureExtractorAgent/research/pi_review/source_evidence_manifest.json"
   ],
   "plan_version": "0.8",
   "pi_sources": [

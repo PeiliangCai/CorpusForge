@@ -1,0 +1,254 @@
+{
+  "scope": "T2 A02 工程复验及 T3、T4 最小读取入口。使用本机工作台的默认建模与证据模块。",
+  "observedAtUtc": "2026-11-24T02:33:20.154Z",
+  "environment": {
+    "node": "v26.13.1",
+    "workbenchEntry": "createWorkbenchServer + loopback HTTP",
+    "database": "临时 SQLite",
+    "trueOpt": "v1.0.0-deploy-no-mcp",
+    "externalModelCalls": 0
+  },
+  "summary": {
+    "passed": 11,
+    "failed": 0,
+    "optionalChecksNotRun": []
+  },
+  "checks": {
+    "t1BatchHttp": {
+      "documents": [
+        {
+          "documentId": "L05",
+          "status": "empty",
+          "importedCount": 0
+        },
+        {
+          "documentId": "L01",
+          "status": "imported",
+          "importedCount": 2
+        },
+        {
+          "documentId": "L07",
+          "status": "imported",
+          "importedCount": 26
+        }
+      ],
+      "primary": 24,
+      "background": 4,
+      "emptyDocuments": 1,
+      "errors": 0,
+      "sha256": "727df1296ed8c85618ed21da5db389eebfe197f71b4283e0a65b5e1e3a5748ea",
+      "sameBytesAsPriorExport": true
+    },
+    "t1SingleHttp": {
+      "documents": [
+        {
+          "documentId": "L07",
+          "status": "imported",
+          "importedCount": 26
+        }
+      ],
+      "primary": 22,
+      "background": 4,
+      "emptyDocuments": 0,
+      "errors": 0,
+      "sha256": "a2e62a58d289944227a132af1c96fec514a061e276f9609a6c8fdc00bff383b7",
+      "sameBytesAsPriorExport": true
+    },
+    "threeSourceSelection": {
+      "types": [
+        "doctor",
+        "literature",
+        "user"
+      ],
+      "selected": 3,
+      "unselected": 23,
+      "background": 4,
+      "literatureApproval": false
+    },
+    "naturalLanguageRevisions": {
+      "offlineMode": "offline_deterministic",
+      "v1": {
+        "revision": 5,
+        "constraintKinds": [
+          "task_counts",
+          "measurement_range",
+          "preserve_finding"
+        ],
+        "interval": {
+          "lower": 6,
+          "upper": 9,
+          "unit": "mm",
+          "closed": true
+        },
+        "delivery": {
+          "goal": "minimize_missing_qualified_image_text_pairs",
+          "target": 5,
+          "maximumCumulativeCandidates": 12,
+          "ruleId": "task-counts"
+        },
+        "requestText": "候选同一病灶最大轴位长径为 6 至 9 毫米。目标交付 5 组图文对。累计候选上限 12。"
+      },
+      "v2": {
+        "revision": 7,
+        "constraintKinds": [
+          "task_counts",
+          "measurement_range",
+          "batch_share",
+          "preserve_finding"
+        ],
+        "interval": {
+          "lower": 10,
+          "upper": 14,
+          "unit": "mm",
+          "closed": true
+        },
+        "delivery": {
+          "goal": "minimize_missing_qualified_image_text_pairs",
+          "target": 8,
+          "maximumCumulativeCandidates": 18,
+          "ruleId": "task-counts"
+        },
+        "requestText": "候选同一病灶最大轴位长径为 10 至 14 毫米。目标交付 8 组图文对。累计候选上限 18。符合该完整倾向的入选图文对占比至少为 60%。",
+        "share": {
+          "comparator": "ge",
+          "fraction": 0.6
+        }
+      },
+      "modelAndRulesRevised": true
+    },
+    "confirmationAndDispatch": {
+      "pendingDefault": "configuration_incomplete",
+      "missingAcknowledgement": "confirmation_required",
+      "staleSnapshot": "stale_revision",
+      "modifiedSnapshotWithNewDigest": "snapshot_mismatch",
+      "formalFixtureRun": "run_mode_mismatch",
+      "fixtureDispatch": "generation_not_ready"
+    },
+    "sameVersionReaders": {
+      "consumers": [
+        "T3",
+        "T4"
+      ],
+      "binding": {
+        "task_id": "861ae753-4981-4e80-b278-5737efd27c53",
+        "config_id": "7f6024f3-a314-4d45-9783-d8862f008bc7",
+        "config_revision": 7,
+        "config_digest": "edf9caa09a72da3521bb477568e901045213bac777ab5c46ee14f9206fef5641",
+        "run_id": "2428d707-3fd2-4eb1-8cc6-42c2c3e810a9",
+        "evidence_version": "75ad42dc644589db394626d4e8858f5f1b8fe7bea0b03da51099e00677b3e8df",
+        "model_version": "b60fc773acc6618e95d6decfd2ca5edefd1fad9458f16f9dcd6dd7777883eefc",
+        "rules_version": "8fba7c3bb283b2abdbbfbba1e42fa5d26a3fe484ab9e4b48a6c15ce0f8a537ba",
+        "bundle_digest": "0d21666a49a13ef976df101fd536c75e1ac54ff04f253303f8387979fd04a1bf"
+      },
+      "mode": "fixture",
+      "purpose": "preflight",
+      "tendencyVersion": "6ddd6efc39e670c034208cfee8cf34d12bc3751e41e2daed7a48df2ccd0b7e94",
+      "fullySourcedRules": 3,
+      "oldBindingRejected": true,
+      "modifiedSourceRejected": true
+    },
+    "jointFindingAndRecheck": {
+      "original": "椭圆形，边界清楚。",
+      "observableChecks": [
+        "oval_shape",
+        "clear_margin"
+      ],
+      "sameLesionRuleCount": 1,
+      "hold": "hold_requested",
+      "oldRunPreserved": true,
+      "originalReviewRevision": 5,
+      "recheckRevision": 7,
+      "reviewedOutcome": "rules_aligned",
+      "controlledCandidate": true
+    },
+    "ambiguousFinding": {
+      "original": "同一病灶未见毛刺或增殖活跃。",
+      "modelValid": false,
+      "status": "needs_clarification",
+      "capability": "unsupported",
+      "retainedNegationAndAlternative": true,
+      "diagnostics": [
+        "finding_not_observable"
+      ]
+    },
+    "conflictingIntervals": {
+      "intervalsMm": [
+        [
+          6,
+          9
+        ],
+        [
+          10,
+          14
+        ]
+      ],
+      "modelValid": false,
+      "diagnostic": "conflicting_request_values",
+      "artifactPublished": false
+    },
+    "browser": {
+      "playwrightCore": "1.65.1",
+      "chromium": "149.0.7827.0",
+      "downloadedBytes": 17711,
+      "downloadedPurpose": "review",
+      "modelValid": true,
+      "capability": "pending",
+      "consumerBindingsMatch": true,
+      "dispatchLink": false,
+      "pageErrors": 0
+    },
+    "archiveAndOldCandidate": {
+      "workbenchReopened": true,
+      "oldReviewPacketByteIdentical": true,
+      "oldIntervalMm": [
+        6,
+        9
+      ],
+      "originalConfirmationRetrieved": true,
+      "versions": [
+        {
+          "revision": 5,
+          "archiveVersion": "f4f93de102fa2be6104b78f7848a58028be01c1a730876188c46a349272beba8",
+          "modelHash": "5f38ef51fe01988837b10fd2612c192780198750d9d7df624ad4ee43993547e5",
+          "rulesVersion": "ac6b318af589d6b750922a9dcfc354cac6998f0ca223494c96518acbcb0b214d",
+          "jsonBytes": 5793,
+          "latexBytes": 449
+        },
+        {
+          "revision": 7,
+          "archiveVersion": "7573160e740f206991e4e62f84a51f8df6f56eee22e4a89999c81b95f1e8cd18",
+          "modelHash": "eeb0b15e59b3280c52d97c45261954dbb01283fad89f7f5c500dd7f34f181518",
+          "rulesVersion": "8fba7c3bb283b2abdbbfbba1e42fa5d26a3fe484ab9e4b48a6c15ce0f8a537ba",
+          "jsonBytes": 7101,
+          "latexBytes": 566
+        }
+      ]
+    }
+  },
+  "fixture": {
+    "file": "acceptance/a02-engineering/handoff.json",
+    "archiveScope": "一条手工录入的合成用户原句、合成引用、第二版工程预检",
+    "fileSha256": "26a53c10ebd1810fa0b01d2c07e5069e53f0dddb18911bace66f14c70a061074",
+    "written": true
+  },
+  "pending": [
+    "由用户指定真实临床任务、增广素材和确认范围，验证真实 Pi 服务及相应自然语言覆盖。",
+    "T3 真实生成与方法许可范围、T4 独立量测及规则复核、医学质量验证及完整 A02 业务验收。"
+  ],
+  "rerun": {
+    "cwd": "ConstraintModelingAgent/code/",
+    "dependencies": "Node.js >= 22.19.0、Python 3、npm ci",
+    "t1ArchiveReexport": "fixtures/evidence/development-reexport-verification.json",
+    "browserSetup": [
+      "t2_a02_browser=$(mktemp -d)",
+      "npm install --no-audit --no-fund --prefix \"$t2_a02_browser\" playwright-core@1.65.1 @sparticuz/chromium@149.0.0"
+    ],
+    "command": "TMPDIR=\"$t2_a02_browser\" node acceptance/a02-engineering/verify.mjs --batch \"$T2_A02_BATCH\" --single \"$T2_A02_SINGLE\" --browser-prefix \"$t2_a02_browser\"",
+    "refreshReportAndFixture": "追加 --write-evidence 保存本次实测报告与第二版交接样例。",
+    "readerCommands": [
+      "npm run handoff:read -- T3 acceptance/a02-engineering/handoff.json preflight",
+      "npm run handoff:read -- T4 acceptance/a02-engineering/handoff.json preflight"
+    ],
+    "differingIdentifiers": "重跑生成新的任务、运行和确认编号。T1 重新导出的时间及选择事件也可使归档字节摘要变化。"
+  }
+}

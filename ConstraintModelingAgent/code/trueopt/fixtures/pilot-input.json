@@ -1,0 +1,83 @@
+{
+  "counts": {
+    "requirementSnapshot": {
+      "id": "F09-A05",
+      "revision": "2026-11-21",
+      "sourceStatus": "reviewed_project_requirement",
+      "inputKind": "fixed_acceptance_example",
+      "targetCount": 100,
+      "candidateLimit": 130
+    },
+    "rounds": [
+      { "generated": 100, "selected": 80 },
+      { "generated": 30, "selected": 18 }
+    ],
+    "evidence": [
+      {
+        "id": "F09",
+        "kind": "project_requirement",
+        "path": "方案/需求说明书.docx",
+        "sha256": "d763e1b42a39b1323f4051e588561a0d4e411a70bce27df8d3b6b0fec9e6b08e",
+        "locator": "F09 缺口补生成与终止条件"
+      },
+      {
+        "id": "A05",
+        "kind": "project_acceptance",
+        "path": "方案/开发计划.docx",
+        "sha256": "7b5111b53f9f3f2b4b27d8383ddd3512f30e6ee9226426bdc3bad751afb37852",
+        "locator": "T4 数量规则的固定验收用例及 A05"
+      }
+    ]
+  },
+  "med03": {
+    "requirementSnapshot": {
+      "id": "MED03-size",
+      "revision": "pilot-1",
+      "sourceStatus": "literature_field_only",
+      "confirmationStatus": "awaiting_real_task",
+      "confirmationEventRef": null
+    },
+    "evidence": {
+      "id": "MED03-report-size",
+      "kind": "literature",
+      "path": "FeatureExtractorAgent/code/evaluation/corpus/development-candidates/MED03.pdf",
+      "sha256": "36038f5e0ad453343334326a3ba03e6c94e3687ca88574640d54be7056ffa760",
+      "doi": "10.1007/s11547-021-01418-9",
+      "author": "Granata et al.",
+      "modality": "CT",
+      "anatomy": "colon cancer staging",
+      "pdfPage": 3,
+      "printedPage": 23,
+      "quote": "The “Report” section included data on lesion site, type, size",
+      "support": "病灶大小是结肠癌 CT 分期结构化报告字段。"
+    },
+    "supplementalEvidence": {
+      "id": "T2-PLAN-measurement-example",
+      "kind": "engineering_design",
+      "path": "方案/子任务T2/T2数学模型建立执行计划.docx",
+      "sha256": "dcab9e83bdaf4f21d981318a29842fa3e9444d684f05beb738446a4d7f3b3540",
+      "locator": "建模及核验示例 / 最大轴位长径",
+      "support": "项目提出按确认的轴位切片、候选掩膜及像素物理尺度测量，并保留同病灶对应关系。"
+    },
+    "verificationRules": {
+      "revision": "pilot-rule-1",
+      "status": "proposed_for_review",
+      "evidenceIds": ["MED03-report-size"],
+      "measurement": {
+        "subject": "同一候选病灶",
+        "observable": "observedDiameter",
+        "role": "external_measurement",
+        "unit": "mm",
+        "proposedMethod": "按任务确认的轴位切片及候选病灶掩膜计算平面内最大长径",
+        "requireSourceLesionCorrespondence": false,
+        "scope": null,
+        "sourceImageRef": null,
+        "sourceAnnotationRef": null,
+        "candidateImageRef": null,
+        "candidateAnnotationRef": null,
+        "pixelSpacingMm": null
+      },
+      "bounds": { "lowerMm": null, "upperMm": null, "inclusive": true }
+    }
+  }
+}

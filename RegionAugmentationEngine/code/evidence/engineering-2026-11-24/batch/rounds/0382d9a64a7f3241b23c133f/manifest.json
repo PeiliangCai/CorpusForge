@@ -1,0 +1,1308 @@
+{
+  "schema_version": "t3-candidate-handoff-1",
+  "purpose": "batch_round",
+  "rule_purpose": "engineering_example",
+  "engineering_only": true,
+  "task_id": "t3-engineering-2026-11-24",
+  "binding": {
+    "task_id": "t3-engineering-2026-11-24",
+    "config_id": "t3-engineering-2026-11-24",
+    "config_revision": 1,
+    "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+    "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+    "model_version": "t3-example-rules-1",
+    "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b"
+  },
+  "batch_id": "two-round-engineering",
+  "round_id": "replenishment",
+  "materials_digest": "74d994e9516ca618e2a6f8d9145eef6b03d74c72d2b4857fd1d13d0b1107b80f",
+  "tendencies": [
+    {
+      "tendency_id": "example-widen",
+      "candidate_count": 2,
+      "reasons": [
+        "source_finding_absent",
+        "source_lesion_missing"
+      ],
+      "zero_result_reasons": []
+    },
+    {
+      "tendency_id": "example-preserve-size",
+      "candidate_count": 1,
+      "reasons": [
+        "source_finding_absent",
+        "source_lesion_missing"
+      ],
+      "zero_result_reasons": []
+    },
+    {
+      "tendency_id": "example-unavailable",
+      "candidate_count": 0,
+      "reasons": [
+        "source_finding_absent",
+        "source_lesion_missing"
+      ],
+      "zero_result_reasons": [
+        "source_finding_absent",
+        "source_lesion_missing"
+      ]
+    }
+  ],
+  "target_count": 4,
+  "cumulative_batch_candidate_limit": 7,
+  "candidate_count": 3,
+  "changed_candidate_count": 3,
+  "objective": {
+    "maximize": "negative_absolute_distance_from_interval_midpoint_mm",
+    "violation": "long_diameter_distance_outside_closed_interval_mm",
+    "hard_constraints": [
+      "valid_local_warp",
+      "unchanged_outside_allowed_region",
+      "preserved_other_lesions"
+    ]
+  },
+  "runs": [
+    {
+      "run_id": "4658f25485ccf6642db28af6079fce8ef9fabafda811b85661989e4bc974dd7a",
+      "batch_id": "two-round-engineering",
+      "round_id": "replenishment",
+      "method": "hybrid",
+      "seed": 37,
+      "material_id": "engine-01",
+      "tendency_id": "example-widen",
+      "lesion_id": "engine-01-lesion-1",
+      "parameters": {
+        "budget": 60,
+        "population_size": 10,
+        "alpha": null,
+        "top_k": 2,
+        "n_controls": 8,
+        "max_displacement_px": 3,
+        "margin_px": 6
+      },
+      "interval_mm": [
+        17.6,
+        19.0
+      ],
+      "evaluations": 60,
+      "candidate_count": 2,
+      "changed_candidate_count": 2,
+      "baseline": {
+        "diameter_mm": 16.5,
+        "area_mm2": 183.32999999999998,
+        "measurement_satisfies_interval": false,
+        "identity_comparison": true,
+        "changed_image_pixels": 0,
+        "changed_target_mask_pixels": 0,
+        "source_finding_status": "present",
+        "slice": {
+          "path": "assets/source-77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4.npz",
+          "sha256": "77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4"
+        },
+        "overlay": {
+          "path": "assets/source-3ce1e70ff57f629d473cb5c4b7d9d537a3e791b0d02636e3a8756fa4c4948f1d.png",
+          "sha256": "b2069da8f5e26eef807a2ef534419f7fbcb8bc1aa6ca5c5df9461f5336cc61e9"
+        },
+        "region_masks": {
+          "path": "assets/region-3ce1e70ff57f629d473cb5c4b7d9d537a3e791b0d02636e3a8756fa4c4948f1d-d75c4a97269535f9a1861aafb22ddb0092f23e9ce856eb9c21f147f4806f0de5.npz",
+          "sha256": "42957db6a453a479314ba7101c4068754c9c977320037a9b1236299fdb9c9294"
+        },
+        "display_window": [
+          -125,
+          125
+        ]
+      },
+      "effective_alpha": 0.0125,
+      "initial_microscale_radius_rc": [
+        1,
+        1
+      ],
+      "search_seconds": 0.07623090300057811,
+      "controls_rc": [
+        [
+          36,
+          28
+        ],
+        [
+          36,
+          50
+        ],
+        [
+          28,
+          39
+        ],
+        [
+          44,
+          39
+        ],
+        [
+          30,
+          32
+        ],
+        [
+          30,
+          46
+        ],
+        [
+          42,
+          32
+        ],
+        [
+          42,
+          46
+        ]
+      ],
+      "control_min_rc": [
+        [
+          33,
+          25
+        ],
+        [
+          33,
+          47
+        ],
+        [
+          25,
+          36
+        ],
+        [
+          41,
+          36
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          27,
+          43
+        ],
+        [
+          39,
+          29
+        ],
+        [
+          39,
+          43
+        ]
+      ],
+      "control_max_rc": [
+        [
+          39,
+          31
+        ],
+        [
+          39,
+          53
+        ],
+        [
+          31,
+          42
+        ],
+        [
+          47,
+          42
+        ],
+        [
+          33,
+          35
+        ],
+        [
+          33,
+          49
+        ],
+        [
+          45,
+          35
+        ],
+        [
+          45,
+          49
+        ]
+      ],
+      "proposal_counts": {
+        "proposals": 60,
+        "invalid_warp": 28,
+        "non_target_abnormal": 0,
+        "measured": 32,
+        "unchanged_image": 1,
+        "numeric_feasible": 9,
+        "target_interval_failed": 23
+      },
+      "invalid_warp_reasons": {
+        "a moved control enters the fixed boundary or protected region": 12,
+        "deformation folds or collapses the image grid": 16
+      },
+      "prior_round_duplicates_excluded": 0,
+      "elapsed_seconds": 0.0894992679995994
+    },
+    {
+      "run_id": "8c6506d590aec0ba1391ead5a097b5adca8d2a75e3d7f1d0a13db29fdd973911",
+      "batch_id": "two-round-engineering",
+      "round_id": "replenishment",
+      "method": "hybrid",
+      "seed": 37,
+      "material_id": "engine-02",
+      "tendency_id": "example-preserve-size",
+      "lesion_id": "engine-02-lesion-1",
+      "parameters": {
+        "budget": 60,
+        "population_size": 10,
+        "alpha": null,
+        "top_k": 1,
+        "n_controls": 8,
+        "max_displacement_px": 3,
+        "margin_px": 6
+      },
+      "interval_mm": [
+        13.2,
+        15.2
+      ],
+      "evaluations": 60,
+      "candidate_count": 1,
+      "changed_candidate_count": 1,
+      "baseline": {
+        "diameter_mm": 14.22,
+        "area_mm2": 143.17960000000002,
+        "measurement_satisfies_interval": true,
+        "identity_comparison": true,
+        "changed_image_pixels": 0,
+        "changed_target_mask_pixels": 0,
+        "source_finding_status": "present",
+        "slice": {
+          "path": "assets/source-576c2ac552e520b03ee9d6c6389f1e4c3fd6c5333b40d8945a21d51aa43edb79.npz",
+          "sha256": "576c2ac552e520b03ee9d6c6389f1e4c3fd6c5333b40d8945a21d51aa43edb79"
+        },
+        "overlay": {
+          "path": "assets/source-df3de24caa2ca6645b1179edbfd80e6ce0fd63694501319e11dd83f866fa45d9.png",
+          "sha256": "a56385727f58e03c87830c6f5b79e1cadc6c0bfcea7375adc46d6c4661250329"
+        },
+        "region_masks": {
+          "path": "assets/region-df3de24caa2ca6645b1179edbfd80e6ce0fd63694501319e11dd83f866fa45d9-99a86b92da4e643d6c2846b40285584f71853fd1e23c50af85ac88072fc59812.npz",
+          "sha256": "e63203e19fc2ae4fb6d42b9a5c7bce41a4cc86285e66b31fede4f5ffc4456068"
+        },
+        "display_window": [
+          -125,
+          125
+        ]
+      },
+      "effective_alpha": 0.0125,
+      "initial_microscale_radius_rc": [
+        1,
+        1
+      ],
+      "search_seconds": 0.0700592860002871,
+      "controls_rc": [
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          27
+        ],
+        [
+          5,
+          18
+        ],
+        [
+          19,
+          18
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          24
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          17,
+          24
+        ]
+      ],
+      "control_min_rc": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          24
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          21
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          14,
+          21
+        ]
+      ],
+      "control_max_rc": [
+        [
+          15,
+          12
+        ],
+        [
+          15,
+          30
+        ],
+        [
+          8,
+          21
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          10,
+          27
+        ],
+        [
+          20,
+          15
+        ],
+        [
+          20,
+          27
+        ]
+      ],
+      "proposal_counts": {
+        "proposals": 60,
+        "invalid_warp": 15,
+        "non_target_abnormal": 0,
+        "measured": 45,
+        "unchanged_image": 1,
+        "numeric_feasible": 26,
+        "target_interval_failed": 19
+      },
+      "invalid_warp_reasons": {
+        "deformation folds or collapses the image grid": 12,
+        "a moved control enters the fixed boundary or protected region": 2,
+        "control positions collide": 1
+      },
+      "prior_round_duplicates_excluded": 0,
+      "elapsed_seconds": 0.077551021000545
+    }
+  ],
+  "skipped": [
+    {
+      "tendency_id": "example-widen",
+      "material_id": "engine-02",
+      "reasons": [
+        "source_finding_absent"
+      ]
+    },
+    {
+      "tendency_id": "example-widen",
+      "material_id": "engine-03",
+      "reasons": [
+        "source_lesion_missing"
+      ]
+    },
+    {
+      "tendency_id": "example-preserve-size",
+      "material_id": "engine-01",
+      "reasons": [
+        "source_finding_absent"
+      ]
+    },
+    {
+      "tendency_id": "example-preserve-size",
+      "material_id": "engine-03",
+      "reasons": [
+        "source_lesion_missing"
+      ]
+    },
+    {
+      "tendency_id": "example-unavailable",
+      "material_id": "engine-01",
+      "reasons": [
+        "source_finding_absent"
+      ]
+    },
+    {
+      "tendency_id": "example-unavailable",
+      "material_id": "engine-02",
+      "reasons": [
+        "source_finding_absent"
+      ]
+    },
+    {
+      "tendency_id": "example-unavailable",
+      "material_id": "engine-03",
+      "reasons": [
+        "source_lesion_missing"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "b5c7d2adfb4266ea01b0426fc73438da16f7810f51620c3d4da570bb61fc07da",
+      "tendency_id": "example-widen",
+      "material_id": "engine-01",
+      "tendency": {
+        "id": "example-widen",
+        "version": "6432275799f6c382c9596b42bd33ae9dfc2b4d9eb071d5dd42d01d8fe9424860",
+        "source": {
+          "id": "example-widen",
+          "originalText": "将合成切片中已有病灶的最大轴位长径调至 17.6 至 19.0 毫米。",
+          "provenance": {
+            "kind": "engineering_example",
+            "reference": "T3 合成切片与计数用例"
+          }
+        },
+        "original_text": "将合成切片中已有病灶的最大轴位长径调至 17.6 至 19.0 毫米。",
+        "adopted_text": "将合成切片中已有病灶的最大轴位长径调至 17.6 至 19.0 毫米。",
+        "rules": [
+          {
+            "id": "example-widen-diameter",
+            "kind": "measurement_range",
+            "metric": "max_axial_diameter",
+            "interval": {
+              "lower": 17.6,
+              "upper": 19.0,
+              "unit": "mm",
+              "closed": true
+            },
+            "tendencyId": "example-widen",
+            "tendencyVersion": "6432275799f6c382c9596b42bd33ae9dfc2b4d9eb071d5dd42d01d8fe9424860",
+            "schemaVersion": "t3-example-rules-1",
+            "engineeringOnly": true
+          }
+        ],
+        "t4_review_rule_ids": []
+      },
+      "binding": {
+        "task_id": "t3-engineering-2026-11-24",
+        "config_id": "t3-engineering-2026-11-24",
+        "config_revision": 1,
+        "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+        "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+        "model_version": "t3-example-rules-1",
+        "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b"
+      },
+      "engineering_only": true,
+      "batch_id": "two-round-engineering",
+      "round_id": "replenishment",
+      "run_id": "4658f25485ccf6642db28af6079fce8ef9fabafda811b85661989e4bc974dd7a",
+      "original": {
+        "slice": {
+          "path": "assets/source-77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4.npz",
+          "sha256": "77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4"
+        },
+        "overlay": {
+          "path": "assets/source-3ce1e70ff57f629d473cb5c4b7d9d537a3e791b0d02636e3a8756fa4c4948f1d.png",
+          "sha256": "b2069da8f5e26eef807a2ef534419f7fbcb8bc1aa6ca5c5df9461f5336cc61e9"
+        },
+        "description": "合成轴位 CT 工程输入。",
+        "material_kind": "synthetic",
+        "provenance": null,
+        "t2_reference": null,
+        "sha256": "77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4"
+      },
+      "candidate": {
+        "slice": {
+          "path": "assets/b5c7d2adfb4266ea01b0426fc73438da16f7810f51620c3d4da570bb61fc07da.npz",
+          "sha256": "ac0c9d584508efb618a14d1f8326ea88d4e15a0a9666abd6997364a76389275d"
+        },
+        "overlay": {
+          "path": "assets/b5c7d2adfb4266ea01b0426fc73438da16f7810f51620c3d4da570bb61fc07da.png",
+          "sha256": "e8dfe239de9ccc5a2f191962f96402b8f28d69fa01ea6300f8dc3ac70328c72f"
+        },
+        "content_sha256": "3a05b3da44651a9875531b07c9ed9eff04e0771a5e33ae6d7430252aa08e4c74"
+      },
+      "allowed_region": {
+        "path": "assets/region-3ce1e70ff57f629d473cb5c4b7d9d537a3e791b0d02636e3a8756fa4c4948f1d-d75c4a97269535f9a1861aafb22ddb0092f23e9ce856eb9c21f147f4806f0de5.npz",
+        "sha256": "42957db6a453a479314ba7101c4068754c9c977320037a9b1236299fdb9c9294"
+      },
+      "display_window": [
+        -125,
+        125
+      ],
+      "lesion": {
+        "id": "engine-01-lesion-1",
+        "source_label": 1,
+        "candidate_label": 1,
+        "localization_source": "合成影像构造时的二维轮廓标签",
+        "source_finding": {
+          "status": "present",
+          "basis": "合成切片构造时已逐灶指定。"
+        },
+        "spacing_mm": [
+          0.84,
+          0.75
+        ],
+        "source_diameter_mm": 16.5,
+        "candidate_diameter_mm": 18.322707223551873,
+        "source_area_mm2": 183.32999999999998,
+        "candidate_area_mm2": 190.89
+      },
+      "method": {
+        "name": "hybrid",
+        "parameters": {
+          "budget": 60,
+          "population_size": 10,
+          "alpha": null,
+          "top_k": 2,
+          "n_controls": 8,
+          "max_displacement_px": 3,
+          "margin_px": 6
+        },
+        "seed": 37,
+        "effective_alpha": 0.0125,
+        "initial_microscale_radius_rc": [
+          1,
+          1
+        ],
+        "controls_rc": [
+          [
+            36,
+            28
+          ],
+          [
+            36,
+            50
+          ],
+          [
+            28,
+            39
+          ],
+          [
+            44,
+            39
+          ],
+          [
+            30,
+            32
+          ],
+          [
+            30,
+            46
+          ],
+          [
+            42,
+            32
+          ],
+          [
+            42,
+            46
+          ]
+        ],
+        "candidate_controls_rc": [
+          [
+            34,
+            28
+          ],
+          [
+            36,
+            47
+          ],
+          [
+            26,
+            42
+          ],
+          [
+            43,
+            40
+          ],
+          [
+            29,
+            31
+          ],
+          [
+            31,
+            47
+          ],
+          [
+            44,
+            31
+          ],
+          [
+            40,
+            45
+          ]
+        ],
+        "control_min_rc": [
+          [
+            33,
+            25
+          ],
+          [
+            33,
+            47
+          ],
+          [
+            25,
+            36
+          ],
+          [
+            41,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            27,
+            43
+          ],
+          [
+            39,
+            29
+          ],
+          [
+            39,
+            43
+          ]
+        ],
+        "control_max_rc": [
+          [
+            39,
+            31
+          ],
+          [
+            39,
+            53
+          ],
+          [
+            31,
+            42
+          ],
+          [
+            47,
+            42
+          ],
+          [
+            33,
+            35
+          ],
+          [
+            33,
+            49
+          ],
+          [
+            45,
+            35
+          ],
+          [
+            45,
+            49
+          ]
+        ],
+        "objective": -0.022707223551872602,
+        "violation": 0.0,
+        "evaluations": 60
+      },
+      "changes": {
+        "changed_image_pixels": 770,
+        "changed_target_mask_pixels": 78,
+        "outside_allowed_image_pixels": 0,
+        "outside_allowed_mask_pixels": 0,
+        "protected_image_pixels": 0,
+        "target_overlap_protected_pixels": 0,
+        "long_diameter_delta_mm": 1.8227072235518733
+      },
+      "counts": {
+        "candidates": 1,
+        "changed_candidates": 1
+      },
+      "unchanged": false,
+      "qualification": {
+        "quantitative": "pass",
+        "independent_review": "pending",
+        "unverified_qualitative_or_batch_rules": []
+      }
+    },
+    {
+      "candidate_id": "6d575dd9d31558c4b00b6b82bece59e916ee909f802112c9aa53e1e1ed1095ea",
+      "tendency_id": "example-widen",
+      "material_id": "engine-01",
+      "tendency": {
+        "id": "example-widen",
+        "version": "6432275799f6c382c9596b42bd33ae9dfc2b4d9eb071d5dd42d01d8fe9424860",
+        "source": {
+          "id": "example-widen",
+          "originalText": "将合成切片中已有病灶的最大轴位长径调至 17.6 至 19.0 毫米。",
+          "provenance": {
+            "kind": "engineering_example",
+            "reference": "T3 合成切片与计数用例"
+          }
+        },
+        "original_text": "将合成切片中已有病灶的最大轴位长径调至 17.6 至 19.0 毫米。",
+        "adopted_text": "将合成切片中已有病灶的最大轴位长径调至 17.6 至 19.0 毫米。",
+        "rules": [
+          {
+            "id": "example-widen-diameter",
+            "kind": "measurement_range",
+            "metric": "max_axial_diameter",
+            "interval": {
+              "lower": 17.6,
+              "upper": 19.0,
+              "unit": "mm",
+              "closed": true
+            },
+            "tendencyId": "example-widen",
+            "tendencyVersion": "6432275799f6c382c9596b42bd33ae9dfc2b4d9eb071d5dd42d01d8fe9424860",
+            "schemaVersion": "t3-example-rules-1",
+            "engineeringOnly": true
+          }
+        ],
+        "t4_review_rule_ids": []
+      },
+      "binding": {
+        "task_id": "t3-engineering-2026-11-24",
+        "config_id": "t3-engineering-2026-11-24",
+        "config_revision": 1,
+        "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+        "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+        "model_version": "t3-example-rules-1",
+        "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b"
+      },
+      "engineering_only": true,
+      "batch_id": "two-round-engineering",
+      "round_id": "replenishment",
+      "run_id": "4658f25485ccf6642db28af6079fce8ef9fabafda811b85661989e4bc974dd7a",
+      "original": {
+        "slice": {
+          "path": "assets/source-77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4.npz",
+          "sha256": "77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4"
+        },
+        "overlay": {
+          "path": "assets/source-3ce1e70ff57f629d473cb5c4b7d9d537a3e791b0d02636e3a8756fa4c4948f1d.png",
+          "sha256": "b2069da8f5e26eef807a2ef534419f7fbcb8bc1aa6ca5c5df9461f5336cc61e9"
+        },
+        "description": "合成轴位 CT 工程输入。",
+        "material_kind": "synthetic",
+        "provenance": null,
+        "t2_reference": null,
+        "sha256": "77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4"
+      },
+      "candidate": {
+        "slice": {
+          "path": "assets/6d575dd9d31558c4b00b6b82bece59e916ee909f802112c9aa53e1e1ed1095ea.npz",
+          "sha256": "39e7417af957049ecc3f8d0a8b3040b01e8ff6be5089a4cdf6e12dc94e4f9b8a"
+        },
+        "overlay": {
+          "path": "assets/6d575dd9d31558c4b00b6b82bece59e916ee909f802112c9aa53e1e1ed1095ea.png",
+          "sha256": "81f6aebb351815f958fa5fa01d5acef208211f6f05c59d69e4b087a7d89ebe56"
+        },
+        "content_sha256": "2d038a1d9f558a76f39ea8e9dcd6999acdea25337613c540aa7049c52bc02aee"
+      },
+      "allowed_region": {
+        "path": "assets/region-3ce1e70ff57f629d473cb5c4b7d9d537a3e791b0d02636e3a8756fa4c4948f1d-d75c4a97269535f9a1861aafb22ddb0092f23e9ce856eb9c21f147f4806f0de5.npz",
+        "sha256": "42957db6a453a479314ba7101c4068754c9c977320037a9b1236299fdb9c9294"
+      },
+      "display_window": [
+        -125,
+        125
+      ],
+      "lesion": {
+        "id": "engine-01-lesion-1",
+        "source_label": 1,
+        "candidate_label": 1,
+        "localization_source": "合成影像构造时的二维轮廓标签",
+        "source_finding": {
+          "status": "present",
+          "basis": "合成切片构造时已逐灶指定。"
+        },
+        "spacing_mm": [
+          0.84,
+          0.75
+        ],
+        "source_diameter_mm": 16.5,
+        "candidate_diameter_mm": 18.2246234529002,
+        "source_area_mm2": 183.32999999999998,
+        "candidate_area_mm2": 212.31
+      },
+      "method": {
+        "name": "hybrid",
+        "parameters": {
+          "budget": 60,
+          "population_size": 10,
+          "alpha": null,
+          "top_k": 2,
+          "n_controls": 8,
+          "max_displacement_px": 3,
+          "margin_px": 6
+        },
+        "seed": 37,
+        "effective_alpha": 0.0125,
+        "initial_microscale_radius_rc": [
+          1,
+          1
+        ],
+        "controls_rc": [
+          [
+            36,
+            28
+          ],
+          [
+            36,
+            50
+          ],
+          [
+            28,
+            39
+          ],
+          [
+            44,
+            39
+          ],
+          [
+            30,
+            32
+          ],
+          [
+            30,
+            46
+          ],
+          [
+            42,
+            32
+          ],
+          [
+            42,
+            46
+          ]
+        ],
+        "candidate_controls_rc": [
+          [
+            38,
+            25
+          ],
+          [
+            36,
+            47
+          ],
+          [
+            26,
+            41
+          ],
+          [
+            44,
+            38
+          ],
+          [
+            28,
+            33
+          ],
+          [
+            29,
+            46
+          ],
+          [
+            44,
+            34
+          ],
+          [
+            41,
+            48
+          ]
+        ],
+        "control_min_rc": [
+          [
+            33,
+            25
+          ],
+          [
+            33,
+            47
+          ],
+          [
+            25,
+            36
+          ],
+          [
+            41,
+            36
+          ],
+          [
+            27,
+            29
+          ],
+          [
+            27,
+            43
+          ],
+          [
+            39,
+            29
+          ],
+          [
+            39,
+            43
+          ]
+        ],
+        "control_max_rc": [
+          [
+            39,
+            31
+          ],
+          [
+            39,
+            53
+          ],
+          [
+            31,
+            42
+          ],
+          [
+            47,
+            42
+          ],
+          [
+            33,
+            35
+          ],
+          [
+            33,
+            49
+          ],
+          [
+            45,
+            35
+          ],
+          [
+            45,
+            49
+          ]
+        ],
+        "objective": -0.07537654709980046,
+        "violation": 0.0,
+        "evaluations": 60
+      },
+      "changes": {
+        "changed_image_pixels": 770,
+        "changed_target_mask_pixels": 70,
+        "outside_allowed_image_pixels": 0,
+        "outside_allowed_mask_pixels": 0,
+        "protected_image_pixels": 0,
+        "target_overlap_protected_pixels": 0,
+        "long_diameter_delta_mm": 1.7246234529002002
+      },
+      "counts": {
+        "candidates": 1,
+        "changed_candidates": 1
+      },
+      "unchanged": false,
+      "qualification": {
+        "quantitative": "pass",
+        "independent_review": "pending",
+        "unverified_qualitative_or_batch_rules": []
+      }
+    },
+    {
+      "candidate_id": "a173b3a0948c90329e11e91f7fb37535d25184f0e2ad6acc7eafde51c3d8a5d7",
+      "tendency_id": "example-preserve-size",
+      "material_id": "engine-02",
+      "tendency": {
+        "id": "example-preserve-size",
+        "version": "225d3596379ffc1e283bf95b5d2448b0455e56102c315471d5d2e4d0dcc06122",
+        "source": {
+          "id": "example-preserve-size",
+          "originalText": "将合成切片中已有的第二类示例病灶最大轴位长径保持在 13.2 至 15.2 毫米。",
+          "provenance": {
+            "kind": "engineering_example",
+            "reference": "T3 合成切片与计数用例"
+          }
+        },
+        "original_text": "将合成切片中已有的第二类示例病灶最大轴位长径保持在 13.2 至 15.2 毫米。",
+        "adopted_text": "将合成切片中已有的第二类示例病灶最大轴位长径保持在 13.2 至 15.2 毫米。",
+        "rules": [
+          {
+            "id": "example-preserve-size-diameter",
+            "kind": "measurement_range",
+            "metric": "max_axial_diameter",
+            "interval": {
+              "lower": 13.2,
+              "upper": 15.2,
+              "unit": "mm",
+              "closed": true
+            },
+            "tendencyId": "example-preserve-size",
+            "tendencyVersion": "225d3596379ffc1e283bf95b5d2448b0455e56102c315471d5d2e4d0dcc06122",
+            "schemaVersion": "t3-example-rules-1",
+            "engineeringOnly": true
+          }
+        ],
+        "t4_review_rule_ids": []
+      },
+      "binding": {
+        "task_id": "t3-engineering-2026-11-24",
+        "config_id": "t3-engineering-2026-11-24",
+        "config_revision": 1,
+        "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+        "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+        "model_version": "t3-example-rules-1",
+        "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b"
+      },
+      "engineering_only": true,
+      "batch_id": "two-round-engineering",
+      "round_id": "replenishment",
+      "run_id": "8c6506d590aec0ba1391ead5a097b5adca8d2a75e3d7f1d0a13db29fdd973911",
+      "original": {
+        "slice": {
+          "path": "assets/source-576c2ac552e520b03ee9d6c6389f1e4c3fd6c5333b40d8945a21d51aa43edb79.npz",
+          "sha256": "576c2ac552e520b03ee9d6c6389f1e4c3fd6c5333b40d8945a21d51aa43edb79"
+        },
+        "overlay": {
+          "path": "assets/source-df3de24caa2ca6645b1179edbfd80e6ce0fd63694501319e11dd83f866fa45d9.png",
+          "sha256": "a56385727f58e03c87830c6f5b79e1cadc6c0bfcea7375adc46d6c4661250329"
+        },
+        "description": "合成轴位 CT 工程输入。",
+        "material_kind": "synthetic",
+        "provenance": null,
+        "t2_reference": null,
+        "sha256": "576c2ac552e520b03ee9d6c6389f1e4c3fd6c5333b40d8945a21d51aa43edb79"
+      },
+      "candidate": {
+        "slice": {
+          "path": "assets/a173b3a0948c90329e11e91f7fb37535d25184f0e2ad6acc7eafde51c3d8a5d7.npz",
+          "sha256": "0f815189b1bc57791c83a69bb23fe00655725aba99f8587aed467debc7b533d7"
+        },
+        "overlay": {
+          "path": "assets/a173b3a0948c90329e11e91f7fb37535d25184f0e2ad6acc7eafde51c3d8a5d7.png",
+          "sha256": "69b5ddfec258519da7c52c205dfec36a2d1b2c8653e960a72ed2a83102d84185"
+        },
+        "content_sha256": "093078d757b52f59631e5835544fd8f3d63c52ac611b4c266f0005de8bae88af"
+      },
+      "allowed_region": {
+        "path": "assets/region-df3de24caa2ca6645b1179edbfd80e6ce0fd63694501319e11dd83f866fa45d9-99a86b92da4e643d6c2846b40285584f71853fd1e23c50af85ac88072fc59812.npz",
+        "sha256": "e63203e19fc2ae4fb6d42b9a5c7bce41a4cc86285e66b31fede4f5ffc4456068"
+      },
+      "display_window": [
+        -125,
+        125
+      ],
+      "lesion": {
+        "id": "engine-02-lesion-1",
+        "source_label": 1,
+        "candidate_label": 1,
+        "localization_source": "合成影像构造时的二维轮廓标签",
+        "source_finding": {
+          "status": "present",
+          "basis": "合成切片构造时已逐灶指定。"
+        },
+        "spacing_mm": [
+          0.92,
+          0.79
+        ],
+        "source_diameter_mm": 14.22,
+        "candidate_diameter_mm": 14.195946604576955,
+        "source_area_mm2": 143.17960000000002,
+        "candidate_area_mm2": 147.54040000000003
+      },
+      "method": {
+        "name": "hybrid",
+        "parameters": {
+          "budget": 60,
+          "population_size": 10,
+          "alpha": null,
+          "top_k": 1,
+          "n_controls": 8,
+          "max_displacement_px": 3,
+          "margin_px": 6
+        },
+        "seed": 37,
+        "effective_alpha": 0.0125,
+        "initial_microscale_radius_rc": [
+          1,
+          1
+        ],
+        "controls_rc": [
+          [
+            12,
+            9
+          ],
+          [
+            12,
+            27
+          ],
+          [
+            5,
+            18
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            17,
+            24
+          ]
+        ],
+        "candidate_controls_rc": [
+          [
+            11,
+            9
+          ],
+          [
+            12,
+            26
+          ],
+          [
+            5,
+            16
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            18,
+            12
+          ],
+          [
+            18,
+            24
+          ]
+        ],
+        "control_min_rc": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            24
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            14,
+            21
+          ]
+        ],
+        "control_max_rc": [
+          [
+            15,
+            12
+          ],
+          [
+            15,
+            30
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            22,
+            21
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            20,
+            27
+          ]
+        ],
+        "objective": -0.0040533954230443925,
+        "violation": 0.0,
+        "evaluations": 60
+      },
+      "changes": {
+        "changed_image_pixels": 626,
+        "changed_target_mask_pixels": 34,
+        "outside_allowed_image_pixels": 0,
+        "outside_allowed_mask_pixels": 0,
+        "protected_image_pixels": 0,
+        "target_overlap_protected_pixels": 0,
+        "long_diameter_delta_mm": -0.024053395423045743
+      },
+      "counts": {
+        "candidates": 1,
+        "changed_candidates": 1
+      },
+      "unchanged": false,
+      "qualification": {
+        "quantitative": "pass",
+        "independent_review": "pending",
+        "unverified_qualitative_or_batch_rules": []
+      }
+    }
+  ],
+  "rule_source": {
+    "path": "rules/engineering_example-c21bf4374478371694d8201001867c2d333e8b4b8692d85c378a4feeba594660.json",
+    "sha256": "c21bf4374478371694d8201001867c2d333e8b4b8692d85c378a4feeba594660"
+  },
+  "requested_candidate_count": 4,
+  "allocated_candidate_count": 3
+}

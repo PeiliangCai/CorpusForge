@@ -1,0 +1,25 @@
+{
+  "schema_version": "t3-msd-applicability-replay-1",
+  "same_output_replay_artifact_sha256": {
+    "applicability.json": "a9c02c58bd8cf077a819191cd932d7162b03aa48c2b5137d71b56f6217250c28",
+    "materials.json": "46ffb1501837b8db02a039666d6d4da52d70b0f80fbb1da6e877918531034f91",
+    "diameter-control/rounds/4f1cf8d86a66caf554db9ac6/manifest.json": "b00ae8cdd509e3e74f9ac126aa4bfca898f264ec2bb92c1ee94b897c38dc3293",
+    "diameter-control/status.json": "c5e526db28042669c495317708eb9d7fd0abea8818594e711fb271aff6e28247",
+    "diameter-control/readback.json": "6d0067f772d42c3bbf718e7401ec299f8f672590ec0113404792dd89e0c06581",
+    "diameter-control/rules.json": "b3c8d462803268a49d86c52dfe11ceedb7d7015cb319cadd82b30817bf6105bc",
+    "location-unverified/rounds/4f1cf8d86a66caf554db9ac6/manifest.json": "684a94d84928b0e76f353af905e1d98adeb8bcd6466e3ccb60b4315f8d841624",
+    "location-unverified/status.json": "07343194741fc3d8ac80257df506ce49e35b60e7e2a4f9f7987acd6394f30d47",
+    "location-unverified/readback.json": "b255904548db6f57b8f9bd1710e995324c00d4f4966c332fdd9847b821f9cf62",
+    "location-unverified/rules.json": "3a68062e4780e5dc28a30e76797bdc911599ae638397442114affe94acf75397"
+  },
+  "fresh_output_matches": [
+    "binding",
+    "run identifiers",
+    "evaluation counts and dispositions",
+    "candidate identifiers and content digests",
+    "independent numerical and spatial readback",
+    "per-material skips and observation basis",
+    "batch tendency outcomes and stop reasons"
+  ],
+  "input_source_manifest_slice_and_provenance_hashes_preserved": true
+}

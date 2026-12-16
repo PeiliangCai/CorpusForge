@@ -1,0 +1,19 @@
+{
+  "schema_version": "t3-localization-approval-1",
+  "purpose": "dispatch",
+  "review_record_ref": "controlled-negative-runtime-check",
+  "scope": {
+    "dataset": "msd-task10-colon",
+    "cancer_type": "colon",
+    "modality": "CT",
+    "scope": "single_axial_slice"
+  },
+  "model": {
+    "path": "../../model/model.json",
+    "sha256": "87ca07853c012fe4558308556cd59a516a955a8c261daf38be0ddabc882401c5"
+  },
+  "evaluation": {
+    "path": "../../evaluation.json",
+    "sha256": "29632230c47fe2d16a06e2cd0accfdee833a7b26d2fd9c6f255299c4c6e527da"
+  }
+}

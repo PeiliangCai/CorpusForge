@@ -1,0 +1,16 @@
+{
+  "schema_version": "t3-materials-1",
+  "materials": [
+    {
+      "id": "colon_207-no-annotation-axial-43",
+      "slice": "slice.npz",
+      "material_kind": "annotated_axial_ct",
+      "scope": "single_axial_slice",
+      "modality": "CT",
+      "provenance": "source.json",
+      "annotation_source": "MSD Task10_Colon",
+      "original_description": "该轴位层的 MSD Task10_Colon 来源标签全部为 0。此记录只描述数据集在这一层的标注范围。",
+      "lesions": []
+    }
+  ]
+}

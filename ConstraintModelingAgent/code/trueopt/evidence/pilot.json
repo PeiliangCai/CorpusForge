@@ -1,0 +1,815 @@
+{
+  "upstream": {
+    "release": "v1.0.0-deploy-no-mcp",
+    "packageDate": "2026-09-29",
+    "modelingAgent": "@earendil-works/pi-modeling-agent@1.0.0",
+    "archive": "trueopt-v1.0.0-deploy-no-mcp-20260929-133402.zip",
+    "sha256": "1c841210041dd4e2d2c501d6032bb4b9515bddc590f207507260b266e18b9d12",
+    "typebox": "1.3.27"
+  },
+  "runtime": {
+    "node": "v26.13.1"
+  },
+  "deterministicValidationAndCompilation": true,
+  "cases": [
+    {
+      "caseId": "f09-a05-acceptance-counts",
+      "version": "80654956f0d368da8354e42fa19d3d2e701afb5ff8d8f0ef74b7c057220f0c78",
+      "modelHash": "8c64995819f0796c95a0650c0e6ebd8a8e905659a7e193749379a415621dbdee",
+      "artifactId": "8c64995819f0796c",
+      "requirementRevision": "2026-11-21",
+      "ruleRevision": "f09-count-v1",
+      "evidenceIds": [
+        "F09",
+        "A05"
+      ],
+      "diagnostics": [],
+      "assessment": {
+        "status": "candidate_limit_reached",
+        "diagnostics": [],
+        "cumulativeCandidates": 130,
+        "cumulativeSelected": 98,
+        "shortfall": 2,
+        "remainingCandidateAllowance": 0
+      },
+      "model": {
+        "constraints": [
+          {
+            "forEach": [],
+            "id": "cumulativeCandidateLimit",
+            "left": "generatedTotal",
+            "relation": "le",
+            "right": "limitRef"
+          },
+          {
+            "forEach": [
+              {
+                "name": "r",
+                "setId": "rounds"
+              }
+            ],
+            "id": "roundSelectionBound",
+            "left": "selectedInRound",
+            "relation": "le",
+            "right": "generatedInRound"
+          },
+          {
+            "forEach": [],
+            "id": "deliveryShortfall",
+            "left": "selectedPlusShortfall",
+            "relation": "ge",
+            "right": "targetRef"
+          }
+        ],
+        "data": [
+          {
+            "forEach": [],
+            "id": "targetData",
+            "targetIndices": [],
+            "targetSymbolId": "target",
+            "value": "targetCount"
+          },
+          {
+            "forEach": [],
+            "id": "limitData",
+            "targetIndices": [],
+            "targetSymbolId": "candidateLimit",
+            "value": "limit"
+          },
+          {
+            "forEach": [],
+            "id": "selectedData1",
+            "targetIndices": [
+              "round1"
+            ],
+            "targetSymbolId": "qualifiedSelected",
+            "value": "selected1"
+          },
+          {
+            "forEach": [],
+            "id": "selectedData2",
+            "targetIndices": [
+              "round2"
+            ],
+            "targetSymbolId": "qualifiedSelected",
+            "value": "selected2"
+          }
+        ],
+        "expressions": [
+          {
+            "id": "zero",
+            "kind": "number",
+            "value": "0"
+          },
+          {
+            "id": "one",
+            "kind": "number",
+            "value": "1"
+          },
+          {
+            "id": "roundCount",
+            "kind": "number",
+            "value": "2"
+          },
+          {
+            "id": "targetCount",
+            "kind": "number",
+            "value": "100"
+          },
+          {
+            "id": "limit",
+            "kind": "number",
+            "value": "130"
+          },
+          {
+            "id": "r",
+            "kind": "index",
+            "name": "r"
+          },
+          {
+            "id": "targetRef",
+            "indices": [],
+            "kind": "symbol",
+            "symbolId": "target"
+          },
+          {
+            "id": "limitRef",
+            "indices": [],
+            "kind": "symbol",
+            "symbolId": "candidateLimit"
+          },
+          {
+            "id": "shortfallRef",
+            "indices": [],
+            "kind": "symbol",
+            "symbolId": "shortfall"
+          },
+          {
+            "id": "generatedInRound",
+            "indices": [
+              "r"
+            ],
+            "kind": "symbol",
+            "symbolId": "generated"
+          },
+          {
+            "id": "selectedInRound",
+            "indices": [
+              "r"
+            ],
+            "kind": "symbol",
+            "symbolId": "qualifiedSelected"
+          },
+          {
+            "binder": {
+              "name": "r",
+              "setId": "rounds"
+            },
+            "body": "generatedInRound",
+            "id": "generatedTotal",
+            "kind": "sum"
+          },
+          {
+            "binder": {
+              "name": "r",
+              "setId": "rounds"
+            },
+            "body": "selectedInRound",
+            "id": "selectedTotal",
+            "kind": "sum"
+          },
+          {
+            "id": "selectedPlusShortfall",
+            "kind": "add",
+            "left": "selectedTotal",
+            "right": "shortfallRef"
+          },
+          {
+            "id": "round1",
+            "kind": "number",
+            "value": "1"
+          },
+          {
+            "id": "selected1",
+            "kind": "number",
+            "value": "80"
+          },
+          {
+            "id": "round2",
+            "kind": "number",
+            "value": "2"
+          },
+          {
+            "id": "selected2",
+            "kind": "number",
+            "value": "18"
+          }
+        ],
+        "mode": "instance",
+        "objective": {
+          "expression": "shortfallRef",
+          "sense": "min"
+        },
+        "parameters": [
+          {
+            "id": "target",
+            "indices": [],
+            "latex": "T",
+            "unit": "pair"
+          },
+          {
+            "id": "candidateLimit",
+            "indices": [],
+            "latex": "C",
+            "unit": "candidate"
+          },
+          {
+            "id": "qualifiedSelected",
+            "indices": [
+              {
+                "name": "r",
+                "setId": "rounds"
+              }
+            ],
+            "latex": "s",
+            "unit": "pair"
+          }
+        ],
+        "schemaVersion": "0.6",
+        "sets": [
+          {
+            "id": "rounds",
+            "latex": "R",
+            "lower": "one",
+            "upper": "roundCount"
+          }
+        ],
+        "title": "F09 · 跨轮候选额度与交付缺口",
+        "variables": [
+          {
+            "domain": "integer",
+            "domainRationale": {
+              "evidence": "F09：每轮按候选份数计量。",
+              "kind": "indivisible_count"
+            },
+            "id": "generated",
+            "indices": [
+              {
+                "name": "r",
+                "setId": "rounds"
+              }
+            ],
+            "latex": "g",
+            "lower": "zero",
+            "unit": "candidate",
+            "upper": "limit"
+          },
+          {
+            "domain": "integer",
+            "domainRationale": {
+              "evidence": "F09：缺口按尚需的合格图文对数计量。",
+              "kind": "indivisible_count"
+            },
+            "id": "shortfall",
+            "indices": [],
+            "latex": "h",
+            "lower": "zero",
+            "unit": "pair",
+            "upper": "targetCount"
+          }
+        ],
+        "views": []
+      },
+      "latex": "\\begin{align}\n\\min && & h \\\\\n&& & g_{r} \\in \\mathbb{Z} && r=1,\\dots,2 \\\\\n&& & 0 \\le g_{r} \\le 130 && r=1,\\dots,2 \\\\\n&& & h \\in \\mathbb{Z} \\\\\n&& & 0 \\le h \\le 100 \\\\\n&& & \\sum_{r=1}^{2} g_{r} \\le C \\\\\n&& & s_{r} \\le g_{r} && r=1,\\dots,2 \\\\\n&& & \\sum_{r=1}^{2} s_{r} + h \\ge T \\\\\n\\end{align}\n\\begin{align}\n&& & T = 100 \\\\\n&& & C = 130 \\\\\n&& & s_{1} = 80 \\\\\n&& & s_{2} = 18 \\\\\n\\end{align}\n"
+    },
+    {
+      "caseId": "med03-lesion-size-template",
+      "version": "cdd1749e1944040e0beaa4f74caf8d2d33e78992284b6a6c3be50847bb59fa6c",
+      "modelHash": "ecfd1f636a079f302eb7174bc5f36ef174941f51dfbeaf26fc2b40e730090398",
+      "artifactId": "ecfd1f636a079f30",
+      "requirementRevision": "pilot-1",
+      "ruleRevision": "pilot-rule-1",
+      "evidenceIds": [
+        "MED03-report-size"
+      ],
+      "diagnostics": [
+        {
+          "code": "no_objective",
+          "message": "Model has no objective and will be treated as a constraint satisfaction problem",
+          "path": "/objective",
+          "severity": "warning"
+        }
+      ],
+      "assessment": {
+        "status": "pending_confirmation_and_inputs",
+        "diagnostics": [
+          {
+            "severity": "error",
+            "code": "measurement_unconfirmed",
+            "path": "/requirementSnapshot/confirmationEventRef",
+            "message": "等待实际任务逐项确认。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_confirmed_interval",
+            "path": "/verificationRules/bounds",
+            "message": "任务需确认实际区间的两个端点。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_measurement_scope",
+            "path": "/verificationRules/measurement/scope",
+            "message": "待确认轴位切片及量测覆盖范围。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_source_image",
+            "path": "/verificationRules/measurement/sourceImageRef",
+            "message": "待提供参考影像。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_source_lesion_annotation",
+            "path": "/verificationRules/measurement/sourceAnnotationRef",
+            "message": "待提供源影像病灶标注。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_candidate_image",
+            "path": "/verificationRules/measurement/candidateImageRef",
+            "message": "待生成候选影像。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_candidate_lesion_annotation",
+            "path": "/verificationRules/measurement/candidateAnnotationRef",
+            "message": "待生成候选同病灶标注。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_physical_spacing",
+            "path": "/verificationRules/measurement/pixelSpacingMm",
+            "message": "待提供候选轴位像素的物理间距。"
+          }
+        ]
+      },
+      "model": {
+        "constraints": [
+          {
+            "forEach": [],
+            "id": "confirmedLowerBound",
+            "left": "aRef",
+            "relation": "le",
+            "right": "dRef"
+          },
+          {
+            "forEach": [],
+            "id": "confirmedUpperBound",
+            "left": "dRef",
+            "relation": "le",
+            "right": "bRef"
+          }
+        ],
+        "data": [],
+        "expressions": [
+          {
+            "id": "dRef",
+            "indices": [],
+            "kind": "symbol",
+            "symbolId": "observedDiameter"
+          },
+          {
+            "id": "aRef",
+            "indices": [],
+            "kind": "symbol",
+            "symbolId": "confirmedLower"
+          },
+          {
+            "id": "bRef",
+            "indices": [],
+            "kind": "symbol",
+            "symbolId": "confirmedUpper"
+          }
+        ],
+        "mode": "template",
+        "parameters": [
+          {
+            "id": "observedDiameter",
+            "indices": [],
+            "latex": "d",
+            "unit": "mm"
+          },
+          {
+            "id": "confirmedLower",
+            "indices": [],
+            "latex": "a",
+            "unit": "mm"
+          },
+          {
+            "id": "confirmedUpper",
+            "indices": [],
+            "latex": "b",
+            "unit": "mm"
+          }
+        ],
+        "schemaVersion": "0.6",
+        "sets": [],
+        "title": "MED03 · 候选病灶外部长径观测区间",
+        "variables": [],
+        "views": []
+      },
+      "latex": "\\begin{align}\n&& & a \\le d \\\\\n&& & d \\le b \\\\\n\\end{align}\n"
+    },
+    {
+      "caseId": "med03-lesion-size-template",
+      "version": "2ef8c109f8cb863e0245d893ccd1fd860128a9a9007b34c9986cf9f6460ccab6",
+      "modelHash": "ecfd1f636a079f302eb7174bc5f36ef174941f51dfbeaf26fc2b40e730090398",
+      "artifactId": "ecfd1f636a079f30",
+      "requirementRevision": "pilot-1",
+      "ruleRevision": "pilot-rule-2",
+      "evidenceIds": [
+        "MED03-report-size"
+      ],
+      "diagnostics": [
+        {
+          "code": "no_objective",
+          "message": "Model has no objective and will be treated as a constraint satisfaction problem",
+          "path": "/objective",
+          "severity": "warning"
+        }
+      ],
+      "assessment": {
+        "status": "pending_confirmation_and_inputs",
+        "diagnostics": [
+          {
+            "severity": "error",
+            "code": "measurement_unconfirmed",
+            "path": "/requirementSnapshot/confirmationEventRef",
+            "message": "等待实际任务逐项确认。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_confirmed_interval",
+            "path": "/verificationRules/bounds",
+            "message": "任务需确认实际区间的两个端点。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_measurement_scope",
+            "path": "/verificationRules/measurement/scope",
+            "message": "待确认轴位切片及量测覆盖范围。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_source_image",
+            "path": "/verificationRules/measurement/sourceImageRef",
+            "message": "待提供参考影像。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_source_lesion_annotation",
+            "path": "/verificationRules/measurement/sourceAnnotationRef",
+            "message": "待提供源影像病灶标注。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_candidate_image",
+            "path": "/verificationRules/measurement/candidateImageRef",
+            "message": "待生成候选影像。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_candidate_lesion_annotation",
+            "path": "/verificationRules/measurement/candidateAnnotationRef",
+            "message": "待生成候选同病灶标注。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_physical_spacing",
+            "path": "/verificationRules/measurement/pixelSpacingMm",
+            "message": "待提供候选轴位像素的物理间距。"
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "med03-lesion-size-template",
+      "version": "86a7e20a01dd3cfdf28a7930e46e9c79c4bec1d0e51131d1f7251ad4b8128ca0",
+      "modelHash": "ecfd1f636a079f302eb7174bc5f36ef174941f51dfbeaf26fc2b40e730090398",
+      "artifactId": "ecfd1f636a079f30",
+      "requirementRevision": "pilot-1",
+      "ruleRevision": "pilot-rule-2",
+      "evidenceIds": [
+        "MED03-report-size",
+        "T2-PLAN-measurement-example"
+      ],
+      "diagnostics": [
+        {
+          "code": "no_objective",
+          "message": "Model has no objective and will be treated as a constraint satisfaction problem",
+          "path": "/objective",
+          "severity": "warning"
+        }
+      ],
+      "assessment": {
+        "status": "pending_confirmation_and_inputs",
+        "diagnostics": [
+          {
+            "severity": "error",
+            "code": "measurement_unconfirmed",
+            "path": "/requirementSnapshot/confirmationEventRef",
+            "message": "等待实际任务逐项确认。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_confirmed_interval",
+            "path": "/verificationRules/bounds",
+            "message": "任务需确认实际区间的两个端点。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_measurement_scope",
+            "path": "/verificationRules/measurement/scope",
+            "message": "待确认轴位切片及量测覆盖范围。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_source_image",
+            "path": "/verificationRules/measurement/sourceImageRef",
+            "message": "待提供参考影像。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_source_lesion_annotation",
+            "path": "/verificationRules/measurement/sourceAnnotationRef",
+            "message": "待提供源影像病灶标注。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_candidate_image",
+            "path": "/verificationRules/measurement/candidateImageRef",
+            "message": "待生成候选影像。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_candidate_lesion_annotation",
+            "path": "/verificationRules/measurement/candidateAnnotationRef",
+            "message": "待生成候选同病灶标注。"
+          },
+          {
+            "severity": "error",
+            "code": "missing_physical_spacing",
+            "path": "/verificationRules/measurement/pixelSpacingMm",
+            "message": "待提供候选轴位像素的物理间距。"
+          }
+        ]
+      }
+    }
+  ],
+  "rawArchive": {
+    "sameModelHash": true,
+    "sameArtifactId": true,
+    "rawLoadReturnedRules": false,
+    "firstRuleRevision": "pilot-rule-1",
+    "ruleRevisionAfterSecondWriteToSameFile": "pilot-rule-2"
+  },
+  "t2Archive": {
+    "sameModelHash": true,
+    "sameArtifactId": true,
+    "distinctVersions": true,
+    "oldVersionReadBack": true,
+    "identicalRetryUsesOldVersion": true
+  },
+  "diagnostics": {
+    "schemaRejectsEmbeddedEvidence": {
+      "schemaValid": false,
+      "valid": false,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "schema_validation",
+          "path": "/evidence",
+          "message": "schema is false"
+        },
+        {
+          "severity": "error",
+          "code": "schema_validation",
+          "path": "/",
+          "message": "must not have additional properties"
+        }
+      ]
+    },
+    "unknownExpression": {
+      "schemaValid": true,
+      "valid": false,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "unknown_expression",
+          "message": "Expression missingExpression does not exist",
+          "path": "/constraints/0/right"
+        },
+        {
+          "severity": "error",
+          "code": "unknown_expression",
+          "message": "constraint:cumulativeCandidateLimit:right depends on an unresolved or cyclic expression reference",
+          "path": "/expressions/-1"
+        }
+      ]
+    },
+    "invertedSet": {
+      "schemaValid": true,
+      "valid": false,
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "empty_range",
+          "message": "Set rounds has lower bound greater than upper bound",
+          "path": "/sets/0"
+        }
+      ]
+    },
+    "invertedVariable": {
+      "schemaValid": true,
+      "valid": true,
+      "diagnostics": [],
+      "latex": "\\begin{align}\n\\min && & h \\\\\n&& & g_{r} \\in \\mathbb{Z} && r=1,\\dots,2 \\\\\n&& & 130 \\le g_{r} \\le 0 && r=1,\\dots,2 \\\\\n&& & h \\in \\mathbb{Z} \\\\\n&& & 0 \\le h \\le 100 \\\\\n&& & \\sum_{r=1}^{2} g_{r} \\le C \\\\\n&& & s_{r} \\le g_{r} && r=1,\\dots,2 \\\\\n&& & \\sum_{r=1}^{2} s_{r} + h \\ge T \\\\\n\\end{align}\n\\begin{align}\n&& & T = 100 \\\\\n&& & C = 130 \\\\\n&& & s_{1} = 80 \\\\\n&& & s_{2} = 18 \\\\\n\\end{align}\n",
+      "modelHash": "86721919c6b30f4e11bd877cd59d9d2c31886bd85e9255d66c3236580b4bd205"
+    },
+    "measurementInstanceWithoutData": {
+      "schemaValid": true,
+      "valid": false,
+      "diagnostics": [
+        {
+          "severity": "warning",
+          "code": "no_objective",
+          "message": "Model has no objective and will be treated as a constraint satisfaction problem",
+          "path": "/objective"
+        },
+        {
+          "severity": "error",
+          "code": "missing_parameter_data",
+          "message": "Instance is missing data for parameter observedDiameter",
+          "path": "/parameters/0"
+        },
+        {
+          "severity": "error",
+          "code": "missing_parameter_data",
+          "message": "Instance is missing data for parameter confirmedLower",
+          "path": "/parameters/1"
+        },
+        {
+          "severity": "error",
+          "code": "missing_parameter_data",
+          "message": "Instance is missing data for parameter confirmedUpper",
+          "path": "/parameters/2"
+        }
+      ]
+    },
+    "wrongMeasurementUnit": {
+      "upstream": {
+        "schemaValid": true,
+        "valid": true,
+        "diagnostics": [
+          {
+            "severity": "warning",
+            "code": "no_objective",
+            "message": "Model has no objective and will be treated as a constraint satisfaction problem",
+            "path": "/objective"
+          }
+        ],
+        "latex": "\\begin{align}\n&& & a \\le d \\\\\n&& & d \\le b \\\\\n\\end{align}\n",
+        "modelHash": "6cf964a374c7d56eb6e49c8dbe51bafb728373ac90e3be11bfeafe42236806cd"
+      },
+      "t2": [
+        {
+          "severity": "error",
+          "code": "measurement_unconfirmed",
+          "path": "/requirementSnapshot/confirmationEventRef",
+          "message": "等待实际任务逐项确认。"
+        },
+        {
+          "severity": "error",
+          "code": "invalid_measurement_unit",
+          "path": "/verificationRules/measurement/unit",
+          "message": "本示例的区间与测量值以毫米为单位。"
+        },
+        {
+          "severity": "error",
+          "code": "missing_confirmed_interval",
+          "path": "/verificationRules/bounds",
+          "message": "任务需确认实际区间的两个端点。"
+        },
+        {
+          "severity": "error",
+          "code": "missing_measurement_scope",
+          "path": "/verificationRules/measurement/scope",
+          "message": "待确认轴位切片及量测覆盖范围。"
+        },
+        {
+          "severity": "error",
+          "code": "missing_source_image",
+          "path": "/verificationRules/measurement/sourceImageRef",
+          "message": "待提供参考影像。"
+        },
+        {
+          "severity": "error",
+          "code": "missing_source_lesion_annotation",
+          "path": "/verificationRules/measurement/sourceAnnotationRef",
+          "message": "待提供源影像病灶标注。"
+        },
+        {
+          "severity": "error",
+          "code": "missing_candidate_image",
+          "path": "/verificationRules/measurement/candidateImageRef",
+          "message": "待生成候选影像。"
+        },
+        {
+          "severity": "error",
+          "code": "missing_candidate_lesion_annotation",
+          "path": "/verificationRules/measurement/candidateAnnotationRef",
+          "message": "待生成候选同病灶标注。"
+        },
+        {
+          "severity": "error",
+          "code": "missing_physical_spacing",
+          "path": "/verificationRules/measurement/pixelSpacingMm",
+          "message": "待提供候选轴位像素的物理间距。"
+        }
+      ]
+    },
+    "invertedMeasurementFixture": {
+      "inputKind": "synthetic_negative_test",
+      "bounds": {
+        "lowerMm": 2,
+        "upperMm": 1,
+        "inclusive": true
+      },
+      "t2": [
+        {
+          "severity": "error",
+          "code": "measurement_unconfirmed",
+          "path": "/requirementSnapshot/confirmationEventRef",
+          "message": "等待实际任务逐项确认。"
+        },
+        {
+          "severity": "error",
+          "code": "inverted_measurement_interval",
+          "path": "/verificationRules/bounds",
+          "message": "区间下界大于上界。"
+        },
+        {
+          "severity": "error",
+          "code": "missing_measurement_scope",
+          "path": "/verificationRules/measurement/scope",
+          "message": "待确认轴位切片及量测覆盖范围。"
+        },
+        {
+          "severity": "error",
+          "code": "missing_source_image",
+          "path": "/verificationRules/measurement/sourceImageRef",
+          "message": "待提供参考影像。"
+        },
+        {
+          "severity": "error",
+          "code": "missing_source_lesion_annotation",
+          "path": "/verificationRules/measurement/sourceAnnotationRef",
+          "message": "待提供源影像病灶标注。"
+        },
+        {
+          "severity": "error",
+          "code": "missing_candidate_image",
+          "path": "/verificationRules/measurement/candidateImageRef",
+          "message": "待生成候选影像。"
+        },
+        {
+          "severity": "error",
+          "code": "missing_candidate_lesion_annotation",
+          "path": "/verificationRules/measurement/candidateAnnotationRef",
+          "message": "待生成候选同病灶标注。"
+        },
+        {
+          "severity": "error",
+          "code": "missing_physical_spacing",
+          "path": "/verificationRules/measurement/pixelSpacingMm",
+          "message": "待提供候选轴位像素的物理间距。"
+        }
+      ]
+    },
+    "cumulativeCandidateLimitExceeded": {
+      "status": "invalid",
+      "diagnostics": [
+        {
+          "severity": "error",
+          "code": "candidate_limit_exceeded",
+          "path": "/rounds",
+          "message": "各轮候选累计超过本任务上限。"
+        }
+      ],
+      "cumulativeCandidates": 131,
+      "cumulativeSelected": 98,
+      "shortfall": 2,
+      "remainingCandidateAllowance": -1
+    }
+  }
+}

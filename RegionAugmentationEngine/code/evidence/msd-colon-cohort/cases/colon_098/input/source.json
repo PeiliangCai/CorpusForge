@@ -1,0 +1,342 @@
+{
+  "dataset": "Medical Segmentation Decathlon, Task10_Colon",
+  "provider": "Memorial Sloan Kettering Cancer Center",
+  "official_release": "1.0 06/08/2018",
+  "official_registry": "https://registry.opendata.aws/msd/",
+  "citation": "Antonelli et al. The Medical Segmentation Decathlon. Nature Communications 13, 4128 (2022).",
+  "citation_url": "https://doi.org/10.1038/s41467-022-30695-9",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modifications": "从同网格体数据抽取一个轴位平面，CT 和标注同步转置及翻转。CT 保留输入强度精度。原二值分割转为连通分量编号，目标为 1。该切片派生数据沿用 CC BY-SA 4.0。",
+  "archive": {
+    "url": "https://msd-for-monai.s3.us-west-2.amazonaws.com/Task10_Colon.tar",
+    "etag": "\"6b639adce21b4e4fffc3b61ee5682559-745\"",
+    "version_id": "ex4QMP5cErA.m.bE_IPN8xacTja3qjd3",
+    "size_bytes": 6242760704,
+    "members": {
+      "dataset": {
+        "local_name": "dataset.json",
+        "member_name": "Task10_Colon/dataset.json",
+        "inclusive_byte_range": [
+          7680,
+          19804
+        ],
+        "size_bytes": 12125,
+        "sha256": "bd77b3c4c07e149b194f9ea969c7ba07a13cbaecd483b2bbb72b185799e3ff54",
+        "tar_header_byte_offset": 7168
+      },
+      "image": {
+        "local_name": "image-colon_098.nii.gz",
+        "member_name": "Task10_Colon/imagesTr/colon_098.nii.gz",
+        "inclusive_byte_range": [
+          2158973440,
+          2191441141
+        ],
+        "size_bytes": 32467702,
+        "sha256": "52fbd6be4e376e4f0cd34baed1bd1ce6c3770a41e92e980b185fe6f4dd70e8ec",
+        "tar_header_byte_offset": 2158972928
+      },
+      "label": {
+        "local_name": "label-colon_098.nii.gz",
+        "member_name": "Task10_Colon/labelsTr/colon_098.nii.gz",
+        "inclusive_byte_range": [
+          6228956160,
+          6229070338
+        ],
+        "size_bytes": 114179,
+        "sha256": "848d8a2dd6ebf9e55a380101fe8491c026e6a6e197e4cec3faf3d21a55cefc2a",
+        "tar_header_byte_offset": 6228955648
+      }
+    }
+  },
+  "case_id": "colon_098",
+  "case_number": 98,
+  "training_entry_zero_based_index": 4,
+  "training_entry": {
+    "image": "./imagesTr/colon_098.nii.gz",
+    "label": "./labelsTr/colon_098.nii.gz"
+  },
+  "slice": {
+    "path": "slice.npz",
+    "sha256": "bd5f947732e62347da9bf6a68ab05647bc3e21ec64943b7620c579c5079e5098",
+    "selection": "比较所有轴位层的正标注面积，取最大值，平局取 RAS 体素层索引较低者。选中层内取最大 8 连通分量，平局取输出行优先扫描较早者。",
+    "axial_index_zero_based": 28,
+    "maximum_area_tied_indices_zero_based": [
+      28
+    ],
+    "annotated_pixels": 2664,
+    "annotated_area_mm2": 1361.309135601076,
+    "component_sizes_in_label_order": [
+      2664
+    ],
+    "target_label": 1,
+    "protected_labels": [],
+    "source_shape_ijk": [
+      512,
+      512,
+      110
+    ],
+    "shape_rc": [
+      512,
+      512
+    ],
+    "nifti_xyz_unit": "mm",
+    "original_axis_codes_ijk": [
+      "R",
+      "A",
+      "S"
+    ],
+    "canonical_axis_codes_ijk": [
+      "R",
+      "A",
+      "S"
+    ],
+    "display_axis_codes_rck": [
+      "P",
+      "L",
+      "S"
+    ],
+    "source_spacing_mm_ijk": [
+      0.7148439884185791,
+      0.7148439884185791,
+      4.0
+    ],
+    "spacing_mm_rc": [
+      0.7148439884185791,
+      0.7148439884185791
+    ],
+    "source_image_voxel_to_ras_mm": [
+      [
+        0.7148439884185791,
+        0.0,
+        0.0,
+        -195.5852813720703
+      ],
+      [
+        0.0,
+        0.7148439884185791,
+        0.0,
+        -146.4852752685547
+      ],
+      [
+        0.0,
+        0.0,
+        4.0,
+        -513.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "source_label_voxel_to_ras_mm": [
+      [
+        0.7148439884185791,
+        0.0,
+        0.0,
+        -195.5852813720703
+      ],
+      [
+        0.0,
+        0.7148439884185791,
+        0.0,
+        -146.4852752685547
+      ],
+      [
+        0.0,
+        0.0,
+        4.0,
+        -513.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "source_affine_max_abs_difference": 0.0,
+    "source_transform_codes_qform_sform": {
+      "image": [
+        1,
+        1
+      ],
+      "label": [
+        1,
+        1
+      ]
+    },
+    "canonical_voxel_to_ras_mm": [
+      [
+        0.7148439884185791,
+        0.0,
+        0.0,
+        -195.5852813720703
+      ],
+      [
+        0.0,
+        0.7148439884185791,
+        0.0,
+        -146.4852752685547
+      ],
+      [
+        0.0,
+        0.0,
+        4.0,
+        -513.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "display_rck_to_original_ijk": [
+      [
+        0.0,
+        -1.0,
+        0.0,
+        511.0
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0,
+        511.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "display_rck_to_ras_mm": [
+      [
+        0.0,
+        -0.7148439884185791,
+        0.0,
+        169.6999967098236
+      ],
+      [
+        -0.7148439884185791,
+        0.0,
+        0.0,
+        218.80000281333923
+      ],
+      [
+        0.0,
+        0.0,
+        4.0,
+        -513.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "axial_position_ras_s_mm": -401.0,
+    "image_dtype": "float32",
+    "source_image_nifti_scaling": [
+      1.0,
+      0.0
+    ],
+    "image_intensity_range": [
+      -1024.0,
+      1073.0
+    ]
+  },
+  "baseline_measurement": {
+    "definition": "同一标注病灶二维外轮廓上任意两前景像素中心的最大欧氏距离，行列分别按毫米间距换算。",
+    "diameter_mm": 53.66569542042507,
+    "independent_method": "提取四邻域像素轮廓，穷举所有点对后以实际 RAS 毫米坐标复核最长点对。",
+    "independent_diameter_mm": 53.66569542042506,
+    "endpoint_world_distance_mm": 53.66569542042507,
+    "contour_pixels": 262,
+    "endpoints_rc": [
+      [
+        310,
+        279
+      ],
+      [
+        366,
+        229
+      ]
+    ],
+    "endpoints_original_ijk": [
+      [
+        232,
+        201,
+        28
+      ],
+      [
+        282,
+        145,
+        28
+      ]
+    ],
+    "endpoints_ras_mm": [
+      [
+        -29.74147605895996,
+        -2.801633596420288,
+        -401.0
+      ],
+      [
+        6.000723361968994,
+        -42.83289694786072,
+        -401.0
+      ]
+    ]
+  },
+  "prespecified_comparison": {
+    "purpose": "固定真实病例轴位层的三法工程对照。区间和搜索参数在运行搜索前设定。",
+    "closed_interval_mm": [
+      54.16569542042507,
+      55.66569542042507
+    ],
+    "interval_from_baseline_increment_mm": [
+      0.5,
+      2.0
+    ],
+    "methods": [
+      "mhoa",
+      "mscea",
+      "hybrid"
+    ],
+    "includes_identity_control": true,
+    "evaluations_per_method_seed": 60,
+    "population_size": 10,
+    "top_k_per_method_seed": 1,
+    "seeds": [
+      11,
+      23,
+      37
+    ],
+    "n_controls": 8,
+    "max_displacement_px_per_axis": 3,
+    "margin_px": 6,
+    "mscea_hybrid_initial_radius_px": 1,
+    "mscea_hybrid_alpha": 0.001953125,
+    "alpha_normalization_canvas_px_rc": [
+      512,
+      512
+    ],
+    "alpha_reason": "沿用首例预设 α=1/512，512×512 输入的两轴初始半径均为 1 像素，每轴硬界为 3 像素。",
+    "numeric_threads": {
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1
+    }
+  },
+  "case_key": "colon_098"
+}

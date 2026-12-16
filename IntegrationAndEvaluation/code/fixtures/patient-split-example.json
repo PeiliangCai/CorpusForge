@@ -1,0 +1,16 @@
+{
+  "assignments": [
+    {"patient_id": "demo-p01", "split": "train"},
+    {"patient_id": "demo-p02", "split": "train"},
+    {"patient_id": "demo-p03", "split": "validation"},
+    {"patient_id": "demo-p04", "split": "test"}
+  ],
+  "originals": [
+    {"image_id": "demo-p01-s01", "patient_id": "demo-p01"},
+    {"image_id": "demo-p01-s02", "patient_id": "demo-p01"},
+    {"image_id": "demo-p02-s01", "patient_id": "demo-p02"},
+    {"image_id": "demo-p03-s01", "patient_id": "demo-p03"},
+    {"image_id": "demo-p04-s01", "patient_id": "demo-p04", "split": "test"},
+    {"image_id": "demo-p04-s02", "patient_id": "demo-p04"}
+  ]
+}

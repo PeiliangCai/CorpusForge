@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1310" viewBox="0 0 1200 1310" role="img" aria-labelledby="title desc">
+  <title id="title">单次数据生成任务的业务流程</title>
+  <desc id="desc">使用者和系统分别处于两条泳道。使用者提交一批论文 PDF，系统批量抽取论文特征描述。实线表示提交、证据审阅、需求确认、建模、生成、核验与交付。核验发现规则遗漏或偏离原意时，返回使用者泳道的“修改并确认任务要求”。入选数不足且仍有素材与额度时，返回系统泳道的“增广目标区域”补生成。</desc>
+  <rect x="0" y="0" width="1200" height="1310" rx="0" fill="#FFFFFF" />
+  <g id="line-key">
+    <path d="M28 36H82.86" stroke="#193747" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="94.86,36 76.26,45.3 80.91,36 76.26,26.7" fill="#193747" />
+    <text x="112" y="45" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="26" font-weight="500" fill="#435A69" text-anchor="start">业务办理</text>
+    <path d="M395 36H452.36" stroke="#765776" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7" />
+    <polygon points="461.86,36 443.26,45.3 451.36,36 443.26,26.7" fill="#765776" />
+    <text x="479" y="45" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="26" font-weight="500" fill="#435A69" text-anchor="start">返回修订</text>
+    <path d="M784 36H836.36" stroke="#914F28" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="13 7" />
+    <polygon points="850.86,36 832.26,45.3 835.36,36 832.26,26.7" fill="#914F28" />
+    <text x="868" y="45" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="26" font-weight="500" fill="#435A69" text-anchor="start">补生成</text>
+  </g>
+  <rect x="18" y="78" width="405" height="1209" rx="12" fill="#F7F9FA" stroke="#C8D6DE" stroke-width="2" />
+  <rect x="19" y="79" width="403" height="73" rx="10" fill="#31576C" />
+  <rect x="19" y="123" width="403" height="29" rx="0" fill="#31576C" />
+  <g transform="translate(46 96) scale(1.15625)" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="16" cy="10" r="5.2" />
+    <path d="M5 27v-3c0-6 5-9 11-9s11 3 11 9v3z" />
+  </g>
+  <text x="101" y="128" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="34" font-weight="650" fill="#FFFFFF" text-anchor="start">使用者</text>
+  <rect x="443" y="78" width="739" height="1209" rx="12" fill="#F7F9FA" stroke="#C8D6DE" stroke-width="2" />
+  <rect x="444" y="79" width="737" height="73" rx="10" fill="#28665E" />
+  <rect x="444" y="123" width="737" height="29" rx="0" fill="#28665E" />
+  <g transform="translate(471 96) scale(1.15625)" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="4" width="26" height="19" rx="3" />
+    <path d="M11 28h10m-5-5v5m-8-15 4 3-4 3m7 0h7" />
+  </g>
+  <text x="526" y="128" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="34" font-weight="650" fill="#FFFFFF" text-anchor="start">系统</text>
+  <g id="flow">
+    <path d="M382 235H471" stroke="#193747" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="483,235 464.4,244.3 469.05,235 464.4,225.7" fill="#193747" />
+    <path d="M382 435H471" stroke="#193747" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="483,435 464.4,444.3 469.05,435 464.4,425.7" fill="#193747" />
+    <path d="M382 639H471" stroke="#193747" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="483,639 464.4,648.3 469.05,639 464.4,629.7" fill="#193747" />
+    <path d="M717 288V322Q717 332 707 332H228Q218 332 218 342V366" stroke="#193747" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="218,378 208.7,359.4 218,364.05 227.3,359.4" fill="#193747" />
+    <path d="M717 490V525Q717 535 707 535H228Q218 535 218 545V570" stroke="#193747" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="218,582 208.7,563.4 218,568.05 227.3,563.4" fill="#193747" />
+    <path d="M717 692V757" stroke="#193747" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="717,769 707.7,750.4 717,755.05 726.3,750.4" fill="#193747" />
+    <path d="M717 880V936" stroke="#193747" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="717,948 707.7,929.4 717,934.05 726.3,929.4" fill="#193747" />
+    <path d="M717 1058V1124" stroke="#193747" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="717,1136 707.7,1117.4 717,1122.05 726.3,1117.4" fill="#193747" />
+    <text x="739" y="1108" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="500" fill="#435A69" text-anchor="start">达到目标或无法补足</text>
+    <path d="M486 1193H398" stroke="#193747" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="386,1193 404.6,1183.7 399.95,1193 404.6,1202.3" fill="#193747" />
+    <text x="467" y="319" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="450" fill="#435A69" text-anchor="middle">原句与出处</text>
+    <text x="478" y="522" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="450" fill="#435A69" text-anchor="middle">需求草案与默认建议</text>
+  </g>
+  <g id="rule-revision">
+    <path d="M486 1004H119Q108 1004 108 993V746Q108 734 120 734H206Q218 734 218 722V705.5" stroke="#765776" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7" />
+    <polygon points="218,696 227.3,714.6 218,706.5 208.7,714.6" fill="#765776" />
+    <text x="132" y="826" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="25" font-weight="600" fill="#765776" text-anchor="start">规则遗漏或偏离原意</text>
+    <text x="132" y="868" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="400" fill="#435A69" text-anchor="start">暂缓相关候选入选，</text>
+    <text x="132" y="906" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="400" fill="#435A69" text-anchor="start">修订并重新确认。</text>
+  </g>
+  <g id="candidate-replenishment">
+    <path d="M951 1004H1146Q1157 1004 1157 993V838Q1157 827 1146 827H966.5" stroke="#914F28" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="13 7" />
+    <polygon points="952,827 970.6,817.7 967.5,827 970.6,836.3" fill="#914F28" />
+    <text x="1054" y="900" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="600" fill="#914F28" text-anchor="middle">入选数不足</text>
+    <text x="1054" y="939" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="450" fill="#914F28" text-anchor="middle">仍有素材与额度</text>
+  </g>
+  <g id="user-actions">
+    <rect x="47" y="184" width="333" height="102" rx="9" fill="#FFFFFF" stroke="#ABC1CC" stroke-width="1.8" />
+    <rect x="48" y="198" width="5" height="74" rx="2" fill="#275C81" />
+    <text x="69" y="226" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="30" font-weight="650" fill="#193747" text-anchor="start">提交一批论文 PDF</text>
+    <text x="69" y="264" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="400" fill="#435A69" text-anchor="start">选择癌种和影像类型</text>
+    <rect x="47" y="384" width="333" height="102" rx="9" fill="#FFFFFF" stroke="#ABC1CC" stroke-width="1.8" />
+    <rect x="48" y="398" width="5" height="74" rx="2" fill="#275C81" />
+    <text x="69" y="426" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="30" font-weight="650" fill="#193747" text-anchor="start">选用倾向并提交任务</text>
+    <text x="69" y="464" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="400" fill="#435A69" text-anchor="start">提供参考影像，可补充描述</text>
+    <rect x="47" y="588" width="333" height="102" rx="9" fill="#FFFFFF" stroke="#ABC1CC" stroke-width="1.8" />
+    <rect x="48" y="602" width="5" height="74" rx="2" fill="#275C81" />
+    <text x="69" y="630" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="30" font-weight="650" fill="#193747" text-anchor="start">修改并确认任务要求</text>
+    <text x="69" y="668" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="400" fill="#435A69" text-anchor="start">逐项处理默认值，确认本版</text>
+    <rect x="47" y="1142" width="333" height="102" rx="9" fill="#FFFFFF" stroke="#ABC1CC" stroke-width="1.8" />
+    <rect x="48" y="1156" width="5" height="74" rx="2" fill="#275C81" />
+    <text x="69" y="1184" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="30" font-weight="650" fill="#193747" text-anchor="start">获取入选图文对</text>
+    <text x="69" y="1222" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="400" fill="#435A69" text-anchor="start">查看汇总，下载或拷贝</text>
+  </g>
+  <g id="system-actions">
+    <rect x="489" y="184" width="457" height="102" rx="9" fill="#FFFFFF" stroke="#ABC1CC" stroke-width="1.8" />
+    <rect x="490" y="198" width="5" height="74" rx="2" fill="#176E65" />
+    <text x="511" y="226" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="30" font-weight="650" fill="#193747" text-anchor="start">批量抽取论文特征描述</text>
+    <text x="511" y="264" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="400" fill="#435A69" text-anchor="start">显示逐篇进度、原句与定位</text>
+    <rect x="489" y="384" width="457" height="102" rx="9" fill="#FFFFFF" stroke="#ABC1CC" stroke-width="1.8" />
+    <rect x="490" y="398" width="5" height="74" rx="2" fill="#176E65" />
+    <text x="511" y="426" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="30" font-weight="650" fill="#193747" text-anchor="start">整理结构化需求</text>
+    <text x="511" y="464" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="400" fill="#435A69" text-anchor="start">汇集倾向、输入输出及批次要求</text>
+    <rect x="489" y="588" width="457" height="102" rx="9" fill="#FFFFFF" stroke="#ABC1CC" stroke-width="1.8" />
+    <rect x="490" y="602" width="5" height="74" rx="2" fill="#176E65" />
+    <text x="511" y="630" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="30" font-weight="650" fill="#193747" text-anchor="start">建立本次数学模型</text>
+    <text x="511" y="668" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="400" fill="#435A69" text-anchor="start">形成同版目标、约束与核验规则</text>
+    <rect x="489" y="775" width="457" height="102" rx="9" fill="#FFFFFF" stroke="#ABC1CC" stroke-width="1.8" />
+    <rect x="490" y="789" width="5" height="74" rx="2" fill="#176E65" />
+    <text x="511" y="817" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="30" font-weight="650" fill="#193747" text-anchor="start">增广目标区域</text>
+    <text x="511" y="855" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="400" fill="#435A69" text-anchor="start">生成候选，记录原图及对应病灶</text>
+    <rect x="489" y="954" width="457" height="102" rx="9" fill="#FFFFFF" stroke="#ABC1CC" stroke-width="1.8" />
+    <rect x="490" y="968" width="5" height="74" rx="2" fill="#176E65" />
+    <text x="511" y="996" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="30" font-weight="650" fill="#193747" text-anchor="start">核验候选并配文</text>
+    <text x="511" y="1034" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="400" fill="#435A69" text-anchor="start">独立复测，证据不足转待复核</text>
+    <rect x="489" y="1142" width="457" height="102" rx="9" fill="#FFFFFF" stroke="#ABC1CC" stroke-width="1.8" />
+    <rect x="490" y="1156" width="5" height="74" rx="2" fill="#176E65" />
+    <text x="511" y="1184" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="30" font-weight="650" fill="#193747" text-anchor="start">汇总并交付数据集</text>
+    <text x="511" y="1222" font-family="'Noto Sans CJK SC','Source Han Sans SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="24" font-weight="400" fill="#435A69" text-anchor="start">素材或额度耗尽时按实交付并列缺口</text>
+  </g>
+</svg>

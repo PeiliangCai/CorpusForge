@@ -1,0 +1,170 @@
+{
+  "scope": "T2 Pi Web 工作台改版复验。截图取自 T2 工程示例已确认界面。",
+  "observedAtUtc": "2026-11-24T03:01:52.850Z",
+  "environment": {
+    "node": "v26.13.1",
+    "next": "16.4.6",
+    "react": "19.2.4",
+    "playwrightCore": "1.65.1",
+    "chromium": "149.0.7827.0",
+    "entry": "npm test 构建的静态产物，经 createWorkbenchServer 在回环地址同源提供页面和 API",
+    "database": "临时 SQLite",
+    "trueOpt": "v1.0.0-deploy-no-mcp",
+    "mainExportSha256": "276731ea9eea8c654403ce78f5cabcea541db744bab0c4ee0d0387ae6fa7c386",
+    "externalModelCalls": 0
+  },
+  "summary": {
+    "npmTests": {
+      "passed": 34,
+      "failed": 0
+    },
+    "a02": {
+      "passed": 11,
+      "failed": 0,
+      "optionalChecksNotRun": []
+    },
+    "browserExceptions": 0,
+    "contentSecurityPolicyViolations": 0,
+    "unexpectedExternalRequests": 0
+  },
+  "t1Reference": {
+    "entry": "FeatureExtractorAgent/code/apps/pi-web/app/page.tsx",
+    "runtime": "Chromium 149.0.7827.0 / Next dev 16.4.4",
+    "method": "隔离副本运行当前 T1 页面、组件和样式。浏览器使用只读合成 API 响应。",
+    "localEvidenceDirectory": "/tmp/corpusforge-t1-ui-baseline.ZvnEWg/evidence",
+    "screenshots": [
+      "t1-desktop-light.png",
+      "t1-desktop-dark.png",
+      "t1-desktop-detail.png",
+      "t1-mobile-light.png",
+      "t1-mobile-sidebar.png"
+    ]
+  },
+  "sharedGeometryPx": {
+    "desktop": {
+      "viewport": [
+        1440,
+        1000
+      ],
+      "brandBarHeight": 46,
+      "workspaceBarHeight": 36,
+      "tabBarHeight": 34,
+      "taskSidebarWidth": 224,
+      "collapsedRailWidth": 44,
+      "detailSize": [
+        640,
+        560
+      ]
+    },
+    "narrow": {
+      "viewport": [
+        390,
+        844
+      ],
+      "brandBarHeight": 44,
+      "workspaceBarHeight": 34,
+      "tabBarHeight": 33,
+      "taskRailWidth": 36,
+      "taskDrawerWidth": 280,
+      "mainBeforeAndDuringDrawer": {
+        "x": 36,
+        "y": 44,
+        "width": 354,
+        "height": 800
+      },
+      "pageAndContentHorizontalOverflowPx": 0
+    }
+  },
+  "browserChecks": [
+    "首屏创建表单保存任务名称与自然语言需求。窄屏可从任务抽屉重开并读回同一任务。",
+    "方向键切换工作区标签。标签可拖拽重排、全部关闭并重新打开。未保存需求跨切换与标签重新打开保留。",
+    "浅色、深色和跟随系统。浏览器刷新保留主题选择。简体中文、繁體中文和 English 可切换，刷新保留显式语言。",
+    "桌面通过键盘调整侧栏宽度并收起。窄屏输入、输出各占整行，两个数量字段并排。",
+    "桌面及窄屏的详情和窄屏任务抽屉可通过 Enter 打开、用 Tab 操作、按 Esc 或点击外部关闭并返回入口焦点。开合时主区尺寸及位置稳定。",
+    "窄屏模型详情和完整出处可在浮层内用 PageDown 滚动。浏览器通过文件选择和上传导入工程保留包。",
+    "工程示例根据原需求起草指标。默认值待处理时后端返回 422，接受后确认并通过模型校验。T3、T4 读到同一修订及规则，方法能力待验证，页面没有生成派发入口。"
+  ],
+  "appearance": {
+    "themes": {
+      "light": "rgb(247, 247, 248)",
+      "dark": "rgb(20, 20, 23)",
+      "persisted": true,
+      "followsSystem": true
+    },
+    "firstVisitWithBrowserLocale": [
+      {
+        "browserLocale": "en-US",
+        "documentLanguage": "en",
+        "hasStoredChoice": false
+      },
+      {
+        "browserLocale": "zh-TW",
+        "documentLanguage": "zh-TW",
+        "hasStoredChoice": false
+      }
+    ],
+    "mobileDetailSize": [
+      362,
+      560
+    ]
+  },
+  "handoff": {
+    "confirmedRevision": 3,
+    "scope": "review",
+    "bytes": 17711,
+    "modelValid": true,
+    "capability": "pending",
+    "matchingT3T4": true,
+    "dispatchVisible": false
+  },
+  "additionalBrowserSmoke": {
+    "scope": "使用同一 16.4.6 静态构建的工作台历史和 T4 复核流程。",
+    "database": "独立临时 SQLite",
+    "includedInA02Count": false,
+    "historyReadOnlyRevision": 3,
+    "historicalHandoffByteIdentical": true,
+    "feedbackRevisedAndConfirmedRevision": 5,
+    "feedbackReportReadAfterReload": "rules_aligned",
+    "browserExceptions": 0
+  },
+  "retainedPackages": {
+    "batch": {
+      "primary": 24,
+      "background": 4,
+      "emptyDocuments": 1,
+      "errors": 0,
+      "sha256": "57faa511eae2014f32126bf620c142de55e64914066105b6578f6bd8bee32546"
+    },
+    "single": {
+      "primary": 22,
+      "background": 4,
+      "emptyDocuments": 0,
+      "errors": 0,
+      "sha256": "71a4973c46a58d7363a6146316242336e11ad2512e4d447abfb7ddda1f319231"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "t2-desktop.png",
+      "sha256": "2e94ef8daced32e9d8552c34ebe7847c64fce76cef26f868570b1c27765f8e9e"
+    },
+    {
+      "file": "t2-mobile.png",
+      "sha256": "8642c54a17d5bd040d80d8ebb2e9414db755f05ef966f5906854682b8045be40"
+    }
+  ],
+  "verificationScope": "桌面与窄屏均由本机 Chromium 实测。业务使用临时 SQLite、工程示例和已导出的公开开发论文归档。T1 参考页面使用合成只读响应。",
+  "rerun": {
+    "cwd": "ConstraintModelingAgent/code/",
+    "dependencies": [
+      "npm ci",
+      "npm test"
+    ],
+    "archives": "单篇与批量归档的来源和复导出命令见 fixtures/evidence/development-reexport-verification.json。复导出可产生不同字节摘要。",
+    "browser": [
+      "t2_a02_browser=$(mktemp -d)",
+      "npm install --no-audit --no-fund --prefix \"$t2_a02_browser\" playwright-core@1.65.1 @sparticuz/chromium@149.0.0"
+    ],
+    "command": "TMPDIR=\"$t2_a02_browser\" node acceptance/a02-engineering/verify.mjs --batch \"$T2_A02_BATCH\" --single \"$T2_A02_SINGLE\" --browser-prefix \"$t2_a02_browser\" --browser-evidence \"$t2_a02_browser/screenshots\""
+  }
+}

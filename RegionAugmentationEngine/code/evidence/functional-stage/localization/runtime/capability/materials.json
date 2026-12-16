@@ -1,0 +1,20 @@
+{
+  "schema_version": "t3-materials-1",
+  "materials": [
+    {
+      "id": "colon_143-axial-0044",
+      "source_id": "colon_143",
+      "cancer_type": "colon",
+      "slice": "../../comparison-examples/paired-reference-pass-prediction-fail/ct-original.npz",
+      "modality": "CT",
+      "scope": "single_axial_slice",
+      "dataset": "msd-task10-colon",
+      "material_kind": "unannotated_axial_ct",
+      "t2_reference": {
+        "image_ref": "t3-ct://slice/70364079fc4bd8701450ac922830835bd70078b9072a043de43a5f0c0d77e84c",
+        "annotation_ref": "t3-automatic://prediction/9261282c78911145ab881066dce4097ed69e928adf74ccab3d3673fad1bbcebd",
+        "cancer_type": "colon"
+      }
+    }
+  ]
+}

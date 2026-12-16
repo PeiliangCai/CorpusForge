@@ -1,0 +1,20 @@
+{
+  "schema_version": "t3-example-rules-1",
+  "task_id": "msd-colon-219-single-slice",
+  "target_count": 1,
+  "candidate_limit": 9,
+  "tendencies": [
+    {
+      "id": "example-size",
+      "original_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+      "source": {
+        "kind": "engineering_example",
+        "reference": "按 T3 首例预设的基线增量区间，非临床任务规则"
+      },
+      "interval_mm": [
+        79.81611527664555,
+        81.31611527664555
+      ]
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 从文本型PDF提取肿瘤影像外观原文，保留出处、必要语境、整幅Figure和原图注，供逐篇核对与导出。正式主流程为B0；F仅保留实验实现与历史对照。
 
+对已登记且有引文元数据的论文，可用 `POST /api/workbench/papers/{paperId}/source-excerpts` 按文字版本、PDF 物理页和原文片段导出定位摘录。返回值含文档与解析文件的 SHA-256、片段位置、选取范围及医学复核状态。T2 可校验这份原始响应并绑定到当前任务。公开结肠 CT 用例采用 MED03 第 3 页的报告字段作为文献背景。[选段和接入示例](../../IntegrationAndEvaluation/code/examples/README.md)
+
 跨服务器恢复项目 Codex 对话见 [对话迁移说明](codex-history/README.md)：新机用 `restore --merge` 导入默认 `$HOME/.codex`；已在带日期后缀目录续聊的用户用 `merge-home --source-home` 迁移实际最新记录。
 
 当前普通工作台为 **http://127.0.0.1:30141/**，后端为 **http://127.0.0.1:3210**；当前构建为`apps/pi-web/build/storage-management-validated-20261115`，BUILD_ID `mYxCBdDdcBK7amEeDhlnC`。创建任务按上传论文、抽取范围和模型分卡展示；选择文件或文件夹后自动串行上传，确认后点击开始才创建抽取。每次提交在侧栏与历史作为一个任务，批量显示“批量”并统一展示已提交成员结果；每条结果保留所属论文、原页、整图与子run来源。创建与任务历史页使用独立页面上下文，旧论文参数不会带出原件或预开结果标签；结果与原件始终归属有效任务。导航收起位于侧栏“抽取任务”标题旁，收起后由左侧固定窄栏展开，顶部全局栏不放导航开关。任务完成依据各自版本化流程记录或充分证据的只读旧任务投影，区分完成、未完成与待核；普通界面按真实流程显示完成状态，字形诊断后台保留，不作为人工逐条核验门槛。顶部悬浮提示带进出动画，成功4秒、错误6秒自动退场；处理中保持。
@@ -108,6 +110,7 @@ bash scripts/with-node.sh npm run check:scope-catalog
 - `services/pdf-parser/`：Docling CPU及原文锚点；`deploy/`：容器、模型校验、备份恢复与宿主配置。
 - `runtime-data/`：SQLite、源PDF、IR、整图、版本、独立保留状态、旧审核及每run账本；隔离测试库不替换生产库。
 - `evaluation/`、`docs/acceptance/`：来源与冻结实证，部分文件被生产工作台直接引用，不按历史目录整体删除。
+- 材料回归读取[35 项历史特征原件](evaluation/catalog/首批医学影像特征清单.json)。早期来源记录中的 `方案/首批医学影像特征清单.json` 是采集时的路径。
 - `third_party/pi-web/`：固定上游源码、SHA及MIT来源。上游终端/任意文件/凭证和通用coding API不作为T1业务接口。
 - 开发计划只在[主计划](../../方案/子任务T1/T1智能体开发计划.docx)与[执行说明](../../方案/子任务T1/T1开发执行说明.docx)维护，本页仅为工程使用说明。
 

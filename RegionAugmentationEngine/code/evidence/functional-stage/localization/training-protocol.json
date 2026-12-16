@@ -1,0 +1,35 @@
+{
+  "schema_version": "t3-msd-colon-locator-training-protocol-1",
+  "purpose": "CPU engineering baseline for MSD Task10_Colon axial CT segmentation",
+  "patient_split": {
+    "fit_release_indices_zero_based": [0, 1, 2, 3, 4, 5, 9, 10, 11],
+    "tune_release_indices_zero_based": [12, 13, 14],
+    "independent_assessment_release_indices_zero_based": [6, 7, 8]
+  },
+  "architecture": "Two-window 2D U-Net with three average-pooling levels, two convolutions and batch normalization per block, nearest upsampling and skip concatenation. No pretrained weights.",
+  "input": {
+    "grid": "Complete axial CT field of view regridded to a 144 by 144 canvas. Use approximately isotropic 3 mm resolution, coarser only where necessary to preserve the field of view.",
+    "windows_hu": [[-150, 250], [-1000, 350]],
+    "standardization": "Scale the fixed windows to [0, 1]. Do not estimate any normalization statistic on the assessment cohort."
+  },
+  "seed": 241124,
+  "cpu_threads": 3,
+  "checkpoint_steps": [400, 800, 1200],
+  "batch_per_class": 4,
+  "training_sample_rule": "Sample a patient uniformly with replacement for each slot, then sample a whole plane of the slot's annotation status uniformly within that patient. Each minibatch has four annotated and four unannotated layers.",
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "loss": "Weighted pixel binary cross-entropy plus soft foreground Dice loss over the four annotated training slots.",
+  "positive_weight": 6.0,
+  "augmentation": {
+    "rotation_radians": 0.15,
+    "scale_range": [0.9, 1.1],
+    "max_normalized_translation": 0.05,
+    "intensity_additive": 0.06,
+    "left_right_flip_probability": 0.5
+  },
+  "thresholds_in_tie_order": [0.5, 0.65, 0.8, 0.35],
+  "selection": "Rank fixed checkpoint and threshold pairs by unweighted patient-mean volume Dice on every tuning layer in model space, using no area filtering. Ties prefer the earlier checkpoint then the listed threshold order.",
+  "native_grid_postprocessing": "Linearly restore logits to the native image grid, apply the selected probability threshold, and retain every 8-connected island with area of at least 36 square millimeters as a separately numbered predicted instance."
+}

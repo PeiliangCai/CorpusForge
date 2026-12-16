@@ -43,6 +43,29 @@ export function buildApp(store: RunStore, sources = new WorkbenchSources(), work
   app.get<{ Params: { paperId: string } }>('/api/workbench/papers/:paperId', async request => (workflow ?? sources).detail(request.params.paperId));
   app.get<{ Params: { paperId: string } }>('/api/workbench/papers/:paperId/pdf', async (request, reply) =>
     reply.type('application/pdf').header('x-content-type-options', 'nosniff').send(await (workflow ?? sources).pdf(request.params.paperId)));
+  app.get<{ Params: { paperId: string }; Querystring: { page?: string; text_version?: string } }>('/api/workbench/papers/:paperId/source-lines', async (request, reply) => {
+    const { paperId } = request.params, { page = '1', text_version } = request.query;
+    const physicalPage = Number(page);
+    if (!/^\d+$/u.test(page) || !Number.isSafeInteger(physicalPage) || physicalPage < 1 ||
+      text_version !== undefined && (typeof text_version !== 'string' || !text_version || text_version.length > 160)) {
+      throw new ContractError('invalid_source_excerpt_page');
+    }
+    reply.header('cache-control', 'no-store');
+    if (workflow) {
+      try { return await workflow.sourceLines(paperId, physicalPage, sources, text_version); }
+      catch (error) { if (!(error instanceof ContractError) || error.code !== 'workbench_paper_not_found') throw error; }
+    }
+    return sources.sourceLines(paperId, physicalPage, text_version);
+  });
+  app.post<{ Params: { paperId: string } }>('/api/workbench/papers/:paperId/source-excerpts', async (request, reply) => {
+    const { paperId } = request.params;
+    reply.header('cache-control', 'no-store');
+    try { return await sources.sourceExcerpt(paperId, request.body); }
+    catch (error) {
+      if (!workflow || !(error instanceof ContractError) || !['workbench_paper_not_found', 'source_excerpt_version_or_page_mismatch'].includes(error.code)) throw error;
+      return workflow.sourceExcerpt(paperId, request.body, sources);
+    }
+  });
   app.get<{ Params: { paperId: string; assetId: string } }>('/api/workbench/papers/:paperId/figures/:assetId', async (request, reply) =>
     reply.type('image/png').header('x-content-type-options', 'nosniff').send(await (workflow ?? sources).figure(request.params.paperId, request.params.assetId)));
   if (workflow) {

@@ -1,219 +1,823 @@
 {
   "schema": "codex-visible-history-1",
-  "snapshot_captured_at": "2026-11-15T14:06:59.352967+00:00",
-  "exported_at": "2026-11-15T14:13:39.868987+00:00",
-  "project_root": "/home/ecs-user/projects/t1-agent",
-  "validated_cli_version": "0.169.0",
-  "scope": "non-subagent project sessions with visible messages; original source is vscode",
+  "snapshot_captured_at": "2026-12-16T15:39:44.106483+00:00",
+  "exported_at": "2026-12-16T15:43:07.257113+00:00",
+  "project_root": "/home/ecs-user/CorpusForge",
+  "export_environment_cli_version": "0.178.0",
+  "scope": "Five sanitized bundle sessions and eight selected active main sessions, merged by ID into nine sessions.",
   "lossy": true,
   "sessions": [
     {
+      "title": "整理毕业设计内容",
+      "title_updated_at": "2026-11-01T01:45:47.605295656Z",
+      "title_index_line": 1,
+      "restore_path": "sessions/2026/11/01/rollout-2026-11-01T09-40-18-01a194c3-bc92-7c51-b1eb-eac9e36e5642.jsonl",
+      "source_ranges": {
+        "old_bundle": {
+          "archive_path": "sessions/01a194c3-bc92-7c51-b1eb-eac9e36e5642.jsonl.gz",
+          "sha256": "7d0750ca0ebabe8479922bc52e070d46b81c1ae3738edaf753ad8baf5a7e3485",
+          "records": 983,
+          "first_line": 1,
+          "last_line": 983,
+          "first_record_at": "2026-11-01T01:45:44.463Z",
+          "last_record_at": "2026-11-02T08:48:03.369Z",
+          "previous_snapshot_record_count": 3190,
+          "previous_snapshot_byte_limit": 14261822
+        },
+        "local_session": {
+          "path_relative_to_codex_home": "sessions/2026/11/01/rollout-2026-11-01T09-40-18-01a194c3-bc92-7c51-b1eb-eac9e36e5642.jsonl",
+          "captured_file_bytes": 50053806,
+          "last_processed_byte": 50053806,
+          "first_processed_line": 984,
+          "last_processed_line": 5829,
+          "processed_rows": 4846,
+          "first_processed_at": "2026-11-18T02:33:20.915Z",
+          "last_processed_at": "2026-12-16T13:38:50.047Z",
+          "verified_old_prefix": {
+            "rows": 983,
+            "byte_identical_non_metadata_rows": 982,
+            "metadata_field_differences": [
+              "cwd"
+            ],
+            "last_byte": 524448
+          },
+          "trailing_incomplete_bytes_omitted": 0
+        }
+      },
       "id": "01a194c3-bc92-7c51-b1eb-eac9e36e5642",
-      "cwd": "/home/ecs-user/projects/t1-agent",
+      "cwd": "/home/ecs-user/CorpusForge",
       "created_at": "2026-11-01T01:40:18.203Z",
       "source": "vscode",
       "source_cli_version": "0.166.0",
-      "source_path": "sessions/2026/11/01/rollout-2026-11-01T09-40-18-01a194c3-bc92-7c51-b1eb-eac9e36e5642.jsonl",
-      "source_snapshot_bytes": 14261822,
-      "restore_path": "sessions/2026/11/01/rollout-2026-11-01T09-40-18-01a194c3-bc92-7c51-b1eb-eac9e36e5642.jsonl",
       "archive_path": "sessions/01a194c3-bc92-7c51-b1eb-eac9e36e5642.jsonl.gz",
-      "sha256": "7d0750ca0ebabe8479922bc52e070d46b81c1ae3738edaf753ad8baf5a7e3485",
-      "compressed_bytes": 94595,
-      "uncompressed_bytes": 524457,
-      "exported_records": 983,
-      "source_complete_records": 3190,
+      "sha256": "840c73510fe1d03da32b9cde096a49aab565007a3dee93080a29b9be7c9705de",
+      "uncompressed_bytes": 823569,
+      "compressed_bytes": 147488,
+      "exported_records": 1345,
       "first_record_at": "2026-11-01T01:45:44.463Z",
-      "last_record_at": "2026-11-14T07:53:19.371Z",
+      "last_record_at": "2026-12-16T13:38:50.042Z",
       "counts": {
-        "response_additional_tools_omitted": 1,
-        "non_visible_messages_omitted": 13,
-        "runtime_instruction_blocks_removed": 5,
-        "pattern_credential_replacements": 0,
-        "empty_messages_omitted": 5,
-        "world_state_records_omitted": 12,
-        "turn_context_records_omitted": 51,
-        "event_items_omitted": 1491,
-        "user_response_messages": 61,
-        "visible_display_events_synthesized": 200,
-        "assistant_response_messages": 139,
-        "tool_call_payloads_omitted": 244,
-        "token_usage_record_records_omitted": 304,
-        "tool_result_payloads_omitted": 244,
-        "response_reasoning_omitted": 521,
-        "compacted_records_omitted": 4,
-        "response_configuration_update_omitted": 5,
-        "exact_credential_replacements": 0
+        "user_response_messages": 113,
+        "legacy_display_events": 381,
+        "old_visible_messages_preserved": 200,
+        "assistant_response_messages": 268,
+        "old_tool_placeholders_preserved": 488,
+        "visible_question_reply_messages": 17,
+        "visible_question_answers": 17,
+        "old_visible_question_reply_messages": 11,
+        "other_non_visible_records_omitted": 1826,
+        "non_visible_message_records_omitted": 291,
+        "reasoning_records_omitted": 1000,
+        "new_tool_calls_omitted": 673,
+        "new_tool_results_omitted": 673,
+        "internal_summary_records_omitted": 10,
+        "paired_source_response_records": 172,
+        "new_visible_messages_preserved": 181,
+        "visible_question_messages": 5,
+        "visible_questions": 8,
+        "display_only_source_records": 9,
+        "new_visible_question_reply_messages": 6,
+        "visible_media_items_omitted": 1,
+        "unrendered_response_records_omitted": 20
       },
-      "title": "整理毕业设计内容",
-      "title_updated_at": "2026-11-01T01:45:47.605295656Z"
+      "redaction_counts": {
+        "home_account_candidate": 42,
+        "docx_student_number": 2,
+        "docx_student_name": 2,
+        "docx_advisor_name": 2
+      },
+      "redaction_findings": [
+        {
+          "source": "local_session",
+          "line": 4326,
+          "changes": {
+            "docx_student_number": 1,
+            "docx_student_name": 1
+          }
+        },
+        {
+          "source": "local_session",
+          "line": 4354,
+          "changes": {
+            "docx_student_number": 1,
+            "docx_student_name": 1
+          }
+        },
+        {
+          "source": "local_session",
+          "line": 4743,
+          "changes": {
+            "docx_advisor_name": 1
+          }
+        },
+        {
+          "source": "local_session",
+          "line": 4746,
+          "changes": {
+            "docx_advisor_name": 1
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 93,
+          "changes": {
+            "home_account_candidate": 4
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 127,
+          "changes": {
+            "home_account_candidate": 4
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 201,
+          "changes": {
+            "home_account_candidate": 4
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 223,
+          "changes": {
+            "home_account_candidate": 2
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 301,
+          "changes": {
+            "home_account_candidate": 3
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 315,
+          "changes": {
+            "home_account_candidate": 2
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 359,
+          "changes": {
+            "home_account_candidate": 1
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 375,
+          "changes": {
+            "home_account_candidate": 2
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 397,
+          "changes": {
+            "home_account_candidate": 2
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 417,
+          "changes": {
+            "home_account_candidate": 2
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 531,
+          "changes": {
+            "home_account_candidate": 2
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 541,
+          "changes": {
+            "home_account_candidate": 1
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 587,
+          "changes": {
+            "home_account_candidate": 2
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 615,
+          "changes": {
+            "home_account_candidate": 2
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 791,
+          "changes": {
+            "home_account_candidate": 2
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 851,
+          "changes": {
+            "home_account_candidate": 2
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 901,
+          "changes": {
+            "home_account_candidate": 2
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 921,
+          "changes": {
+            "home_account_candidate": 2
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 927,
+          "changes": {
+            "home_account_candidate": 1
+          }
+        }
+      ]
     },
     {
+      "title": "推荐云服务器厂商",
+      "title_updated_at": "2026-11-02T05:31:45.502342433Z",
+      "title_index_line": 2,
+      "restore_path": "sessions/2026/11/02/rollout-2026-11-02T11-37-22-01a19a55-460a-7741-bfbf-1c55336e8f21.jsonl",
+      "source_ranges": {
+        "old_bundle": {
+          "archive_path": "sessions/01a19a55-460a-7741-bfbf-1c55336e8f21.jsonl.gz",
+          "sha256": "c0998e90e562a1d70ab34295dbff2e1ce1399e63184e9b26a1e53e8bce3b9d4f",
+          "records": 252,
+          "first_line": 1,
+          "last_line": 252,
+          "first_record_at": "2026-11-02T05:31:41.401Z",
+          "last_record_at": "2026-11-02T09:10:58.870Z",
+          "previous_snapshot_record_count": 873,
+          "previous_snapshot_byte_limit": 3401038
+        },
+        "local_session": {
+          "path_relative_to_codex_home": "sessions/2026/11/02/rollout-2026-11-02T11-37-22-01a19a55-460a-7741-bfbf-1c55336e8f21.jsonl",
+          "captured_file_bytes": 138589,
+          "last_processed_byte": 138589,
+          "first_processed_line": 253,
+          "last_processed_line": 253,
+          "processed_rows": 1,
+          "first_processed_at": "2026-11-20T07:59:52.398Z",
+          "last_processed_at": "2026-11-20T07:59:52.398Z",
+          "verified_old_prefix": {
+            "rows": 252,
+            "byte_identical_non_metadata_rows": 251,
+            "metadata_field_differences": [
+              "cwd"
+            ],
+            "last_byte": 137108
+          },
+          "trailing_incomplete_bytes_omitted": 0
+        }
+      },
       "id": "01a19a55-460a-7741-bfbf-1c55336e8f21",
-      "cwd": "/home/ecs-user/projects/t1-agent",
+      "cwd": "/home/ecs-user/CorpusForge",
       "created_at": "2026-11-02T03:37:22.191Z",
       "source": "vscode",
       "source_cli_version": "0.166.0",
-      "source_path": "sessions/2026/11/02/rollout-2026-11-02T11-37-22-01a19a55-460a-7741-bfbf-1c55336e8f21.jsonl",
-      "source_snapshot_bytes": 3401038,
-      "restore_path": "sessions/2026/11/02/rollout-2026-11-02T11-37-22-01a19a55-460a-7741-bfbf-1c55336e8f21.jsonl",
       "archive_path": "sessions/01a19a55-460a-7741-bfbf-1c55336e8f21.jsonl.gz",
-      "sha256": "c0998e90e562a1d70ab34295dbff2e1ce1399e63184e9b26a1e53e8bce3b9d4f",
-      "compressed_bytes": 26037,
-      "uncompressed_bytes": 137117,
+      "sha256": "eebf03f9c978bcfcd3642901eaea1601677d3862093545cdd2d10a97737e64b4",
+      "uncompressed_bytes": 136791,
+      "compressed_bytes": 25756,
       "exported_records": 252,
-      "source_complete_records": 873,
       "first_record_at": "2026-11-02T05:31:41.401Z",
       "last_record_at": "2026-11-02T09:10:58.870Z",
       "counts": {
-        "response_additional_tools_omitted": 1,
-        "non_visible_messages_omitted": 8,
-        "runtime_instruction_blocks_removed": 2,
-        "pattern_credential_replacements": 0,
-        "empty_messages_omitted": 2,
-        "world_state_records_omitted": 4,
-        "turn_context_records_omitted": 12,
-        "event_items_omitted": 421,
         "user_response_messages": 15,
-        "visible_display_events_synthesized": 49,
+        "legacy_display_events": 49,
+        "old_visible_messages_preserved": 49,
         "assistant_response_messages": 34,
-        "tool_call_payloads_omitted": 65,
-        "token_usage_record_records_omitted": 79,
-        "tool_result_payloads_omitted": 64,
-        "response_reasoning_omitted": 143,
-        "response_configuration_update_omitted": 1,
-        "pending_tool_results_synthesized": 1,
-        "exact_credential_replacements": 0
+        "old_tool_placeholders_preserved": 130,
+        "visible_question_reply_messages": 1,
+        "visible_question_answers": 1,
+        "old_visible_question_reply_messages": 1,
+        "other_non_visible_records_omitted": 1,
+        "unrendered_response_records_omitted": 0
       },
-      "title": "推荐云服务器厂商",
-      "title_updated_at": "2026-11-02T05:31:45.502342433Z"
+      "redaction_counts": {
+        "home_account_candidate": 3
+      },
+      "redaction_findings": [
+        {
+          "source": "old_bundle",
+          "line": 19,
+          "changes": {
+            "home_account_candidate": 1
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 37,
+          "changes": {
+            "home_account_candidate": 1
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 101,
+          "changes": {
+            "home_account_candidate": 1
+          }
+        }
+      ]
     },
     {
+      "title": "记住T1智能体开发规范",
+      "title_updated_at": "2026-11-02T08:54:53.716072294Z",
+      "title_index_line": 3,
+      "restore_path": "sessions/2026/11/02/rollout-2026-11-02T16-48-26-01a19b72-100e-7760-b895-a34fc0595848.jsonl",
+      "source_ranges": {
+        "old_bundle": {
+          "archive_path": "sessions/01a19b72-100e-7760-b895-a34fc0595848.jsonl.gz",
+          "sha256": "9ac3033b47818668992f5bbf5d52c04027cff150942b4e0d2f1ae9f47d3cd3be",
+          "records": 13325,
+          "first_line": 1,
+          "last_line": 13325,
+          "first_record_at": "2026-11-02T08:54:47.665Z",
+          "last_record_at": "2026-11-15T13:28:45.546Z",
+          "previous_snapshot_record_count": 49448,
+          "previous_snapshot_byte_limit": 221923462
+        },
+        "local_session": {
+          "path_relative_to_codex_home": "sessions/2026/11/02/rollout-2026-11-02T16-48-26-01a19b72-100e-7760-b895-a34fc0595848.jsonl",
+          "captured_file_bytes": 15745127,
+          "last_processed_byte": 15745127,
+          "first_processed_line": 13326,
+          "last_processed_line": 14198,
+          "processed_rows": 873,
+          "first_processed_at": "2026-11-20T07:59:22.925Z",
+          "last_processed_at": "2026-11-30T02:39:02.611Z",
+          "verified_old_prefix": {
+            "rows": 13325,
+            "byte_identical_non_metadata_rows": 13324,
+            "metadata_field_differences": [
+              "cwd"
+            ],
+            "last_byte": 4515862
+          },
+          "trailing_incomplete_bytes_omitted": 0
+        }
+      },
       "id": "01a19b72-100e-7760-b895-a34fc0595848",
-      "cwd": "/home/ecs-user/projects/t1-agent",
+      "cwd": "/home/ecs-user/CorpusForge",
       "created_at": "2026-11-02T08:48:26.128Z",
       "source": "vscode",
       "source_cli_version": "0.166.0",
-      "source_path": "sessions/2026/11/02/rollout-2026-11-02T16-48-26-01a19b72-100e-7760-b895-a34fc0595848.jsonl",
-      "source_snapshot_bytes": 221923462,
-      "restore_path": "sessions/2026/11/02/rollout-2026-11-02T16-48-26-01a19b72-100e-7760-b895-a34fc0595848.jsonl",
       "archive_path": "sessions/01a19b72-100e-7760-b895-a34fc0595848.jsonl.gz",
-      "sha256": "9ac3033b47818668992f5bbf5d52c04027cff150942b4e0d2f1ae9f47d3cd3be",
-      "compressed_bytes": 687784,
-      "uncompressed_bytes": 4515871,
-      "exported_records": 13325,
-      "source_complete_records": 49448,
+      "sha256": "6c416e4f7b094fe96d7db775ecf2c8e9feccf92cf504cd3f8308c7e65ea6db12",
+      "uncompressed_bytes": 4532955,
+      "compressed_bytes": 676957,
+      "exported_records": 13369,
       "first_record_at": "2026-11-02T08:54:47.665Z",
-      "last_record_at": "2026-11-15T13:28:45.546Z",
+      "last_record_at": "2026-11-30T02:39:02.551Z",
       "counts": {
-        "response_additional_tools_omitted": 1,
-        "non_visible_messages_omitted": 16,
-        "runtime_instruction_blocks_removed": 16,
-        "pattern_credential_replacements": 0,
-        "empty_messages_omitted": 16,
-        "world_state_records_omitted": 145,
-        "turn_context_records_omitted": 130,
-        "event_items_omitted": 20532,
-        "user_response_messages": 156,
-        "visible_display_events_synthesized": 1597,
-        "response_configuration_update_omitted": 4,
-        "assistant_response_messages": 1441,
-        "tool_call_payloads_omitted": 4969,
-        "token_usage_record_records_omitted": 5881,
-        "tool_result_payloads_omitted": 4969,
-        "response_reasoning_omitted": 6988,
-        "inter_agent_communication_metadata_records_omitted": 1986,
-        "response_agent_message_omitted": 1986,
-        "compacted_records_omitted": 35,
-        "exact_credential_replacements": 0
+        "user_response_messages": 162,
+        "legacy_display_events": 1619,
+        "old_visible_messages_preserved": 1597,
+        "assistant_response_messages": 1457,
+        "old_tool_placeholders_preserved": 9938,
+        "visible_question_reply_messages": 33,
+        "visible_question_answers": 33,
+        "old_visible_question_reply_messages": 33,
+        "other_non_visible_records_omitted": 373,
+        "non_visible_message_records_omitted": 3,
+        "new_tool_calls_omitted": 159,
+        "new_tool_results_omitted": 159,
+        "internal_summary_records_omitted": 2,
+        "reasoning_records_omitted": 128,
+        "paired_source_response_records": 22,
+        "new_visible_messages_preserved": 22,
+        "unrendered_response_records_omitted": 5
       },
-      "title": "记住T1智能体开发规范",
-      "title_updated_at": "2026-11-02T08:54:53.716072294Z"
+      "redaction_counts": {
+        "email_address": 1,
+        "home_account_candidate": 1
+      },
+      "redaction_findings": [
+        {
+          "source": "old_bundle",
+          "line": 173,
+          "changes": {
+            "email_address": 1
+          }
+        },
+        {
+          "source": "old_bundle",
+          "line": 3517,
+          "changes": {
+            "home_account_candidate": 1
+          }
+        }
+      ]
     },
     {
+      "title": "实现医学答案抽取打印页面",
+      "title_updated_at": "2026-11-03T15:53:40.073789289Z",
+      "title_index_line": 4,
+      "restore_path": "sessions/2026/11/03/rollout-2026-11-03T23-51-31-01a1a21b-c6d6-7621-911a-5ce142946461.jsonl",
+      "source_ranges": {
+        "old_bundle": {
+          "archive_path": "sessions/01a1a21b-c6d6-7621-911a-5ce142946461.jsonl.gz",
+          "sha256": "e7f3b190d4ebe9836c89608eab2679b025ab614207f0c30bf116bb8cd902937c",
+          "records": 409,
+          "first_line": 1,
+          "last_line": 409,
+          "first_record_at": "2026-11-03T15:53:36.275Z",
+          "last_record_at": "2026-11-04T13:45:02.114Z",
+          "previous_snapshot_record_count": 1431,
+          "previous_snapshot_byte_limit": 6507905
+        }
+      },
       "id": "01a1a21b-c6d6-7621-911a-5ce142946461",
-      "cwd": "/home/ecs-user/projects/t1-agent",
+      "cwd": "/home/ecs-user/CorpusForge",
       "created_at": "2026-11-03T15:51:31.799Z",
       "source": "vscode",
       "source_cli_version": "0.166.0",
-      "source_path": "sessions/2026/11/03/rollout-2026-11-03T23-51-31-01a1a21b-c6d6-7621-911a-5ce142946461.jsonl",
-      "source_snapshot_bytes": 6507905,
-      "restore_path": "sessions/2026/11/03/rollout-2026-11-03T23-51-31-01a1a21b-c6d6-7621-911a-5ce142946461.jsonl",
       "archive_path": "sessions/01a1a21b-c6d6-7621-911a-5ce142946461.jsonl.gz",
-      "sha256": "e7f3b190d4ebe9836c89608eab2679b025ab614207f0c30bf116bb8cd902937c",
-      "compressed_bytes": 22185,
-      "uncompressed_bytes": 138370,
+      "sha256": "487bbe62b80f4b9e794b91cef56a7f6e53029bd10c7d1e37dcca7418258ca218",
+      "uncompressed_bytes": 137972,
+      "compressed_bytes": 21615,
       "exported_records": 409,
-      "source_complete_records": 1431,
       "first_record_at": "2026-11-03T15:53:36.275Z",
       "last_record_at": "2026-11-04T13:45:02.114Z",
       "counts": {
-        "response_additional_tools_omitted": 1,
-        "non_visible_messages_omitted": 6,
-        "runtime_instruction_blocks_removed": 4,
-        "pattern_credential_replacements": 0,
-        "empty_messages_omitted": 3,
-        "world_state_records_omitted": 8,
-        "turn_context_records_omitted": 6,
-        "event_items_omitted": 606,
         "user_response_messages": 7,
-        "visible_display_events_synthesized": 52,
+        "legacy_display_events": 52,
+        "old_visible_messages_preserved": 52,
         "assistant_response_messages": 45,
-        "tool_call_payloads_omitted": 147,
-        "token_usage_record_records_omitted": 179,
-        "tool_result_payloads_omitted": 147,
-        "response_reasoning_omitted": 170,
-        "inter_agent_communication_metadata_records_omitted": 47,
-        "response_agent_message_omitted": 47,
-        "compacted_records_omitted": 1,
-        "exact_credential_replacements": 0
+        "old_tool_placeholders_preserved": 294,
+        "visible_question_reply_messages": 1,
+        "visible_question_answers": 1,
+        "old_visible_question_reply_messages": 1
       },
-      "title": "实现医学答案抽取打印页面",
-      "title_updated_at": "2026-11-03T15:53:40.073789289Z"
+      "redaction_counts": {},
+      "redaction_findings": []
     },
     {
+      "title": "绑定仓库并上传代码",
+      "title_updated_at": "2026-11-08T16:12:50.888153064Z",
+      "title_index_line": 5,
+      "restore_path": "sessions/2026/11/09/rollout-2026-11-09T00-12-00-01a1bbee-5106-7a71-beb3-1bc8916acebd.jsonl",
+      "source_ranges": {
+        "old_bundle": {
+          "archive_path": "sessions/01a1bbee-5106-7a71-beb3-1bc8916acebd.jsonl.gz",
+          "sha256": "6f3ccb9d384dbbb080191cb5c1a68c63309edcc752bbf2dcdc95834f900d5641",
+          "records": 188,
+          "first_line": 1,
+          "last_line": 188,
+          "first_record_at": "2026-11-08T16:12:45.970Z",
+          "last_record_at": "2026-11-15T14:06:34.574Z",
+          "previous_snapshot_record_count": 590,
+          "previous_snapshot_byte_limit": 1166425
+        },
+        "local_session": {
+          "path_relative_to_codex_home": "sessions/2026/11/09/rollout-2026-11-09T00-12-00-01a1bbee-5106-7a71-beb3-1bc8916acebd.jsonl",
+          "captured_file_bytes": 1962841,
+          "last_processed_byte": 328338,
+          "first_processed_line": 189,
+          "last_processed_line": 280,
+          "processed_rows": 92,
+          "first_processed_at": "2026-11-18T02:51:30.940Z",
+          "last_processed_at": "2026-12-16T15:23:54.325Z",
+          "verified_old_prefix": {
+            "rows": 188,
+            "byte_identical_non_metadata_rows": 187,
+            "metadata_field_differences": [
+              "cwd"
+            ],
+            "last_byte": 58783
+          },
+          "cutoff": {
+            "kind": "inclusive_user_message",
+            "response_line": 279,
+            "display_line": 280,
+            "at": "2026-12-16T15:23:54.325Z"
+          },
+          "captured_bytes_after_cutoff_omitted": 1634503
+        }
+      },
       "id": "01a1bbee-5106-7a71-beb3-1bc8916acebd",
-      "cwd": "/home/ecs-user/projects/t1-agent",
+      "cwd": "/home/ecs-user/CorpusForge",
       "created_at": "2026-11-08T16:12:00.135Z",
       "source": "vscode",
       "source_cli_version": "0.166.0",
-      "source_path": "sessions/2026/11/09/rollout-2026-11-09T00-12-00-01a1bbee-5106-7a71-beb3-1bc8916acebd.jsonl",
-      "source_snapshot_bytes": 1166425,
-      "restore_path": "sessions/2026/11/09/rollout-2026-11-09T00-12-00-01a1bbee-5106-7a71-beb3-1bc8916acebd.jsonl",
       "archive_path": "sessions/01a1bbee-5106-7a71-beb3-1bc8916acebd.jsonl.gz",
-      "sha256": "6f3ccb9d384dbbb080191cb5c1a68c63309edcc752bbf2dcdc95834f900d5641",
-      "compressed_bytes": 9143,
-      "uncompressed_bytes": 58792,
-      "exported_records": 188,
-      "source_complete_records": 590,
+      "sha256": "074d22eecbf77710f2b7776be660ed4ed4f41c23d83c9293dfb8b4840e267a13",
+      "uncompressed_bytes": 64412,
+      "compressed_bytes": 10214,
+      "exported_records": 196,
       "first_record_at": "2026-11-08T16:12:45.970Z",
-      "last_record_at": "2026-11-15T14:06:34.574Z",
+      "last_record_at": "2026-12-16T15:23:54.325Z",
       "counts": {
-        "response_additional_tools_omitted": 1,
-        "non_visible_messages_omitted": 5,
-        "runtime_instruction_blocks_removed": 3,
-        "pattern_credential_replacements": 0,
-        "empty_messages_omitted": 2,
-        "world_state_records_omitted": 6,
-        "turn_context_records_omitted": 3,
-        "event_items_omitted": 234,
-        "user_response_messages": 3,
-        "visible_display_events_synthesized": 24,
-        "response_configuration_update_omitted": 2,
-        "assistant_response_messages": 21,
-        "tool_call_payloads_omitted": 67,
-        "token_usage_record_records_omitted": 71,
-        "tool_result_payloads_omitted": 66,
-        "response_reasoning_omitted": 65,
-        "inter_agent_communication_metadata_records_omitted": 19,
-        "response_agent_message_omitted": 19,
-        "pending_tool_results_synthesized": 1,
-        "exact_credential_replacements": 0
+        "user_response_messages": 5,
+        "legacy_display_events": 28,
+        "old_visible_messages_preserved": 24,
+        "assistant_response_messages": 23,
+        "old_tool_placeholders_preserved": 134,
+        "other_non_visible_records_omitted": 48,
+        "non_visible_message_records_omitted": 6,
+        "new_tool_calls_omitted": 14,
+        "new_tool_results_omitted": 14,
+        "paired_source_response_records": 4,
+        "new_visible_messages_preserved": 4,
+        "unrendered_response_records_omitted": 2
       },
-      "title": "绑定仓库并上传代码",
-      "title_updated_at": "2026-11-08T16:12:50.888153064Z"
+      "redaction_counts": {},
+      "redaction_findings": []
+    },
+    {
+      "title": "制定T2数学模型建立执行计划",
+      "title_updated_at": "2026-12-16T15:27:12.723738586Z",
+      "title_index_line": 11,
+      "restore_path": "sessions/2026/11/24/rollout-2026-11-24T09-46-30-01a20b3b-aefb-7b02-87d3-1c6949e4da2b.jsonl",
+      "source_ranges": {
+        "local_session": {
+          "path_relative_to_codex_home": "sessions/2026/11/24/rollout-2026-11-24T09-46-30-01a20b3b-aefb-7b02-87d3-1c6949e4da2b.jsonl",
+          "captured_file_bytes": 10720384,
+          "last_processed_byte": 10720384,
+          "first_processed_line": 1,
+          "last_processed_line": 3952,
+          "processed_rows": 3952,
+          "first_processed_at": "2026-11-24T01:46:59.249Z",
+          "last_processed_at": "2026-11-26T08:41:18.921Z",
+          "trailing_incomplete_bytes_omitted": 0
+        }
+      },
+      "title_user_override_confirmed_in_index": true,
+      "id": "01a20b3b-aefb-7b02-87d3-1c6949e4da2b",
+      "cwd": "/home/ecs-user/CorpusForge",
+      "created_at": "2026-11-24T01:46:30.528Z",
+      "source": "vscode",
+      "source_cli_version": "0.172.0",
+      "archive_path": "sessions/01a20b3b-aefb-7b02-87d3-1c6949e4da2b.jsonl.gz",
+      "sha256": "85a210e793b05067a6647433805e16c119c5d5182cc7dba3179122572d4f8dbd",
+      "uncompressed_bytes": 115246,
+      "compressed_bytes": 21736,
+      "exported_records": 171,
+      "first_record_at": "2026-11-24T01:46:59.249Z",
+      "last_record_at": "2026-11-26T08:41:18.855Z",
+      "counts": {
+        "source_metadata_records_reduced": 1,
+        "other_non_visible_records_omitted": 2208,
+        "non_visible_message_records_omitted": 5,
+        "new_tool_calls_omitted": 422,
+        "new_tool_results_omitted": 422,
+        "reasoning_records_omitted": 485,
+        "inter_agent_records_omitted": 240,
+        "internal_summary_records_omitted": 2,
+        "paired_source_response_records": 80,
+        "user_response_messages": 25,
+        "legacy_display_events": 85,
+        "new_visible_messages_preserved": 85,
+        "assistant_response_messages": 60,
+        "visible_question_messages": 5,
+        "visible_questions": 6,
+        "display_only_source_records": 5,
+        "visible_question_reply_messages": 6,
+        "visible_question_answers": 6,
+        "new_visible_question_reply_messages": 6,
+        "unrendered_response_records_omitted": 2
+      },
+      "redaction_counts": {},
+      "redaction_findings": []
+    },
+    {
+      "title": "制定T3目标区域增广执行计划",
+      "title_updated_at": "2026-11-24T02:00:18.038028511Z",
+      "title_index_line": 7,
+      "restore_path": "sessions/2026/11/24/rollout-2026-11-24T09-59-16-01a20b47-60af-71a2-9e4f-6190d8d2ca69.jsonl",
+      "source_ranges": {
+        "local_session": {
+          "path_relative_to_codex_home": "sessions/2026/11/24/rollout-2026-11-24T09-59-16-01a20b47-60af-71a2-9e4f-6190d8d2ca69.jsonl",
+          "captured_file_bytes": 9559010,
+          "last_processed_byte": 9559010,
+          "first_processed_line": 1,
+          "last_processed_line": 3531,
+          "processed_rows": 3531,
+          "first_processed_at": "2026-11-24T02:00:13.042Z",
+          "last_processed_at": "2026-11-24T03:47:03.076Z",
+          "trailing_incomplete_bytes_omitted": 0
+        }
+      },
+      "id": "01a20b47-60af-71a2-9e4f-6190d8d2ca69",
+      "cwd": "/home/ecs-user/CorpusForge",
+      "created_at": "2026-11-24T01:59:16.916Z",
+      "source": "vscode",
+      "source_cli_version": "0.172.0",
+      "archive_path": "sessions/01a20b47-60af-71a2-9e4f-6190d8d2ca69.jsonl.gz",
+      "sha256": "9cfb08dba3f690d319ed5fd8c906d3e630e22ecad3d4afdd6d320c974093fbac",
+      "uncompressed_bytes": 58701,
+      "compressed_bytes": 11163,
+      "exported_records": 87,
+      "first_record_at": "2026-11-24T02:00:13.042Z",
+      "last_record_at": "2026-11-24T03:47:03.043Z",
+      "counts": {
+        "source_metadata_records_reduced": 1,
+        "other_non_visible_records_omitted": 2023,
+        "non_visible_message_records_omitted": 4,
+        "new_tool_calls_omitted": 386,
+        "new_tool_results_omitted": 386,
+        "reasoning_records_omitted": 441,
+        "inter_agent_records_omitted": 206,
+        "internal_summary_records_omitted": 2,
+        "paired_source_response_records": 38,
+        "user_response_messages": 8,
+        "legacy_display_events": 43,
+        "new_visible_messages_preserved": 43,
+        "assistant_response_messages": 35,
+        "visible_question_messages": 5,
+        "visible_questions": 5,
+        "display_only_source_records": 5,
+        "visible_question_reply_messages": 4,
+        "visible_question_answers": 4,
+        "new_visible_question_reply_messages": 4,
+        "unrendered_response_records_omitted": 1
+      },
+      "redaction_counts": {},
+      "redaction_findings": []
+    },
+    {
+      "title": "制定T4执行计划",
+      "title_updated_at": "2026-11-24T04:27:17.747269282Z",
+      "title_index_line": 10,
+      "restore_path": "sessions/2026/11/24/rollout-2026-11-24T12-22-07-01a20bca-2877-70b0-a8c1-17feaffcb5b4.jsonl",
+      "source_ranges": {
+        "local_session": {
+          "path_relative_to_codex_home": "sessions/2026/11/24/rollout-2026-11-24T12-22-07-01a20bca-2877-70b0-a8c1-17feaffcb5b4.jsonl",
+          "captured_file_bytes": 2488708,
+          "last_processed_byte": 2488708,
+          "first_processed_line": 1,
+          "last_processed_line": 935,
+          "processed_rows": 935,
+          "first_processed_at": "2026-11-24T04:22:24.196Z",
+          "last_processed_at": "2026-11-24T04:50:15.944Z",
+          "trailing_incomplete_bytes_omitted": 0
+        }
+      },
+      "id": "01a20bca-2877-70b0-a8c1-17feaffcb5b4",
+      "cwd": "/home/ecs-user/CorpusForge",
+      "created_at": "2026-11-24T04:22:07.740Z",
+      "source": "vscode",
+      "source_cli_version": "0.172.0",
+      "archive_path": "sessions/01a20bca-2877-70b0-a8c1-17feaffcb5b4.jsonl.gz",
+      "sha256": "df01c9e620d87b8b1fa1d6e44149d9820b48884dbf64b85c123adb38621e42ea",
+      "uncompressed_bytes": 26817,
+      "compressed_bytes": 5950,
+      "exported_records": 31,
+      "first_record_at": "2026-11-24T04:22:24.196Z",
+      "last_record_at": "2026-11-24T04:50:15.900Z",
+      "counts": {
+        "source_metadata_records_reduced": 1,
+        "other_non_visible_records_omitted": 528,
+        "non_visible_message_records_omitted": 5,
+        "new_tool_calls_omitted": 105,
+        "new_tool_results_omitted": 105,
+        "reasoning_records_omitted": 112,
+        "inter_agent_records_omitted": 48,
+        "paired_source_response_records": 15,
+        "user_response_messages": 3,
+        "legacy_display_events": 15,
+        "new_visible_messages_preserved": 15,
+        "assistant_response_messages": 12,
+        "unrendered_response_records_omitted": 1
+      },
+      "redaction_counts": {},
+      "redaction_findings": []
+    },
+    {
+      "title": "制定T5集成验证计划",
+      "title_updated_at": "2026-11-24T04:26:22.746555535Z",
+      "title_index_line": 9,
+      "restore_path": "sessions/2026/11/24/rollout-2026-11-24T12-25-56-01a20bcd-a422-7692-a802-0cf353a6fd60.jsonl",
+      "source_ranges": {
+        "local_session": {
+          "path_relative_to_codex_home": "sessions/2026/11/24/rollout-2026-11-24T12-25-56-01a20bcd-a422-7692-a802-0cf353a6fd60.jsonl",
+          "captured_file_bytes": 10383023,
+          "last_processed_byte": 10383023,
+          "first_processed_line": 1,
+          "last_processed_line": 3574,
+          "processed_rows": 3574,
+          "first_processed_at": "2026-11-24T04:26:18.562Z",
+          "last_processed_at": "2026-11-24T07:30:48.840Z",
+          "trailing_incomplete_bytes_omitted": 0
+        }
+      },
+      "id": "01a20bcd-a422-7692-a802-0cf353a6fd60",
+      "cwd": "/home/ecs-user/CorpusForge",
+      "created_at": "2026-11-24T04:25:56.007Z",
+      "source": "vscode",
+      "source_cli_version": "0.172.0",
+      "archive_path": "sessions/01a20bcd-a422-7692-a802-0cf353a6fd60.jsonl.gz",
+      "sha256": "dba26b2822c1f05734a19c686f8d395198fc9baad7f6dcf05e46184303cd6c10",
+      "uncompressed_bytes": 41401,
+      "compressed_bytes": 8546,
+      "exported_records": 65,
+      "first_record_at": "2026-11-24T04:26:18.562Z",
+      "last_record_at": "2026-11-24T07:30:11.663Z",
+      "counts": {
+        "source_metadata_records_reduced": 1,
+        "other_non_visible_records_omitted": 2133,
+        "non_visible_message_records_omitted": 4,
+        "new_tool_calls_omitted": 380,
+        "new_tool_results_omitted": 380,
+        "reasoning_records_omitted": 418,
+        "inter_agent_records_omitted": 192,
+        "internal_summary_records_omitted": 2,
+        "paired_source_response_records": 31,
+        "user_response_messages": 6,
+        "legacy_display_events": 32,
+        "new_visible_messages_preserved": 32,
+        "assistant_response_messages": 26,
+        "visible_question_messages": 1,
+        "visible_questions": 1,
+        "display_only_source_records": 1,
+        "visible_question_reply_messages": 1,
+        "visible_question_answers": 1,
+        "new_visible_question_reply_messages": 1,
+        "unrendered_response_records_omitted": 1
+      },
+      "redaction_counts": {},
+      "redaction_findings": []
     }
   ],
-  "compatibility_transform": "history_mode=legacy; display events synthesized only from retained sanitized user/assistant response messages",
-  "display_names_captured_at": "2026-11-17T01:55:00.447967+00:00",
-  "display_names_source": "selected local session_index.thread_name entries, cross-checked with threads.name in the local state database"
+  "compatibility_transform": "Legacy display events rebuilt from sanitized visible text. Live question and reply text comes from rendered events. Old redacted tool placeholders are retained.",
+  "display_names_source": "~/.codex/session_index.jsonl, latest updated_at with line-order tie breaking",
+  "source": {
+    "index": "~/.codex/session_index.jsonl",
+    "old_bundle": "FeatureExtractorAgent/code/codex-history",
+    "local_session_scope": "~/.codex/sessions only",
+    "redaction_inputs": {
+      "local_auth_file_checked": true,
+      "dotenv_files_checked": 0,
+      "process_credential_environment_checked": true,
+      "specified_docx_fields_checked": 3
+    },
+    "old_bundle_snapshot_captured_at": "2026-11-15T14:06:59.352967+00:00",
+    "index_snapshot_bytes": 1521,
+    "index_last_complete_byte": 1521
+  },
+  "counts": {
+    "user_response_messages": 344,
+    "legacy_display_events": 2304,
+    "old_visible_messages_preserved": 1922,
+    "assistant_response_messages": 1960,
+    "old_tool_placeholders_preserved": 10984,
+    "visible_question_reply_messages": 63,
+    "visible_question_answers": 63,
+    "old_visible_question_reply_messages": 46,
+    "other_non_visible_records_omitted": 9140,
+    "non_visible_message_records_omitted": 318,
+    "reasoning_records_omitted": 2584,
+    "new_tool_calls_omitted": 2139,
+    "new_tool_results_omitted": 2139,
+    "internal_summary_records_omitted": 18,
+    "paired_source_response_records": 362,
+    "new_visible_messages_preserved": 382,
+    "visible_question_messages": 16,
+    "visible_questions": 20,
+    "display_only_source_records": 20,
+    "new_visible_question_reply_messages": 17,
+    "visible_media_items_omitted": 1,
+    "unrendered_response_records_omitted": 32,
+    "source_metadata_records_reduced": 4,
+    "inter_agent_records_omitted": 686
+  },
+  "redaction_counts": {
+    "home_account_candidate": 46,
+    "docx_student_number": 2,
+    "docx_student_name": 2,
+    "docx_advisor_name": 2,
+    "email_address": 1
+  },
+  "restored_public_github_repository_urls": 37,
+  "redaction_count_basis": "One logical text copy per message. Findings identify 1-based source lines. Tool representations and excluded raw records are counted separately.",
+  "validation": {
+    "scope": "Archive integrity, source prefix, visible message counts, cutoff, redaction checks and isolated local Codex history restore.",
+    "cli_resume_exercised": true,
+    "cli_version": "0.178.0",
+    "cli_validation_report": "validation.json",
+    "isolated_resume_sessions_checked": 9,
+    "isolated_resume_visible_messages": 2304,
+    "model_turn_sent": false,
+    "completed": true
+  }
 }

@@ -1,0 +1,845 @@
+{
+  "schema_version": "t5-colon-trace-1",
+  "mode": "engineering_replay",
+  "execution_scope": [
+    "annotated_source_provenance",
+    "t2_review_and_t3_capability_probe",
+    "t3_engineering_initial_batch",
+    "t3_annotated_replenishment_and_synthetic_controls"
+  ],
+  "source": {
+    "material_id": "colon_219-axial-42",
+    "case_id": "colon_219",
+    "axial_index_zero_based": 42,
+    "dataset": "Medical Segmentation Decathlon, Task10_Colon",
+    "license": "CC BY-SA 4.0",
+    "slice_sha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+    "provenance_digest": "088cc8e93edb12402825dde4fd8ea909378337b24bc4a7ae7196fa1864f1f8cc",
+    "shape_rc": [
+      512,
+      512
+    ],
+    "spacing_mm": [
+      0.703125,
+      0.703125
+    ],
+    "source_volume_records": {
+      "image": {
+        "member_name": "Task10_Colon/imagesTr/colon_219.nii.gz",
+        "sha256": "d323c02bfdf96c0e26495db63e3f804a364def7cdd1946be6a2369dd3a4bd7d1"
+      },
+      "label": {
+        "member_name": "Task10_Colon/labelsTr/colon_219.nii.gz",
+        "sha256": "bde7ef2a6d41949f01b855cbcc3867509d74f67ea51f8bbdc4873b7a1e9a7f4c"
+      }
+    },
+    "source_volume_verification": "archived_provenance_only",
+    "lesion_id": "colon_219-lesion-1",
+    "label": 1,
+    "target_pixels": 5994,
+    "annotation_source": "MSD Task10_Colon",
+    "source_diameter_mm": 79.31611527664555,
+    "materials_path": "RegionAugmentationEngine/code/evidence/msd-colon-219/input/materials.json",
+    "materials_digest": "e0229e5071b33ab19a0dce57ef0a0954b56ef519632a37b0d5704cb96155c2a2",
+    "engineering_rules_path": "RegionAugmentationEngine/code/evidence/msd-colon-219/input/rules.json",
+    "engineering_rules_sha256": "3b9a663a6083b9dee88d391392893d58073d5715049165d5c21a519399187f17"
+  },
+  "t2_review_probe": {
+    "purpose": "local_engineering_review_probe",
+    "official_readers": [
+      "T3",
+      "T4"
+    ],
+    "binding": {
+      "task_id": "bd24903d-57af-4472-a802-7e7ed91d4696",
+      "config_id": "fb61cdfe-345e-4c08-8817-537c9ab39569",
+      "config_revision": 3,
+      "config_digest": "e03d0f314dea3081296a88606af967529591edb77ec9dd2f626ffb5ed20df282",
+      "run_id": "059d8bae-22eb-4350-8af0-a5363154ee41",
+      "evidence_version": "f48e7f5803b341ff32397e4bed03bdc05e585f39bb20f2e6b2470bbb2f34d705",
+      "model_version": "90689ad4b3b38e2f567539179e807e529c8a08602574f76187f4db64782b26d4",
+      "rules_version": "2c1f9b0467acd9387570b87314fae28dfec717898e4e1abba8e9de8afe6f2952",
+      "bundle_digest": "4df5e71cb50d923e9f35b2c0afe0913465a013a4ffe2e9ba39e6f06205208d6a"
+    },
+    "bundle_sha256": "f7f27795615a3b0e83639872b5c1d7254937134f8bb1c2ae29bdd98b7772be43",
+    "workbench_bundle_purpose": "review",
+    "generation_ready": false,
+    "workbench_model_valid": true,
+    "workbench_capability_status": "pending",
+    "user_confirmed_clinical_task": false,
+    "counts_toward_dispatched_candidate_limit": false,
+    "target_pair_count_in_example": 1,
+    "candidate_limit_in_example": 3,
+    "reference": {
+      "id": "colon_219-axial-42",
+      "imageRef": "t3-ct://slice/f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+      "annotationRef": "msd://Task10_Colon/colon_219/axial-42/label-1",
+      "lesionRef": "colon_219-lesion-1",
+      "modality": "CT",
+      "cancerType": "colon",
+      "scope": "single_axial_slice",
+      "pixelSpacingMm": [
+        0.703125,
+        0.703125
+      ],
+      "npzSha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+      "applicableTendencyIds": [
+        "tendency-905bf12557480442bd81e6a7720b61485146f4b929f0abde4e1662e69a87729a"
+      ]
+    },
+    "tendency": {
+      "id": "tendency-905bf12557480442bd81e6a7720b61485146f4b929f0abde4e1662e69a87729a",
+      "version": "727ef03c4d018efaaf36515eb3cda8727a1a90bacbd7d7fcd4b08b69ab4af78e",
+      "original_text": "同一病灶的最大轴位长径为 79.81611527664555 至 81.31611527664555 毫米。",
+      "adopted_text": "同一病灶的最大轴位长径为 79.81611527664555 至 81.31611527664555 毫米。",
+      "t4_review_rule_ids": [
+        "batch_share-10e25eb99b4ea953d573"
+      ],
+      "source_reference": {
+        "locator": "T3 只读数值能力探测输入",
+        "uri": null
+      },
+      "full_tendency_digest": "deaddbe4b86c4ec2c9acc752a9150b722d1a064cc28b1e16f99acfa269140fb9",
+      "rules": [
+        {
+          "id": "measurement_range-5362d0ce0d168247e183",
+          "kind": "measurement_range",
+          "metric": "max_axial_diameter",
+          "interval": {
+            "lower": 79.81611527664555,
+            "upper": 81.31611527664555,
+            "unit": "mm",
+            "closed": true
+          },
+          "full_rule_digest": "7e247251b195faf607da86c3a57cb989b9cb91e8d37aed91a6ff727a7536a280"
+        },
+        {
+          "id": "batch_share-10e25eb99b4ea953d573",
+          "kind": "batch_share",
+          "targetShare": 0.5,
+          "comparator": "ge",
+          "unit": "fraction",
+          "full_rule_digest": "7d2d0885715004c0cff3944bdf2a1c7475f8fc3e0b728a339d3517600901b510"
+        }
+      ]
+    },
+    "status": "numeric_candidate_found",
+    "function_evaluations": 60,
+    "candidate_count": 1,
+    "samples": [
+      {
+        "candidate_id": "e1811a56bc739b8de7da1910d826059e589899ae11a007df2538031ef04dfd08",
+        "content_sha256": "8a8e65d1d8752ae87aef027714438cc59c8f9c1515ff19f1149f8a27ef74697b",
+        "candidate_diameter_mm": 80.59297147258718,
+        "passes_numeric_rules": true,
+        "spatial_checks_pass": true,
+        "batch_rule_ids_for_t4": [
+          "batch_share-10e25eb99b4ea953d573"
+        ]
+      }
+    ]
+  },
+  "engineering_candidate_generation": {
+    "batch_id": "t5-colon-engineering",
+    "target_pair_count": 1,
+    "candidate_limit": 9,
+    "generated_candidate_count": 3,
+    "unchanged_candidate_count": 0,
+    "changed_candidate_count": 3,
+    "missing_count": 1,
+    "remaining_candidate_limit": 6,
+    "ledger_selected_pair_count": 0,
+    "stop_reason": "awaiting_feedback",
+    "tendencies": [
+      {
+        "tendency_id": "example-size",
+        "candidate_count": 3,
+        "reasons": [],
+        "selected_pair_count": 0,
+        "zero_result_reasons": []
+      }
+    ],
+    "rounds": [
+      {
+        "round_id": "initial",
+        "requested_count": 3,
+        "allocated_count": 3,
+        "feedback_received": false,
+        "candidate_count": 3,
+        "changed_candidate_count": 3,
+        "unchanged_candidate_count": 0,
+        "function_evaluations": 60,
+        "ledger_selected_pair_count": 0,
+        "t3_purpose": "batch_round",
+        "manifest_sha256": "486e1374f7d5f94aeadf7dcc57caa2086546893fc39bc531ac9199c61aff3242",
+        "binding": {
+          "task_id": "msd-colon-219-single-slice",
+          "config_id": "msd-colon-219-single-slice",
+          "config_revision": 1,
+          "config_digest": "e1902a0e848a3df5032234d75179d84dd722e0a242282f926c42f9add29ef279",
+          "evidence_version": "dacf432657cd7ec38fe0568148e9a35934ecd7816bcec1586fd0bd61d98afbf7",
+          "model_version": "t3-example-rules-1",
+          "rules_version": "efe2028c92189cbdc467ad9d9d999a4d5d7ee435bc1b39830f9041c16c5e8c8b"
+        },
+        "target_pair_count": 1,
+        "candidate_limit": 9,
+        "independent_numeric_and_spatial_readback_count": 3,
+        "tendencies": [
+          {
+            "tendency_id": "example-size",
+            "candidate_count": 3,
+            "reasons": [],
+            "zero_result_reasons": [],
+            "tendency": {
+              "id": "example-size",
+              "version": "ba42671637cd16a86eafb98b462b96628ee803c1cc41af12bd6290e217905d1c",
+              "source": {
+                "id": "example-size",
+                "originalText": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+                "provenance": {
+                  "kind": "engineering_example",
+                  "reference": "按 T3 首例预设的基线增量区间，非临床任务规则"
+                }
+              },
+              "original_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+              "adopted_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+              "rules": [
+                {
+                  "id": "example-size-diameter",
+                  "kind": "measurement_range",
+                  "metric": "max_axial_diameter",
+                  "interval": {
+                    "lower": 79.81611527664555,
+                    "upper": 81.31611527664555,
+                    "unit": "mm",
+                    "closed": true
+                  },
+                  "tendencyId": "example-size",
+                  "tendencyVersion": "ba42671637cd16a86eafb98b462b96628ee803c1cc41af12bd6290e217905d1c",
+                  "schemaVersion": "t3-example-rules-1",
+                  "engineeringOnly": true
+                }
+              ],
+              "t4_review_rule_ids": []
+            },
+            "candidate_ids": [
+              "69d717b53a009b18254ea850801db6d5b00b6afb25fc310d9cb37892d03ebecf",
+              "eb941582d1db7839f94e4f6a81ab0edbca1ac46d6e42e0538b91efb138ae0528",
+              "e457b09c86a6d0a739bf8e73c04b4551cf6f8e39ff17e70016ce469f3d262e1a"
+            ]
+          }
+        ],
+        "candidates": [
+          {
+            "candidate_id": "69d717b53a009b18254ea850801db6d5b00b6afb25fc310d9cb37892d03ebecf",
+            "run_id": "99685ef6c16f991dcd0a42a4284c4ad79e3cf20364db6e7eb87b2b868623850b",
+            "material_id": "colon_219-axial-42",
+            "lesion_id": "colon_219-lesion-1",
+            "label": 1,
+            "source_sha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+            "tendency_id": "example-size",
+            "tendency_version": "ba42671637cd16a86eafb98b462b96628ee803c1cc41af12bd6290e217905d1c",
+            "candidate_npz_sha256": "5224f9323ecf444e45bfa76c0bca5dc6fc25d6602066d478f428275358e0f883",
+            "content_sha256": "8a8e65d1d8752ae87aef027714438cc59c8f9c1515ff19f1149f8a27ef74697b",
+            "unchanged_image": false,
+            "candidate_diameter_mm": 80.59297147258718,
+            "eligible_for_simulated_selection": true
+          },
+          {
+            "candidate_id": "eb941582d1db7839f94e4f6a81ab0edbca1ac46d6e42e0538b91efb138ae0528",
+            "run_id": "99685ef6c16f991dcd0a42a4284c4ad79e3cf20364db6e7eb87b2b868623850b",
+            "material_id": "colon_219-axial-42",
+            "lesion_id": "colon_219-lesion-1",
+            "label": 1,
+            "source_sha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+            "tendency_id": "example-size",
+            "tendency_version": "ba42671637cd16a86eafb98b462b96628ee803c1cc41af12bd6290e217905d1c",
+            "candidate_npz_sha256": "13e6c47f0ddb25601662e9e38e85b12bfca6518c8d116a50a7c77a52c7ebdf39",
+            "content_sha256": "6a636a5046b39b4daa42b9bc5c0d81c6132d3bf2607d79481afa81691c522272",
+            "unchanged_image": false,
+            "candidate_diameter_mm": 80.59297147258718,
+            "eligible_for_simulated_selection": true
+          },
+          {
+            "candidate_id": "e457b09c86a6d0a739bf8e73c04b4551cf6f8e39ff17e70016ce469f3d262e1a",
+            "run_id": "99685ef6c16f991dcd0a42a4284c4ad79e3cf20364db6e7eb87b2b868623850b",
+            "material_id": "colon_219-axial-42",
+            "lesion_id": "colon_219-lesion-1",
+            "label": 1,
+            "source_sha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+            "tendency_id": "example-size",
+            "tendency_version": "ba42671637cd16a86eafb98b462b96628ee803c1cc41af12bd6290e217905d1c",
+            "candidate_npz_sha256": "c2a2771afda3368831481be07d48f163cf2274d02d338fc9d8e4ae8ecc6e759d",
+            "content_sha256": "539102258ef60ca6dcf5081f9b3fb2e0d1fd87c7d429687af357ac51aec466b2",
+            "unchanged_image": false,
+            "candidate_diameter_mm": 80.59297147258718,
+            "eligible_for_simulated_selection": true
+          }
+        ]
+      }
+    ],
+    "unchanged_candidates": [],
+    "retained_batch": {
+      "batch_dir": "/tmp/corpusforge-t5-combined.vqQuSk/colon",
+      "manifest_path": "/tmp/corpusforge-t5-combined.vqQuSk/colon/rounds/4f1cf8d86a66caf554db9ac6/manifest.json",
+      "status_path": "/tmp/corpusforge-t5-combined.vqQuSk/colon/status.json",
+      "ledger_path": "/tmp/corpusforge-t5-combined.vqQuSk/colon/ledger.sqlite"
+    }
+  },
+  "engineering_controls": {
+    "annotated_cohort_replenishment": {
+      "simulated_t4": true,
+      "inputs": {
+        "primary_reference": "colon_207-axial-36",
+        "secondary_reference": "colon_215-axial-43",
+        "blank_reference": "colon_207-no-annotation-axial-43",
+        "archived_input_materials": [
+          "cases/colon_207/input",
+          "cases/colon_215/input",
+          "control/input"
+        ]
+      },
+      "cases": {
+        "successful": {
+          "batch_id": "t3-feedback-successful",
+          "target_pair_count": 4,
+          "candidate_limit": 10,
+          "generated_candidate_count": 5,
+          "unchanged_candidate_count": 0,
+          "changed_candidate_count": 5,
+          "missing_count": 0,
+          "remaining_candidate_limit": 5,
+          "ledger_selected_pair_count": 4,
+          "stop_reason": "target_reached",
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 3,
+              "reasons": [],
+              "selected_pair_count": 2,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 2,
+              "reasons": [
+                "not_requested_or_no_candidate_quota"
+              ],
+              "selected_pair_count": 2,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "reasons": [
+                "not_requested_or_no_candidate_quota",
+                "source_lesion_missing"
+              ],
+              "selected_pair_count": 0,
+              "tendency": {
+                "adopted_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+                "id": "example-no-labeled-source",
+                "original_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+                "rules": [
+                  {
+                    "engineeringOnly": true,
+                    "id": "example-no-labeled-source-diameter",
+                    "interval": {
+                      "closed": true,
+                      "lower": 57.260432402327375,
+                      "unit": "mm",
+                      "upper": 58.760432402327375
+                    },
+                    "kind": "measurement_range",
+                    "metric": "max_axial_diameter",
+                    "schemaVersion": "t3-example-rules-1",
+                    "tendencyId": "example-no-labeled-source",
+                    "tendencyVersion": "7698a7ca812af8fca298e791a13b846911e3275386700c6705bb924ae17d8161"
+                  }
+                ],
+                "source": {
+                  "id": "example-no-labeled-source",
+                  "originalText": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+                  "provenance": {
+                    "kind": "engineering_example",
+                    "reference": "T3 多病例工程对照以同层目标分量原样长径加 0.5–2.0 mm 固定闭区间"
+                  }
+                },
+                "t4_review_rule_ids": [],
+                "version": "7698a7ca812af8fca298e791a13b846911e3275386700c6705bb924ae17d8161"
+              },
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota",
+                "source_lesion_missing"
+              ]
+            }
+          ],
+          "rounds": [
+            {
+              "round_id": "initial",
+              "requested_count": 2,
+              "allocated_count": 2,
+              "feedback_received": true,
+              "candidate_count": 2,
+              "changed_candidate_count": 2,
+              "unchanged_candidate_count": 0,
+              "function_evaluations": 60,
+              "ledger_selected_pair_count": 1
+            },
+            {
+              "round_id": "supplement",
+              "requested_count": 4,
+              "allocated_count": 4,
+              "feedback_received": true,
+              "candidate_count": 3,
+              "changed_candidate_count": 3,
+              "unchanged_candidate_count": 0,
+              "function_evaluations": 180,
+              "ledger_selected_pair_count": 3,
+              "replenishment_result": "candidate_outputs_below_allocation"
+            }
+          ],
+          "unchanged_candidates": []
+        },
+        "candidate-limit": {
+          "batch_id": "t3-feedback-candidate-limit",
+          "target_pair_count": 4,
+          "candidate_limit": 3,
+          "generated_candidate_count": 3,
+          "unchanged_candidate_count": 0,
+          "changed_candidate_count": 3,
+          "missing_count": 2,
+          "remaining_candidate_limit": 0,
+          "ledger_selected_pair_count": 2,
+          "stop_reason": "candidate_limit_reached",
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 2,
+              "reasons": [
+                "round_candidate_allocation_filled"
+              ],
+              "selected_pair_count": 1,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 1,
+              "reasons": [
+                "not_requested_or_no_candidate_quota"
+              ],
+              "selected_pair_count": 1,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "reasons": [
+                "not_requested_or_no_candidate_quota",
+                "round_candidate_allocation_filled"
+              ],
+              "selected_pair_count": 0,
+              "tendency": {
+                "adopted_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+                "id": "example-no-labeled-source",
+                "original_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+                "rules": [
+                  {
+                    "engineeringOnly": true,
+                    "id": "example-no-labeled-source-diameter",
+                    "interval": {
+                      "closed": true,
+                      "lower": 57.260432402327375,
+                      "unit": "mm",
+                      "upper": 58.760432402327375
+                    },
+                    "kind": "measurement_range",
+                    "metric": "max_axial_diameter",
+                    "schemaVersion": "t3-example-rules-1",
+                    "tendencyId": "example-no-labeled-source",
+                    "tendencyVersion": "7698a7ca812af8fca298e791a13b846911e3275386700c6705bb924ae17d8161"
+                  }
+                ],
+                "source": {
+                  "id": "example-no-labeled-source",
+                  "originalText": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+                  "provenance": {
+                    "kind": "engineering_example",
+                    "reference": "T3 多病例工程对照以同层目标分量原样长径加 0.5–2.0 mm 固定闭区间"
+                  }
+                },
+                "t4_review_rule_ids": [],
+                "version": "7698a7ca812af8fca298e791a13b846911e3275386700c6705bb924ae17d8161"
+              },
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota",
+                "round_candidate_allocation_filled"
+              ]
+            }
+          ],
+          "rounds": [
+            {
+              "round_id": "initial",
+              "requested_count": 2,
+              "allocated_count": 2,
+              "feedback_received": true,
+              "candidate_count": 2,
+              "changed_candidate_count": 2,
+              "unchanged_candidate_count": 0,
+              "function_evaluations": 60,
+              "ledger_selected_pair_count": 1
+            },
+            {
+              "round_id": "supplement",
+              "requested_count": 4,
+              "allocated_count": 1,
+              "feedback_received": true,
+              "candidate_count": 1,
+              "changed_candidate_count": 1,
+              "unchanged_candidate_count": 0,
+              "function_evaluations": 60,
+              "ledger_selected_pair_count": 1,
+              "replenishment_result": null
+            }
+          ],
+          "unchanged_candidates": []
+        },
+        "requested-material-unavailable": {
+          "batch_id": "t3-feedback-requested-material-unavailable",
+          "target_pair_count": 4,
+          "candidate_limit": 10,
+          "generated_candidate_count": 2,
+          "unchanged_candidate_count": 0,
+          "changed_candidate_count": 2,
+          "missing_count": 3,
+          "remaining_candidate_limit": 8,
+          "ledger_selected_pair_count": 1,
+          "stop_reason": null,
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 2,
+              "reasons": [
+                "not_requested_or_no_candidate_quota"
+              ],
+              "selected_pair_count": 1,
+              "zero_result_reasons": []
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 0,
+              "reasons": [
+                "not_requested_or_no_candidate_quota"
+              ],
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "reasons": [
+                "not_requested_or_no_candidate_quota",
+                "source_lesion_missing"
+              ],
+              "selected_pair_count": 0,
+              "tendency": {
+                "adopted_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+                "id": "example-no-labeled-source",
+                "original_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+                "rules": [
+                  {
+                    "engineeringOnly": true,
+                    "id": "example-no-labeled-source-diameter",
+                    "interval": {
+                      "closed": true,
+                      "lower": 57.260432402327375,
+                      "unit": "mm",
+                      "upper": 58.760432402327375
+                    },
+                    "kind": "measurement_range",
+                    "metric": "max_axial_diameter",
+                    "schemaVersion": "t3-example-rules-1",
+                    "tendencyId": "example-no-labeled-source",
+                    "tendencyVersion": "7698a7ca812af8fca298e791a13b846911e3275386700c6705bb924ae17d8161"
+                  }
+                ],
+                "source": {
+                  "id": "example-no-labeled-source",
+                  "originalText": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+                  "provenance": {
+                    "kind": "engineering_example",
+                    "reference": "T3 多病例工程对照以同层目标分量原样长径加 0.5–2.0 mm 固定闭区间"
+                  }
+                },
+                "t4_review_rule_ids": [],
+                "version": "7698a7ca812af8fca298e791a13b846911e3275386700c6705bb924ae17d8161"
+              },
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota",
+                "source_lesion_missing"
+              ]
+            }
+          ],
+          "rounds": [
+            {
+              "round_id": "initial",
+              "requested_count": 2,
+              "allocated_count": 2,
+              "feedback_received": true,
+              "candidate_count": 2,
+              "changed_candidate_count": 2,
+              "unchanged_candidate_count": 0,
+              "function_evaluations": 60,
+              "ledger_selected_pair_count": 1
+            },
+            {
+              "round_id": "supplement",
+              "requested_count": 4,
+              "allocated_count": 4,
+              "feedback_received": false,
+              "candidate_count": 0,
+              "changed_candidate_count": 0,
+              "unchanged_candidate_count": 0,
+              "function_evaluations": 0,
+              "ledger_selected_pair_count": 0,
+              "replenishment_result": "requested_material_unavailable"
+            }
+          ],
+          "unchanged_candidates": []
+        },
+        "batch-material-unavailable": {
+          "batch_id": "t3-feedback-batch-material-unavailable",
+          "target_pair_count": 4,
+          "candidate_limit": 10,
+          "generated_candidate_count": 0,
+          "unchanged_candidate_count": 0,
+          "changed_candidate_count": 0,
+          "missing_count": 4,
+          "remaining_candidate_limit": 10,
+          "ledger_selected_pair_count": 0,
+          "stop_reason": "material_unavailable",
+          "tendencies": [
+            {
+              "tendency_id": "example-size",
+              "candidate_count": 0,
+              "reasons": [
+                "source_lesion_missing"
+              ],
+              "selected_pair_count": 0,
+              "tendency": {
+                "adopted_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+                "id": "example-size",
+                "original_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+                "rules": [
+                  {
+                    "engineeringOnly": true,
+                    "id": "example-size-diameter",
+                    "interval": {
+                      "closed": true,
+                      "lower": 57.260432402327375,
+                      "unit": "mm",
+                      "upper": 58.760432402327375
+                    },
+                    "kind": "measurement_range",
+                    "metric": "max_axial_diameter",
+                    "schemaVersion": "t3-example-rules-1",
+                    "tendencyId": "example-size",
+                    "tendencyVersion": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33"
+                  }
+                ],
+                "source": {
+                  "id": "example-size",
+                  "originalText": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+                  "provenance": {
+                    "kind": "engineering_example",
+                    "reference": "T3 多病例工程对照以同层目标分量原样长径加 0.5–2.0 mm 固定闭区间"
+                  }
+                },
+                "t4_review_rule_ids": [],
+                "version": "55c1afb772fc30505681ea7a618f5537bd1ac0854a664d32f6c21b354290ac33"
+              },
+              "zero_result_reasons": [
+                "source_lesion_missing"
+              ]
+            },
+            {
+              "tendency_id": "example-secondary-size",
+              "candidate_count": 0,
+              "reasons": [
+                "not_requested_or_no_candidate_quota"
+              ],
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            },
+            {
+              "tendency_id": "example-no-labeled-source",
+              "candidate_count": 0,
+              "reasons": [
+                "not_requested_or_no_candidate_quota"
+              ],
+              "selected_pair_count": 0,
+              "zero_result_reasons": [
+                "not_requested_or_no_candidate_quota"
+              ]
+            }
+          ],
+          "rounds": [
+            {
+              "round_id": "initial",
+              "requested_count": 2,
+              "allocated_count": 2,
+              "feedback_received": true,
+              "candidate_count": 0,
+              "changed_candidate_count": 0,
+              "unchanged_candidate_count": 0,
+              "function_evaluations": 0,
+              "ledger_selected_pair_count": 0
+            }
+          ],
+          "unchanged_candidates": []
+        }
+      }
+    },
+    "synthetic_identity_control": {
+      "simulated_t4": true,
+      "batch_id": "two-round-engineering",
+      "target_pair_count": 4,
+      "candidate_limit": 7,
+      "generated_candidate_count": 7,
+      "unchanged_candidate_count": 1,
+      "changed_candidate_count": 6,
+      "missing_count": 0,
+      "remaining_candidate_limit": 0,
+      "ledger_selected_pair_count": 4,
+      "stop_reason": "target_reached",
+      "tendencies": [
+        {
+          "tendency_id": "example-widen",
+          "candidate_count": 4,
+          "reasons": [
+            "source_finding_absent",
+            "source_lesion_missing"
+          ],
+          "selected_pair_count": 4,
+          "zero_result_reasons": []
+        },
+        {
+          "tendency_id": "example-preserve-size",
+          "candidate_count": 3,
+          "reasons": [
+            "source_finding_absent",
+            "source_lesion_missing"
+          ],
+          "selected_pair_count": 0,
+          "zero_result_reasons": []
+        },
+        {
+          "tendency_id": "example-unavailable",
+          "candidate_count": 0,
+          "reasons": [
+            "source_finding_absent",
+            "source_lesion_missing"
+          ],
+          "selected_pair_count": 0,
+          "tendency": {
+            "adopted_text": "在已有第三类合成示例病灶上获得 8 至 10 毫米的最大轴位长径。",
+            "id": "example-unavailable",
+            "original_text": "在已有第三类合成示例病灶上获得 8 至 10 毫米的最大轴位长径。",
+            "rules": [
+              {
+                "engineeringOnly": true,
+                "id": "example-unavailable-diameter",
+                "interval": {
+                  "closed": true,
+                  "lower": 8.0,
+                  "unit": "mm",
+                  "upper": 10.0
+                },
+                "kind": "measurement_range",
+                "metric": "max_axial_diameter",
+                "schemaVersion": "t3-example-rules-1",
+                "tendencyId": "example-unavailable",
+                "tendencyVersion": "ddea4891aa2e8a5a59c902a0dd603f50bd2366342e04e3e0760bf4b48177e730"
+              }
+            ],
+            "source": {
+              "id": "example-unavailable",
+              "originalText": "在已有第三类合成示例病灶上获得 8 至 10 毫米的最大轴位长径。",
+              "provenance": {
+                "kind": "engineering_example",
+                "reference": "T3 合成切片与计数用例"
+              }
+            },
+            "t4_review_rule_ids": [],
+            "version": "ddea4891aa2e8a5a59c902a0dd603f50bd2366342e04e3e0760bf4b48177e730"
+          },
+          "zero_result_reasons": [
+            "source_finding_absent",
+            "source_lesion_missing"
+          ]
+        }
+      ],
+      "rounds": [
+        {
+          "round_id": "initial",
+          "requested_count": 4,
+          "allocated_count": 4,
+          "feedback_received": true,
+          "candidate_count": 4,
+          "changed_candidate_count": 3,
+          "unchanged_candidate_count": 1,
+          "function_evaluations": 120,
+          "ledger_selected_pair_count": 2
+        },
+        {
+          "round_id": "replenishment",
+          "requested_count": 4,
+          "allocated_count": 3,
+          "feedback_received": true,
+          "candidate_count": 3,
+          "changed_candidate_count": 3,
+          "unchanged_candidate_count": 0,
+          "function_evaluations": 120,
+          "ledger_selected_pair_count": 2
+        }
+      ],
+      "unchanged_candidates": [
+        {
+          "candidate_id": "748f6fc270f9879538ba3a98b7870299375fe1c1ba041e199d89c5d83122c726",
+          "run_id": "7eae988bffc47c12f7fd4022c30e0ecf7e050c703c37d44ce37ea779ab266182",
+          "material_id": "engine-02",
+          "lesion_id": "engine-02-lesion-1",
+          "label": 1,
+          "source_sha256": "576c2ac552e520b03ee9d6c6389f1e4c3fd6c5333b40d8945a21d51aa43edb79",
+          "tendency_id": "example-preserve-size",
+          "tendency_version": "225d3596379ffc1e283bf95b5d2448b0455e56102c315471d5d2e4d0dcc06122",
+          "candidate_npz_sha256": "576c2ac552e520b03ee9d6c6389f1e4c3fd6c5333b40d8945a21d51aa43edb79",
+          "content_sha256": "72b9d75cf734203db505e82c5ca7ee1c3d650d6c5abc8302b429defc09e4ed6d",
+          "unchanged_image": true,
+          "candidate_diameter_mm": 14.22,
+          "eligible_for_simulated_selection": false
+        }
+      ]
+    }
+  },
+  "formal_pipeline": {
+    "t2_dispatch": "pending_confirmed_business_task_and_generation_ready_handoff",
+    "t4_independent_review": "pending_t4_delivery_and_version_bound_selection_receipt",
+    "real_t4_receipts_observed": 0,
+    "independently_accepted_pair_count": null,
+    "downstream_task": "pending_user_decision",
+    "end_to_end_throughput": null
+  },
+  "runtime": {
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pillow": "13.0.0",
+    "node": "v26.13.1",
+    "search_numeric_threads": 1
+  }
+}

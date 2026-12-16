@@ -1,0 +1,839 @@
+{
+  "schema_version": "t5-delivery-check-1",
+  "purpose": "engineering_replay",
+  "official_reader": "dataset_curation.delivery_export.read_delivery",
+  "distinct_task_configurations": 2,
+  "bundles": [
+    {
+      "example": "annotated_colon_219",
+      "delivery_forms": [
+        "directory",
+        "zip"
+      ],
+      "t3_input": {
+        "origin": "supplied_batch",
+        "batch_id": "t5-colon-engineering",
+        "manifest_sha256": "486e1374f7d5f94aeadf7dcc57caa2086546893fc39bc531ac9199c61aff3242",
+        "candidate_ids": [
+          "69d717b53a009b18254ea850801db6d5b00b6afb25fc310d9cb37892d03ebecf",
+          "eb941582d1db7839f94e4f6a81ab0edbca1ac46d6e42e0538b91efb138ae0528",
+          "e457b09c86a6d0a739bf8e73c04b4551cf6f8e39ff17e70016ce469f3d262e1a"
+        ]
+      },
+      "publication_id": "064256c9017d137ed856364271b1822246674bc41aecd3c84740ceb9858316a6",
+      "task_id": "msd-colon-219-single-slice",
+      "batch_id": "t5-colon-engineering",
+      "binding": {
+        "config_digest": "e1902a0e848a3df5032234d75179d84dd722e0a242282f926c42f9add29ef279",
+        "config_id": "msd-colon-219-single-slice",
+        "config_revision": 1,
+        "evidence_version": "dacf432657cd7ec38fe0568148e9a35934ecd7816bcec1586fd0bd61d98afbf7",
+        "model_version": "t3-example-rules-1",
+        "rules_version": "efe2028c92189cbdc467ad9d9d999a4d5d7ee435bc1b39830f9041c16c5e8c8b",
+        "task_id": "msd-colon-219-single-slice"
+      },
+      "review_binding": {
+        "config_digest": "e1902a0e848a3df5032234d75179d84dd722e0a242282f926c42f9add29ef279",
+        "config_id": "msd-colon-219-single-slice",
+        "config_revision": 1,
+        "evidence_version": "dacf432657cd7ec38fe0568148e9a35934ecd7816bcec1586fd0bd61d98afbf7",
+        "model_version": "t3-example-rules-1",
+        "rules_version": "efe2028c92189cbdc467ad9d9d999a4d5d7ee435bc1b39830f9041c16c5e8c8b",
+        "task_id": "msd-colon-219-single-slice"
+      },
+      "engineering_only": true,
+      "caption_format": "short",
+      "generated_candidate_count": 3,
+      "selected_count": 1,
+      "missing_count": 0,
+      "remaining_candidate_limit": 6,
+      "screening_statuses": {
+        "passed": 3
+      },
+      "tendencies": [
+        {
+          "tendency_id": "example-size",
+          "candidate_count": 3,
+          "selected_count": 1,
+          "screening_statuses": {
+            "passed": 3
+          },
+          "reasons": [
+            "target_slot_unavailable"
+          ],
+          "zero_result_reasons": []
+        }
+      ],
+      "rounds": [
+        {
+          "round_id": "initial",
+          "round_number": 1,
+          "review_binding": {
+            "config_digest": "e1902a0e848a3df5032234d75179d84dd722e0a242282f926c42f9add29ef279",
+            "config_id": "msd-colon-219-single-slice",
+            "config_revision": 1,
+            "evidence_version": "dacf432657cd7ec38fe0568148e9a35934ecd7816bcec1586fd0bd61d98afbf7",
+            "model_version": "t3-example-rules-1",
+            "rules_version": "efe2028c92189cbdc467ad9d9d999a4d5d7ee435bc1b39830f9041c16c5e8c8b",
+            "task_id": "msd-colon-219-single-slice"
+          },
+          "source": {
+            "review_rule_source": {
+              "path": "assets/3b9a663a6083b9dee88d391392893d58073d5715049165d5c21a519399187f17.json",
+              "sha256": "3b9a663a6083b9dee88d391392893d58073d5715049165d5c21a519399187f17",
+              "size": 555
+            },
+            "rule_source": {
+              "path": "assets/3b9a663a6083b9dee88d391392893d58073d5715049165d5c21a519399187f17.json",
+              "sha256": "3b9a663a6083b9dee88d391392893d58073d5715049165d5c21a519399187f17",
+              "size": 555
+            },
+            "t3_manifest": {
+              "path": "assets/486e1374f7d5f94aeadf7dcc57caa2086546893fc39bc531ac9199c61aff3242.json",
+              "sha256": "486e1374f7d5f94aeadf7dcc57caa2086546893fc39bc531ac9199c61aff3242",
+              "size": 57632
+            }
+          },
+          "t3_rule_purpose": "engineering_example",
+          "candidate_count": 3,
+          "selected_count": 1,
+          "tendencies": [
+            {
+              "adopted_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+              "id": "example-size",
+              "original_text": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+              "rules": [
+                {
+                  "engineeringOnly": true,
+                  "id": "example-size-diameter",
+                  "interval": {
+                    "closed": true,
+                    "lower": 79.81611527664555,
+                    "unit": "mm",
+                    "upper": 81.31611527664555
+                  },
+                  "kind": "measurement_range",
+                  "metric": "max_axial_diameter",
+                  "schemaVersion": "t3-example-rules-1",
+                  "tendencyId": "example-size",
+                  "tendencyVersion": "ba42671637cd16a86eafb98b462b96628ee803c1cc41af12bd6290e217905d1c"
+                }
+              ],
+              "source": {
+                "id": "example-size",
+                "originalText": "在同一轴位 CT 切片上生成原标注病灶长径落在示例区间内的局部变体。",
+                "provenance": {
+                  "kind": "engineering_example",
+                  "reference": "按 T3 首例预设的基线增量区间，非临床任务规则"
+                }
+              },
+              "version": "ba42671637cd16a86eafb98b462b96628ee803c1cc41af12bd6290e217905d1c"
+            }
+          ],
+          "candidates": [
+            {
+              "candidate_id": "69d717b53a009b18254ea850801db6d5b00b6afb25fc310d9cb37892d03ebecf",
+              "run_id": "99685ef6c16f991dcd0a42a4284c4ad79e3cf20364db6e7eb87b2b868623850b",
+              "material_id": "colon_219-axial-42",
+              "source_slice_sha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+              "candidate_slice_sha256": "5224f9323ecf444e45bfa76c0bca5dc6fc25d6602066d478f428275358e0f883",
+              "lesion": {
+                "candidate_area_mm2": 3044.915771484375,
+                "candidate_diameter_mm": 80.59297147258718,
+                "candidate_label": 1,
+                "id": "colon_219-lesion-1",
+                "localization_source": "MSD Task10_Colon",
+                "source_area_mm2": 2963.34228515625,
+                "source_diameter_mm": 79.31611527664555,
+                "source_finding": {
+                  "basis": "MSD Task10_Colon 训练标注中的结肠原发肿瘤轮廓",
+                  "status": "present"
+                },
+                "source_label": 1,
+                "spacing_mm": [
+                  0.703125,
+                  0.703125
+                ]
+              },
+              "tendency_id": "example-size",
+              "tendency_version": "ba42671637cd16a86eafb98b462b96628ee803c1cc41af12bd6290e217905d1c",
+              "review_tendency_version": "ba42671637cd16a86eafb98b462b96628ee803c1cc41af12bd6290e217905d1c",
+              "review_binding": {
+                "config_digest": "e1902a0e848a3df5032234d75179d84dd722e0a242282f926c42f9add29ef279",
+                "config_id": "msd-colon-219-single-slice",
+                "config_revision": 1,
+                "evidence_version": "dacf432657cd7ec38fe0568148e9a35934ecd7816bcec1586fd0bd61d98afbf7",
+                "model_version": "t3-example-rules-1",
+                "rules_version": "efe2028c92189cbdc467ad9d9d999a4d5d7ee435bc1b39830f9041c16c5e8c8b",
+                "task_id": "msd-colon-219-single-slice"
+              },
+              "review_version_verification": "generation_rule_source",
+              "status": "passed",
+              "reasons": [],
+              "unchanged_image": false,
+              "selected": true,
+              "selection_reason": null,
+              "pair": {
+                "pair_id": "0a624bbd261a5445e080cb9fbdfa4374fda609de81d2571cf03df2b4dbfbe503",
+                "caption": {
+                  "evidence": [
+                    {
+                      "scope": "single_axial_slice",
+                      "unit": "mm",
+                      "value": 80.59297147258718
+                    },
+                    {
+                      "scope": "single_axial_slice",
+                      "unit": "mm²",
+                      "value": 3044.915771484375
+                    }
+                  ],
+                  "format": "short",
+                  "method": "verified_measurement",
+                  "scope": "single_axial_slice",
+                  "text": "目标病灶最大轴位长径约为 80.59 mm。"
+                },
+                "caption_path": "captions/0a624bbd261a5445e080cb9fbdfa4374fda609de81d2571cf03df2b4dbfbe503.txt",
+                "image_input": {
+                  "array": "image",
+                  "container": "npz",
+                  "path": "assets/5224f9323ecf444e45bfa76c0bca5dc6fc25d6602066d478f428275358e0f883.npz",
+                  "purpose": "candidate_pixels",
+                  "scope": "single_axial_slice"
+                },
+                "case_grouping": {
+                  "case_id": "colon_219"
+                },
+                "candidate_array_readback": {
+                  "container": "npz",
+                  "grid_shape_rc": [
+                    512,
+                    512
+                  ],
+                  "target_label": 1,
+                  "target_pixels": 6159
+                }
+              }
+            },
+            {
+              "candidate_id": "eb941582d1db7839f94e4f6a81ab0edbca1ac46d6e42e0538b91efb138ae0528",
+              "run_id": "99685ef6c16f991dcd0a42a4284c4ad79e3cf20364db6e7eb87b2b868623850b",
+              "material_id": "colon_219-axial-42",
+              "source_slice_sha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+              "candidate_slice_sha256": "13e6c47f0ddb25601662e9e38e85b12bfca6518c8d116a50a7c77a52c7ebdf39",
+              "lesion": {
+                "candidate_area_mm2": 3059.2529296875,
+                "candidate_diameter_mm": 80.59297147258718,
+                "candidate_label": 1,
+                "id": "colon_219-lesion-1",
+                "localization_source": "MSD Task10_Colon",
+                "source_area_mm2": 2963.34228515625,
+                "source_diameter_mm": 79.31611527664555,
+                "source_finding": {
+                  "basis": "MSD Task10_Colon 训练标注中的结肠原发肿瘤轮廓",
+                  "status": "present"
+                },
+                "source_label": 1,
+                "spacing_mm": [
+                  0.703125,
+                  0.703125
+                ]
+              },
+              "tendency_id": "example-size",
+              "tendency_version": "ba42671637cd16a86eafb98b462b96628ee803c1cc41af12bd6290e217905d1c",
+              "review_tendency_version": "ba42671637cd16a86eafb98b462b96628ee803c1cc41af12bd6290e217905d1c",
+              "review_binding": {
+                "config_digest": "e1902a0e848a3df5032234d75179d84dd722e0a242282f926c42f9add29ef279",
+                "config_id": "msd-colon-219-single-slice",
+                "config_revision": 1,
+                "evidence_version": "dacf432657cd7ec38fe0568148e9a35934ecd7816bcec1586fd0bd61d98afbf7",
+                "model_version": "t3-example-rules-1",
+                "rules_version": "efe2028c92189cbdc467ad9d9d999a4d5d7ee435bc1b39830f9041c16c5e8c8b",
+                "task_id": "msd-colon-219-single-slice"
+              },
+              "review_version_verification": "generation_rule_source",
+              "status": "passed",
+              "reasons": [],
+              "unchanged_image": false,
+              "selected": false,
+              "selection_reason": "target_slot_unavailable"
+            },
+            {
+              "candidate_id": "e457b09c86a6d0a739bf8e73c04b4551cf6f8e39ff17e70016ce469f3d262e1a",
+              "run_id": "99685ef6c16f991dcd0a42a4284c4ad79e3cf20364db6e7eb87b2b868623850b",
+              "material_id": "colon_219-axial-42",
+              "source_slice_sha256": "f8cd5fd46a0667b87574a6a80a033d9b1a9f7dee2a0dfc70f4dc2b188a3f014a",
+              "candidate_slice_sha256": "c2a2771afda3368831481be07d48f163cf2274d02d338fc9d8e4ae8ecc6e759d",
+              "lesion": {
+                "candidate_area_mm2": 3072.10693359375,
+                "candidate_diameter_mm": 80.59297147258718,
+                "candidate_label": 1,
+                "id": "colon_219-lesion-1",
+                "localization_source": "MSD Task10_Colon",
+                "source_area_mm2": 2963.34228515625,
+                "source_diameter_mm": 79.31611527664555,
+                "source_finding": {
+                  "basis": "MSD Task10_Colon 训练标注中的结肠原发肿瘤轮廓",
+                  "status": "present"
+                },
+                "source_label": 1,
+                "spacing_mm": [
+                  0.703125,
+                  0.703125
+                ]
+              },
+              "tendency_id": "example-size",
+              "tendency_version": "ba42671637cd16a86eafb98b462b96628ee803c1cc41af12bd6290e217905d1c",
+              "review_tendency_version": "ba42671637cd16a86eafb98b462b96628ee803c1cc41af12bd6290e217905d1c",
+              "review_binding": {
+                "config_digest": "e1902a0e848a3df5032234d75179d84dd722e0a242282f926c42f9add29ef279",
+                "config_id": "msd-colon-219-single-slice",
+                "config_revision": 1,
+                "evidence_version": "dacf432657cd7ec38fe0568148e9a35934ecd7816bcec1586fd0bd61d98afbf7",
+                "model_version": "t3-example-rules-1",
+                "rules_version": "efe2028c92189cbdc467ad9d9d999a4d5d7ee435bc1b39830f9041c16c5e8c8b",
+                "task_id": "msd-colon-219-single-slice"
+              },
+              "review_version_verification": "generation_rule_source",
+              "status": "passed",
+              "reasons": [],
+              "unchanged_image": false,
+              "selected": false,
+              "selection_reason": "target_slot_unavailable"
+            }
+          ]
+        }
+      ],
+      "target_count": 1,
+      "distribution": [],
+      "stop_reason": "target_reached",
+      "historical_review_version_unverified": [],
+      "shortfall_reasons": []
+    },
+    {
+      "example": "synthetic_counting_control",
+      "delivery_forms": [
+        "directory",
+        "zip"
+      ],
+      "t3_input": {
+        "origin": "replayed_batch",
+        "batch_id": "two-round-engineering",
+        "manifest_sha256": "4c8dc378b88928bcc9387e7dd94af1e773751b30c6d3bfbb07d984153723d533",
+        "candidate_ids": [
+          "3a4672742973ae95d8923e1529730de2759493e87c4ba4de935465dca7dd167f",
+          "b17795f9c70d0fe3366e96b3358a29077f58ff7f54748719737c0c3f6b8a0dce",
+          "748f6fc270f9879538ba3a98b7870299375fe1c1ba041e199d89c5d83122c726",
+          "9425d54c7cd5d70c15caafbc4b09b33f93c5010985462a679afc1ff22c57a731"
+        ]
+      },
+      "publication_id": "2a5dc3d1d14e95fd18b11e6830c004eb3f00ea8cfb181b8d53bdbbb57d8ca7d1",
+      "task_id": "t3-engineering-2026-11-24",
+      "batch_id": "two-round-engineering",
+      "binding": {
+        "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+        "config_id": "t3-engineering-2026-11-24",
+        "config_revision": 1,
+        "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+        "model_version": "t3-example-rules-1",
+        "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b",
+        "task_id": "t3-engineering-2026-11-24"
+      },
+      "review_binding": {
+        "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+        "config_id": "t3-engineering-2026-11-24",
+        "config_revision": 1,
+        "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+        "model_version": "t3-example-rules-1",
+        "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b",
+        "task_id": "t3-engineering-2026-11-24"
+      },
+      "engineering_only": true,
+      "caption_format": "short",
+      "generated_candidate_count": 4,
+      "selected_count": 3,
+      "missing_count": 1,
+      "remaining_candidate_limit": 3,
+      "screening_statuses": {
+        "passed": 3,
+        "excluded": 1
+      },
+      "tendencies": [
+        {
+          "tendency_id": "example-preserve-size",
+          "candidate_count": 2,
+          "selected_count": 1,
+          "screening_statuses": {
+            "excluded": 1,
+            "passed": 1
+          },
+          "reasons": [
+            "excluded",
+            "source_finding_absent",
+            "source_lesion_missing",
+            "unchanged_image"
+          ],
+          "zero_result_reasons": []
+        },
+        {
+          "tendency_id": "example-unavailable",
+          "candidate_count": 0,
+          "selected_count": 0,
+          "screening_statuses": {},
+          "reasons": [
+            "source_finding_absent",
+            "source_lesion_missing"
+          ],
+          "zero_result_reasons": [
+            "source_finding_absent",
+            "source_lesion_missing"
+          ]
+        },
+        {
+          "tendency_id": "example-widen",
+          "candidate_count": 2,
+          "selected_count": 2,
+          "screening_statuses": {
+            "passed": 2
+          },
+          "reasons": [
+            "source_finding_absent",
+            "source_lesion_missing"
+          ],
+          "zero_result_reasons": []
+        }
+      ],
+      "rounds": [
+        {
+          "round_id": "initial",
+          "round_number": 1,
+          "review_binding": {
+            "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+            "config_id": "t3-engineering-2026-11-24",
+            "config_revision": 1,
+            "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+            "model_version": "t3-example-rules-1",
+            "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b",
+            "task_id": "t3-engineering-2026-11-24"
+          },
+          "source": {
+            "review_rule_source": {
+              "path": "assets/c21bf4374478371694d8201001867c2d333e8b4b8692d85c378a4feeba594660.json",
+              "sha256": "c21bf4374478371694d8201001867c2d333e8b4b8692d85c378a4feeba594660",
+              "size": 1173
+            },
+            "rule_source": {
+              "path": "assets/c21bf4374478371694d8201001867c2d333e8b4b8692d85c378a4feeba594660.json",
+              "sha256": "c21bf4374478371694d8201001867c2d333e8b4b8692d85c378a4feeba594660",
+              "size": 1173
+            },
+            "t3_manifest": {
+              "path": "assets/4c8dc378b88928bcc9387e7dd94af1e773751b30c6d3bfbb07d984153723d533.json",
+              "sha256": "4c8dc378b88928bcc9387e7dd94af1e773751b30c6d3bfbb07d984153723d533",
+              "size": 44557
+            }
+          },
+          "t3_rule_purpose": "engineering_example",
+          "candidate_count": 4,
+          "selected_count": 3,
+          "tendencies": [
+            {
+              "adopted_text": "将合成切片中已有病灶的最大轴位长径调至 17.6 至 19.0 毫米。",
+              "id": "example-widen",
+              "original_text": "将合成切片中已有病灶的最大轴位长径调至 17.6 至 19.0 毫米。",
+              "rules": [
+                {
+                  "engineeringOnly": true,
+                  "id": "example-widen-diameter",
+                  "interval": {
+                    "closed": true,
+                    "lower": 17.6,
+                    "unit": "mm",
+                    "upper": 19.0
+                  },
+                  "kind": "measurement_range",
+                  "metric": "max_axial_diameter",
+                  "schemaVersion": "t3-example-rules-1",
+                  "tendencyId": "example-widen",
+                  "tendencyVersion": "6432275799f6c382c9596b42bd33ae9dfc2b4d9eb071d5dd42d01d8fe9424860"
+                }
+              ],
+              "source": {
+                "id": "example-widen",
+                "originalText": "将合成切片中已有病灶的最大轴位长径调至 17.6 至 19.0 毫米。",
+                "provenance": {
+                  "kind": "engineering_example",
+                  "reference": "T3 合成切片与计数用例"
+                }
+              },
+              "version": "6432275799f6c382c9596b42bd33ae9dfc2b4d9eb071d5dd42d01d8fe9424860"
+            },
+            {
+              "adopted_text": "将合成切片中已有的第二类示例病灶最大轴位长径保持在 13.2 至 15.2 毫米。",
+              "id": "example-preserve-size",
+              "original_text": "将合成切片中已有的第二类示例病灶最大轴位长径保持在 13.2 至 15.2 毫米。",
+              "rules": [
+                {
+                  "engineeringOnly": true,
+                  "id": "example-preserve-size-diameter",
+                  "interval": {
+                    "closed": true,
+                    "lower": 13.2,
+                    "unit": "mm",
+                    "upper": 15.2
+                  },
+                  "kind": "measurement_range",
+                  "metric": "max_axial_diameter",
+                  "schemaVersion": "t3-example-rules-1",
+                  "tendencyId": "example-preserve-size",
+                  "tendencyVersion": "225d3596379ffc1e283bf95b5d2448b0455e56102c315471d5d2e4d0dcc06122"
+                }
+              ],
+              "source": {
+                "id": "example-preserve-size",
+                "originalText": "将合成切片中已有的第二类示例病灶最大轴位长径保持在 13.2 至 15.2 毫米。",
+                "provenance": {
+                  "kind": "engineering_example",
+                  "reference": "T3 合成切片与计数用例"
+                }
+              },
+              "version": "225d3596379ffc1e283bf95b5d2448b0455e56102c315471d5d2e4d0dcc06122"
+            },
+            {
+              "adopted_text": "在已有第三类合成示例病灶上获得 8 至 10 毫米的最大轴位长径。",
+              "id": "example-unavailable",
+              "original_text": "在已有第三类合成示例病灶上获得 8 至 10 毫米的最大轴位长径。",
+              "rules": [
+                {
+                  "engineeringOnly": true,
+                  "id": "example-unavailable-diameter",
+                  "interval": {
+                    "closed": true,
+                    "lower": 8.0,
+                    "unit": "mm",
+                    "upper": 10.0
+                  },
+                  "kind": "measurement_range",
+                  "metric": "max_axial_diameter",
+                  "schemaVersion": "t3-example-rules-1",
+                  "tendencyId": "example-unavailable",
+                  "tendencyVersion": "ddea4891aa2e8a5a59c902a0dd603f50bd2366342e04e3e0760bf4b48177e730"
+                }
+              ],
+              "source": {
+                "id": "example-unavailable",
+                "originalText": "在已有第三类合成示例病灶上获得 8 至 10 毫米的最大轴位长径。",
+                "provenance": {
+                  "kind": "engineering_example",
+                  "reference": "T3 合成切片与计数用例"
+                }
+              },
+              "version": "ddea4891aa2e8a5a59c902a0dd603f50bd2366342e04e3e0760bf4b48177e730"
+            }
+          ],
+          "candidates": [
+            {
+              "candidate_id": "3a4672742973ae95d8923e1529730de2759493e87c4ba4de935465dca7dd167f",
+              "run_id": "8ee26deb654d10bbedccfadb2cf8de5d21780afd374771d8387fca32dbd20e77",
+              "material_id": "engine-01",
+              "source_slice_sha256": "77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4",
+              "candidate_slice_sha256": "49b235bba1b45dcb967abbb6d4cb57a99484343d5f38f54fb89566399ca1669e",
+              "lesion": {
+                "candidate_area_mm2": 195.29999999999998,
+                "candidate_diameter_mm": 18.20493339729646,
+                "candidate_label": 1,
+                "id": "engine-01-lesion-1",
+                "localization_source": "合成影像构造时的二维轮廓标签",
+                "source_area_mm2": 183.32999999999998,
+                "source_diameter_mm": 16.5,
+                "source_finding": {
+                  "basis": "合成切片构造时已逐灶指定。",
+                  "status": "present"
+                },
+                "source_label": 1,
+                "spacing_mm": [
+                  0.84,
+                  0.75
+                ]
+              },
+              "tendency_id": "example-widen",
+              "tendency_version": "6432275799f6c382c9596b42bd33ae9dfc2b4d9eb071d5dd42d01d8fe9424860",
+              "review_tendency_version": "6432275799f6c382c9596b42bd33ae9dfc2b4d9eb071d5dd42d01d8fe9424860",
+              "review_binding": {
+                "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+                "config_id": "t3-engineering-2026-11-24",
+                "config_revision": 1,
+                "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+                "model_version": "t3-example-rules-1",
+                "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b",
+                "task_id": "t3-engineering-2026-11-24"
+              },
+              "review_version_verification": "generation_rule_source",
+              "status": "passed",
+              "reasons": [],
+              "unchanged_image": false,
+              "selected": true,
+              "selection_reason": null,
+              "pair": {
+                "pair_id": "0fa8465f0850f7713687670429add96f4e5c99c53714d4f5f75edec086c03d93",
+                "caption": {
+                  "evidence": [
+                    {
+                      "scope": "single_axial_slice",
+                      "unit": "mm",
+                      "value": 18.20493339729646
+                    },
+                    {
+                      "scope": "single_axial_slice",
+                      "unit": "mm²",
+                      "value": 195.3
+                    }
+                  ],
+                  "format": "short",
+                  "method": "verified_measurement",
+                  "scope": "single_axial_slice",
+                  "text": "目标病灶最大轴位长径约为 18.2 mm。"
+                },
+                "caption_path": "captions/0fa8465f0850f7713687670429add96f4e5c99c53714d4f5f75edec086c03d93.txt",
+                "image_input": {
+                  "array": "image",
+                  "container": "npz",
+                  "path": "assets/49b235bba1b45dcb967abbb6d4cb57a99484343d5f38f54fb89566399ca1669e.npz",
+                  "purpose": "candidate_pixels",
+                  "scope": "single_axial_slice"
+                },
+                "case_grouping": {},
+                "candidate_array_readback": {
+                  "container": "npz",
+                  "grid_shape_rc": [
+                    80,
+                    104
+                  ],
+                  "target_label": 1,
+                  "target_pixels": 310
+                }
+              }
+            },
+            {
+              "candidate_id": "b17795f9c70d0fe3366e96b3358a29077f58ff7f54748719737c0c3f6b8a0dce",
+              "run_id": "8ee26deb654d10bbedccfadb2cf8de5d21780afd374771d8387fca32dbd20e77",
+              "material_id": "engine-01",
+              "source_slice_sha256": "77e4a97a5343ad36403248860e7d79ce19d3951f120407e93b98f7a4825fb1b4",
+              "candidate_slice_sha256": "82f876ba51cdc6c7360862c9006907db2dde335c67b56ba78f065b02aeeb9def",
+              "lesion": {
+                "candidate_area_mm2": 216.09,
+                "candidate_diameter_mm": 18.404676036268608,
+                "candidate_label": 1,
+                "id": "engine-01-lesion-1",
+                "localization_source": "合成影像构造时的二维轮廓标签",
+                "source_area_mm2": 183.32999999999998,
+                "source_diameter_mm": 16.5,
+                "source_finding": {
+                  "basis": "合成切片构造时已逐灶指定。",
+                  "status": "present"
+                },
+                "source_label": 1,
+                "spacing_mm": [
+                  0.84,
+                  0.75
+                ]
+              },
+              "tendency_id": "example-widen",
+              "tendency_version": "6432275799f6c382c9596b42bd33ae9dfc2b4d9eb071d5dd42d01d8fe9424860",
+              "review_tendency_version": "6432275799f6c382c9596b42bd33ae9dfc2b4d9eb071d5dd42d01d8fe9424860",
+              "review_binding": {
+                "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+                "config_id": "t3-engineering-2026-11-24",
+                "config_revision": 1,
+                "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+                "model_version": "t3-example-rules-1",
+                "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b",
+                "task_id": "t3-engineering-2026-11-24"
+              },
+              "review_version_verification": "generation_rule_source",
+              "status": "passed",
+              "reasons": [],
+              "unchanged_image": false,
+              "selected": true,
+              "selection_reason": null,
+              "pair": {
+                "pair_id": "0ae33160bdfee8908f5b3d18ded81b6eda731a9fe4eeb91b801739bdaabcbdbb",
+                "caption": {
+                  "evidence": [
+                    {
+                      "scope": "single_axial_slice",
+                      "unit": "mm",
+                      "value": 18.404676036268608
+                    },
+                    {
+                      "scope": "single_axial_slice",
+                      "unit": "mm²",
+                      "value": 216.09
+                    }
+                  ],
+                  "format": "short",
+                  "method": "verified_measurement",
+                  "scope": "single_axial_slice",
+                  "text": "目标病灶最大轴位长径约为 18.4 mm。"
+                },
+                "caption_path": "captions/0ae33160bdfee8908f5b3d18ded81b6eda731a9fe4eeb91b801739bdaabcbdbb.txt",
+                "image_input": {
+                  "array": "image",
+                  "container": "npz",
+                  "path": "assets/82f876ba51cdc6c7360862c9006907db2dde335c67b56ba78f065b02aeeb9def.npz",
+                  "purpose": "candidate_pixels",
+                  "scope": "single_axial_slice"
+                },
+                "case_grouping": {},
+                "candidate_array_readback": {
+                  "container": "npz",
+                  "grid_shape_rc": [
+                    80,
+                    104
+                  ],
+                  "target_label": 1,
+                  "target_pixels": 343
+                }
+              }
+            },
+            {
+              "candidate_id": "748f6fc270f9879538ba3a98b7870299375fe1c1ba041e199d89c5d83122c726",
+              "run_id": "7eae988bffc47c12f7fd4022c30e0ecf7e050c703c37d44ce37ea779ab266182",
+              "material_id": "engine-02",
+              "source_slice_sha256": "576c2ac552e520b03ee9d6c6389f1e4c3fd6c5333b40d8945a21d51aa43edb79",
+              "candidate_slice_sha256": "576c2ac552e520b03ee9d6c6389f1e4c3fd6c5333b40d8945a21d51aa43edb79",
+              "lesion": {
+                "candidate_area_mm2": 143.17960000000002,
+                "candidate_diameter_mm": 14.22,
+                "candidate_label": 1,
+                "id": "engine-02-lesion-1",
+                "localization_source": "合成影像构造时的二维轮廓标签",
+                "source_area_mm2": 143.17960000000002,
+                "source_diameter_mm": 14.22,
+                "source_finding": {
+                  "basis": "合成切片构造时已逐灶指定。",
+                  "status": "present"
+                },
+                "source_label": 1,
+                "spacing_mm": [
+                  0.92,
+                  0.79
+                ]
+              },
+              "tendency_id": "example-preserve-size",
+              "tendency_version": "225d3596379ffc1e283bf95b5d2448b0455e56102c315471d5d2e4d0dcc06122",
+              "review_tendency_version": "225d3596379ffc1e283bf95b5d2448b0455e56102c315471d5d2e4d0dcc06122",
+              "review_binding": {
+                "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+                "config_id": "t3-engineering-2026-11-24",
+                "config_revision": 1,
+                "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+                "model_version": "t3-example-rules-1",
+                "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b",
+                "task_id": "t3-engineering-2026-11-24"
+              },
+              "review_version_verification": "generation_rule_source",
+              "status": "excluded",
+              "reasons": [
+                "unchanged_image"
+              ],
+              "unchanged_image": true,
+              "selected": false,
+              "selection_reason": "excluded"
+            },
+            {
+              "candidate_id": "9425d54c7cd5d70c15caafbc4b09b33f93c5010985462a679afc1ff22c57a731",
+              "run_id": "7eae988bffc47c12f7fd4022c30e0ecf7e050c703c37d44ce37ea779ab266182",
+              "material_id": "engine-02",
+              "source_slice_sha256": "576c2ac552e520b03ee9d6c6389f1e4c3fd6c5333b40d8945a21d51aa43edb79",
+              "candidate_slice_sha256": "0f91ddd8e754b6f604ff2edcc44d4a86373beac95c3b6f33ae0ae25c0eca548e",
+              "lesion": {
+                "candidate_area_mm2": 144.63320000000002,
+                "candidate_diameter_mm": 14.626660589485217,
+                "candidate_label": 1,
+                "id": "engine-02-lesion-1",
+                "localization_source": "合成影像构造时的二维轮廓标签",
+                "source_area_mm2": 143.17960000000002,
+                "source_diameter_mm": 14.22,
+                "source_finding": {
+                  "basis": "合成切片构造时已逐灶指定。",
+                  "status": "present"
+                },
+                "source_label": 1,
+                "spacing_mm": [
+                  0.92,
+                  0.79
+                ]
+              },
+              "tendency_id": "example-preserve-size",
+              "tendency_version": "225d3596379ffc1e283bf95b5d2448b0455e56102c315471d5d2e4d0dcc06122",
+              "review_tendency_version": "225d3596379ffc1e283bf95b5d2448b0455e56102c315471d5d2e4d0dcc06122",
+              "review_binding": {
+                "config_digest": "e76f73440f5d20525661b7e5961b05aad40a67fd7efbb3e61df57c31171395a8",
+                "config_id": "t3-engineering-2026-11-24",
+                "config_revision": 1,
+                "evidence_version": "dc29f6e34aef284d71eea4573721cd35b9a4522c809d3ab0674515078ef881de",
+                "model_version": "t3-example-rules-1",
+                "rules_version": "611ad4fa9c1eb6a0cba57afade0332c1412cd36901ffe4464f697df76891e76b",
+                "task_id": "t3-engineering-2026-11-24"
+              },
+              "review_version_verification": "generation_rule_source",
+              "status": "passed",
+              "reasons": [],
+              "unchanged_image": false,
+              "selected": true,
+              "selection_reason": null,
+              "pair": {
+                "pair_id": "f010473ebbadae8e4a81617a8a22470e46b8e212f5539f3fc0e9d9e348a7276e",
+                "caption": {
+                  "evidence": [
+                    {
+                      "scope": "single_axial_slice",
+                      "unit": "mm",
+                      "value": 14.626660589485217
+                    },
+                    {
+                      "scope": "single_axial_slice",
+                      "unit": "mm²",
+                      "value": 144.63320000000002
+                    }
+                  ],
+                  "format": "short",
+                  "method": "verified_measurement",
+                  "scope": "single_axial_slice",
+                  "text": "目标病灶最大轴位长径约为 14.63 mm。"
+                },
+                "caption_path": "captions/f010473ebbadae8e4a81617a8a22470e46b8e212f5539f3fc0e9d9e348a7276e.txt",
+                "image_input": {
+                  "array": "image",
+                  "container": "npz",
+                  "path": "assets/0f91ddd8e754b6f604ff2edcc44d4a86373beac95c3b6f33ae0ae25c0eca548e.npz",
+                  "purpose": "candidate_pixels",
+                  "scope": "single_axial_slice"
+                },
+                "case_grouping": {},
+                "candidate_array_readback": {
+                  "container": "npz",
+                  "grid_shape_rc": [
+                    80,
+                    104
+                  ],
+                  "target_label": 1,
+                  "target_pixels": 199
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "target_count": 4,
+      "distribution": [],
+      "stop_reason": null,
+      "historical_review_version_unverified": [],
+      "shortfall_reasons": [
+        "excluded",
+        "unchanged_image"
+      ]
+    }
+  ]
+}

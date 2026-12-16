@@ -236,6 +236,13 @@
       },
       "assets": [],
       "outputs": [],
+      "citation": {
+        "uri": "https://link.springer.com/article/10.1007/s11547-021-01418-9",
+        "doi": "10.1007/s11547-021-01418-9",
+        "credit": "Granata V, Faggioni L, Fusco R, et al. La radiologia medica 127, 21–29 (2022).",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
       "metadata": {
         "title": "Structured reporting of computed tomography in the staging of colon cancer: a Delphi consensus proposal",
         "language": "en",

@@ -1,0 +1,36 @@
+{
+  "schema_version": "t3-materials-1",
+  "materials": [
+    {
+      "id": "colon_207-protection-axial-39",
+      "slice": "slice.npz",
+      "material_kind": "annotated_axial_ct",
+      "scope": "single_axial_slice",
+      "modality": "CT",
+      "provenance": "source.json",
+      "annotation_source": "MSD Task10_Colon",
+      "lesions": [
+        {
+          "id": "colon_207-protection-lesion-1",
+          "label": 1,
+          "findings": {
+            "example-size": {
+              "status": "present",
+              "basis": "MSD Task10_Colon 训练标注在该轴位切片上的最大二维 8 连通分量"
+            }
+          }
+        },
+        {
+          "id": "colon_207-protection-lesion-2",
+          "label": 2,
+          "findings": {
+            "example-size": {
+              "status": "unverified",
+              "basis": "该切片的其他标注分量，已保护"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
